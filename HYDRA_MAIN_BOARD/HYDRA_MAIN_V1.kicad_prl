@@ -49,9 +49,7 @@
       "drc_exclusions",
       "locked_item_shadows",
       "conflict_shadows",
-      "shapes",
-      "board_outline_area",
-      "ly_points"
+      "shapes"
     ],
     "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
     "zone_display_mode": 0
@@ -63,11 +61,13 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "Elec_Hydra.kicad_prl",
+    "filename": "HYDRA_MAIN_V1.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
     "col_hidden": [
+      false,
+      false,
       false,
       false,
       false,
@@ -89,17 +89,21 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ],
     "col_widths": [
       222,
       207,
-      143,
-      143,
-      144,
-      191,
-      140,
-      149,
+      274,
+      271,
+      275,
+      367,
+      263,
+      281,
+      136,
+      136,
       136,
       136
     ],
