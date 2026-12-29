@@ -1,0 +1,4334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/28976cce7093/HYDRA_POWER_V4/HYDRA_POWER_V4.kicad_sch</source>
+    <date>2026-12-29T16:34:24</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>HYDRA   /   Distribution</title>
+        <company>HYDRA   •   Électronique</company>
+        <rev>4.0   Étude</rev>
+        <date/>
+        <source>HYDRA_POWER_V4.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>788ea33e-25d1-58d7-b0df-39cc3df0ad05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c4b300c-1062-5020-bd79-1ef297abecdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1u 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C3" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc7ff2db-59aa-5b13-bc1d-de43685b81f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>330n 25V</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C4" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f779acd2-2d95-5dbe-b2f9-4df11402b663</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10n</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C5" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68745a09-a567-59c7-abe2-85406e6b6768</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>22n 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C6" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d4e5e2b-6fac-5d6a-897b-a9f3f37c1d1e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>1u</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C31" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc9f2fcd-facf-53c0-95da-538e5426d85d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>1u</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C32" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6599c063-75fd-52c9-bfe6-5eb0fb792447</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>10u 25V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C40" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6c64e35-f585-5254-adaa-f3f3d6a4f883</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>10u 25V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C41" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b61abcd2-402c-578c-8f74-a86f90ee1e18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C100">
+      <value>100u 100V TBD</value>
+      <footprint>HYDRA4:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C100" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5540de6b-f536-5e66-8588-01e7b77511a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C101">
+      <value>470u 25V</value>
+      <footprint>HYDRA4:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C101" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7a0d9dd-49e1-59ed-bfcb-18163f9c8d1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>1u 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C102" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>349ae272-cb02-5926-bb6a-10b9b97a3baa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C200">
+      <value>100u 100V TBD</value>
+      <footprint>HYDRA4:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C200" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc5ce47a-f18c-5243-a326-587f0b542d46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C201">
+      <value>470u 25V</value>
+      <footprint>HYDRA4:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C201" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec86c027-dabc-594b-99be-7848af42eb8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>1u 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C202" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35f348ee-0bda-50cc-8e86-4e000fdccddc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C300">
+      <value>100u 100V TBD</value>
+      <footprint>HYDRA4:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C300" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73192557-8a73-52f6-9a4b-208ebe285918</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C301">
+      <value>470u 25V</value>
+      <footprint>HYDRA4:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C301" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c5e5269-ed24-589a-8bda-7292b1114849</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C302">
+      <value>1u 100V</value>
+      <footprint>HYDRA4:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C302" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44849bbc-d3de-5b32-9e65-68f5a3dbde69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C600">
+      <value>100n</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C600" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b603265-fa10-598d-a4b0-4b7c4918354b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C601">
+      <value>100n</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C601" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a704856c-0247-5f85-a7a0-fe6e542a7fa4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C602">
+      <value>100n</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C602" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90d109a7-c3be-552b-8a3c-96642879061b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C603">
+      <value>100n</value>
+      <footprint>HYDRA4:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_C603" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ca906c2-b01e-50eb-b662-cbc16ae7fb6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>TVS bidir TBD</value>
+      <footprint>HYDRA4:D_SMC</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:D_SMC</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>004b58f6-9221-506b-aab1-1d1afb33eaea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>Zener 60V TBD</value>
+      <footprint>HYDRA4:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5681c14e-8658-5997-88a0-95f9dd1914d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D51">
+      <value>LED</value>
+      <footprint>HYDRA4:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D51" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8217831-44a7-5ded-a5a4-daf07a0c20a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D52">
+      <value>LED</value>
+      <footprint>HYDRA4:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D52" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe1824ed-e3fa-538e-a872-ba41fdb01181</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D103">
+      <value>LED</value>
+      <footprint>HYDRA4:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D103" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f608832d-ffe6-5560-902c-56dbb3271507</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D203">
+      <value>LED</value>
+      <footprint>HYDRA4:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D203" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc5dd228-effd-57c6-950d-41319b0b7d9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D303">
+      <value>LED</value>
+      <footprint>HYDRA4:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_D303" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68000ca6-6626-538c-994b-2dc4affe260b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>1025HC30-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7659665e-09e6-5775-a8b2-a025608fd835</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>1A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b621b412-66d2-550c-b897-91aee38888e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F3">
+      <value>7A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F3" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba396d87-43a3-59c2-b9e1-36ec668d7b69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F4">
+      <value>6A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F4" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c89fec18-9309-53fe-9436-712b5505f5cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F5">
+      <value>3A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F5" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0b4db48-fe07-513e-aea7-b90791734f46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F6">
+      <value>4A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F6" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>09a7171a-6015-5233-80e4-1666fa9154ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F8">
+      <value>7A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F8" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c91ba33-4336-559d-84e4-40cd4afe0244</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F9">
+      <value>3A / DC ?</value>
+      <footprint>HYDRA4:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F9" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d81e4841-d749-5893-9bb9-f4838c971ecc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F11">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F11" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7e6a5f9-9f45-5fb4-a94f-db52d515dc81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F12">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F12" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e76c91dd-640d-5173-b91a-9c1678263905</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F13">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F13" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad25b44f-03b1-5d18-941d-e256c759a6e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F14">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F14" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>576c2fac-985b-5d84-b252-2065977ab778</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F15">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F15" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>38d6cb16-0918-505b-a6b6-e15a258ca340</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F16">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F16" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>168b8ff0-0e24-5aae-ba38-4f42ea1fc78a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F100">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F100" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49f9b614-6256-5753-b2ab-3129feff5f8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F200">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F200" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a186ba3-50fd-551f-96b6-6d917d1d3152</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F300">
+      <value>1025HC20-R</value>
+      <footprint>HYDRA4:Eaton_1025HC_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_F300" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dd2eeb5-e018-5156-b9ad-b6eb9a7414ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>XT90PW-M</value>
+      <footprint>HYDRA4:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>466fdd28-e45d-5bac-8962-3acaec92c0c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>MB 5V</value>
+      <footprint>HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40a4998f-98d4-51bc-a646-01f72c105eb7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>NAV 5V</value>
+      <footprint>HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J3" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bbe7a3f-07b3-5f71-9a13-0182c03764d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Mini-Fit GRIP</value>
+      <footprint>HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J4" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af5b15a0-209e-5e60-af6b-bd2daef1be1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>Mini-Fit ROT</value>
+      <footprint>HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J5" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8d8c9723-9ad5-5082-928d-efc9d1f568b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Mini-Fit LED</value>
+      <footprint>HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J6" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95d2e763-bed4-57e8-88bf-626a66a7bae8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>MB J2</value>
+      <footprint>HYDRA4:Molex_Micro-Latch_53253-0470_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Molex_Micro-Latch_53253-0470_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J7" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d07e21bd-4945-5bfa-be83-0287540a0421</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>AUX EXT</value>
+      <footprint>HYDRA4:Cable_4</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Cable_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J8" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f5f364a-8606-5e0f-aed4-ac0209ca2026</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>LOG EXT</value>
+      <footprint>HYDRA4:Cable_4</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:Cable_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J9" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>38077bdf-3139-57dd-bce7-09658005a212</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>ARM A B C</value>
+      <footprint>HYDRA4:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J10" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d5158ef-3a23-507b-8056-13a2f8c198db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>XT60PW-F</value>
+      <footprint>HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J11" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>493b6c62-32aa-568a-9300-480dca2cebbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J12">
+      <value>XT60PW-F</value>
+      <footprint>HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J12" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89bd13d0-5720-5e98-82d4-5ee2c54d77f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J13">
+      <value>XT60PW-F</value>
+      <footprint>HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J13" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7057e260-e700-55fd-b1bd-3a5498f09895</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J14">
+      <value>XT60PW-F</value>
+      <footprint>HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J14" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d166efde-1198-551f-be7f-197ea2e5f626</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J15">
+      <value>XT60PW-F</value>
+      <footprint>HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J15" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b017b06f-24d4-5aae-9812-106dfd1b7697</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J16">
+      <value>XT60PW-F</value>
+      <footprint>HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_J16" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06ef5bce-2ed2-51d8-95fc-26c921e114b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>N-MOS 100V SOA?</value>
+      <footprint>HYDRA4:TO-220-3_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:TO-220-3_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_Q1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>483efba9-0fb2-5147-9643-7de00eb691e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>N-MOS 100V SOA?</value>
+      <footprint>HYDRA4:TO-220-3_Vertical</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:TO-220-3_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_Q2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a47994c6-a015-5116-940d-bf5bacfe0a89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1m / Kelvin</value>
+      <footprint>HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6f1e92d-7aca-56e4-85ce-89976f77c34b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>536d8eb3-2b2f-5b58-97cc-cf66cab56e1e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R3" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a346b84f-5d46-5a03-9608-ee19605dc490</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k50</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R4" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2d5adcf-1d37-5798-a24b-3e6096707704</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>100k</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R5" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4934613e-0063-5790-8d78-dbaa16c27a2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1k02</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R6" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4219460-181b-586a-a310-3629505a6765</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>27k4</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R7" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d8c41da-5aaa-5be3-82ec-f8d550f904aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>49R9</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R8" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97324f1c-fcc8-5a9c-a701-e31a79c4f6a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1k</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R9" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ae06b94-3f97-5583-9822-9ffda01b93d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>1k</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R10" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bfdcf055-309d-5eee-88b5-c147de66ea33</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R51">
+      <value>1k</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R51" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66126214-0f9b-54ad-925a-0b45b1046173</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R52">
+      <value>4k7</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R52" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ef09620a-cfdb-53b6-8fbf-06219207ce4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R100">
+      <value>1m / Kelvin</value>
+      <footprint>HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R100" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8454f6e1-c9d1-5f7f-82cd-9c5d766d0ed2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>23k7</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R101" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b514a9c9-4226-51c2-9c99-b4e198494842</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>10k</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R102" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89ecdd69-28f5-5355-aa84-8522c5a482cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>4k7</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R103" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c00e052-cb76-5d0e-8a7b-c8b6a0a060f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R200">
+      <value>1m / Kelvin</value>
+      <footprint>HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R200" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a07f143f-4f8d-5078-87f2-ac88085dc5db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>23k7</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R201" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dde76c60-d51a-54ec-917b-9ad3c253bb95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R202">
+      <value>10k</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R202" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d7f2c0d-3d9d-5bc9-a170-6dfd93703fa8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>4k7</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R203" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>87f94de3-7e78-53c9-a3a4-f20a87c33763</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R300">
+      <value>1m / Kelvin</value>
+      <footprint>HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R300" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5131d3f-fedf-53d4-8d29-6a73160e7814</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>23k7</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R301" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>774e69fc-37f6-5b6d-8bc0-4f9926896c45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>10k</value>
+      <footprint>HYDRA4:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R302" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36ea4873-e649-533d-b952-7c57cd09928a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>4k7</value>
+      <footprint>HYDRA4:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_R303" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de040a75-8e47-5204-b970-f05a825032b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>FAULT</value>
+      <footprint>HYDRA4:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_TP1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>265b3cda-f93d-5830-931d-a807e224041a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>48V_PROT</value>
+      <footprint>HYDRA4:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_TP2" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac776e49-7769-5adc-b9b7-cbf3f3472d9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>GND</value>
+      <footprint>HYDRA4:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_TP3" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7983f54-30ba-5453-ba35-e905d05c9e75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>3V3_PB</value>
+      <footprint>HYDRA4:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_TP4" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fc2d7cb-5067-5618-bbaf-a4dd002a0a47</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>LM74930-Q1</value>
+      <footprint>HYDRA4:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U1" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ebe2a82-70ae-584c-8038-b9fd411a9daa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>AP2112K-3.3</value>
+      <footprint>HYDRA4:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U3" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03a6110a-ef6f-541e-ab6e-11173c393287</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>INA228 40h</value>
+      <footprint>HYDRA4:MSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U10" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cbbc5fdc-8897-5623-9418-033966945368</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>INA228 41h</value>
+      <footprint>HYDRA4:MSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U11" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74577f78-998f-5188-90b3-e3c4fa11526e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U12">
+      <value>INA228 44h</value>
+      <footprint>HYDRA4:MSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U12" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5a5ddc4-55ac-56d7-a277-6c71f6669b17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U13">
+      <value>INA228 45h</value>
+      <footprint>HYDRA4:MSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U13" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71594b18-c79e-5229-822b-b99eeb15c45c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U100">
+      <value>QSDW050A0B41-HZ</value>
+      <footprint>HYDRA4:OmniOn_QSDW050A0B41_HZ_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:OmniOn_QSDW050A0B41_HZ_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U100" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>27cf61a4-bea5-514e-bf92-f8ff0c490f8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U200">
+      <value>QSDW050A0B41-HZ</value>
+      <footprint>HYDRA4:OmniOn_QSDW050A0B41_HZ_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:OmniOn_QSDW050A0B41_HZ_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U200" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf4b10e4-150a-522e-9b16-b266af543137</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U300">
+      <value>QSDW050A0B41-HZ</value>
+      <footprint>HYDRA4:OmniOn_QSDW050A0B41_HZ_study</footprint>
+      <fields>
+        <field name="Footprint">HYDRA4:OmniOn_QSDW050A0B41_HZ_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HYDRA4" part="Part_U300" description=""/>
+      <property name="Sheetname" value="HYDRA_POWER_V4"/>
+      <property name="Sheetfile" value="HYDRA_POWER_V4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a7a06b5-2479-5a33-801c-4ba52e2ac468</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="HYDRA4" part="Part_C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C1</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C100">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C100</field>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C101">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C101</field>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C102">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C102</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C2</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C200">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C200</field>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C201">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C201</field>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C202">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C202</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C3</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C300">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C300</field>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C301">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C301</field>
+        <field name="Footprint">HYDRA4:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C302">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C302</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C31">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C31</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C32">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C32</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C4</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C40">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C40</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C41">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C41</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C5">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C5</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C6">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C6</field>
+        <field name="Footprint">HYDRA4:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C600">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C600</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C601">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C601</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C602">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C602</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_C603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Part_C603</field>
+        <field name="Footprint">HYDRA4:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D1</field>
+        <field name="Footprint">HYDRA4:D_SMC</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D103">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D103</field>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D2">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D2</field>
+        <field name="Footprint">HYDRA4:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D203">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D203</field>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D303">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D303</field>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D51">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D51</field>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_D52">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D52</field>
+        <field name="Footprint">HYDRA4:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F1</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F100">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F100</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F11">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F11</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F12">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F12</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F13">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F13</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F14">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F14</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F15">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F15</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F16">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F16</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F2">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F2</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F200">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F200</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F3">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F3</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F300">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F300</field>
+        <field name="Footprint">HYDRA4:Eaton_1025HC_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F4">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F4</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F5">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F5</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F6">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F6</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F8">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F8</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_F9">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Part_F9</field>
+        <field name="Footprint">HYDRA4:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J1</field>
+        <field name="Footprint">HYDRA4:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J10</field>
+        <field name="Footprint">HYDRA4:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J11">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J11</field>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J12">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J12</field>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J13">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J13</field>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J14">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J14</field>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J15">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J15</field>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J16">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J16</field>
+        <field name="Footprint">HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NEG" type="passive"/>
+        <pin num="2" name="POS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J2</field>
+        <field name="Footprint">HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J3</field>
+        <field name="Footprint">HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J4</field>
+        <field name="Footprint">HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J5</field>
+        <field name="Footprint">HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J6</field>
+        <field name="Footprint">HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J7">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J7</field>
+        <field name="Footprint">HYDRA4:Molex_Micro-Latch_53253-0470_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SDA" type="passive"/>
+        <pin num="2" name="SCL" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J8</field>
+        <field name="Footprint">HYDRA4:Cable_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_J9">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Part_J9</field>
+        <field name="Footprint">HYDRA4:Cable_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Part_Q1</field>
+        <field name="Footprint">HYDRA4:TO-220-3_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Part_Q2</field>
+        <field name="Footprint">HYDRA4:TO-220-3_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R1</field>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I+" type="passive"/>
+        <pin num="2" name="K+" type="passive"/>
+        <pin num="3" name="K-" type="passive"/>
+        <pin num="4" name="I-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R10">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R10</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R100">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R100</field>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I+" type="passive"/>
+        <pin num="2" name="K+" type="passive"/>
+        <pin num="3" name="K-" type="passive"/>
+        <pin num="4" name="I-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R101">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R101</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R102">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R102</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R103">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R103</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R2</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R200">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R200</field>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I+" type="passive"/>
+        <pin num="2" name="K+" type="passive"/>
+        <pin num="3" name="K-" type="passive"/>
+        <pin num="4" name="I-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R201">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R201</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R202">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R202</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R203">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R203</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R3</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R300">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R300</field>
+        <field name="Footprint">HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I+" type="passive"/>
+        <pin num="2" name="K+" type="passive"/>
+        <pin num="3" name="K-" type="passive"/>
+        <pin num="4" name="I-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R301">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R301</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R302">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R302</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R303">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R303</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R4</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R5</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R51">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R51</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R52">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R52</field>
+        <field name="Footprint">HYDRA4:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R6</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R7">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R7</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R8">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R8</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_R9">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Part_R9</field>
+        <field name="Footprint">HYDRA4:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_TP1">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">Part_TP1</field>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_TP2">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">Part_TP2</field>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_TP3">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">Part_TP3</field>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_TP4">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">Part_TP4</field>
+        <field name="Footprint">HYDRA4:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U1</field>
+        <field name="Footprint">HYDRA4:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DGATE" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="SW" type="passive"/>
+        <pin num="4" name="UVLO" type="passive"/>
+        <pin num="5" name="OV" type="passive"/>
+        <pin num="6" name="EN" type="passive"/>
+        <pin num="7" name="MODE" type="passive"/>
+        <pin num="8" name="NC" type="passive"/>
+        <pin num="9" name="TMR" type="passive"/>
+        <pin num="10" name="IMON" type="passive"/>
+        <pin num="11" name="ILIM" type="passive"/>
+        <pin num="12" name="FLT" type="passive"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="HGATE" type="passive"/>
+        <pin num="15" name="OUT" type="passive"/>
+        <pin num="16" name="OVCLAMP" type="passive"/>
+        <pin num="17" name="NC" type="passive"/>
+        <pin num="18" name="ISCP" type="passive"/>
+        <pin num="19" name="CS-" type="passive"/>
+        <pin num="20" name="CS+" type="passive"/>
+        <pin num="21" name="NC" type="passive"/>
+        <pin num="22" name="VS" type="passive"/>
+        <pin num="23" name="CAP" type="passive"/>
+        <pin num="24" name="C" type="passive"/>
+        <pin num="25" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U10">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U10</field>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A0" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="SCL" type="passive"/>
+        <pin num="6" name="VS" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VBUS" type="passive"/>
+        <pin num="9" name="IN-" type="passive"/>
+        <pin num="10" name="IN+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U100">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U100</field>
+        <field name="Footprint">HYDRA4:OmniOn_QSDW050A0B41_HZ_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN+" type="passive"/>
+        <pin num="2" name="ON/OFF" type="passive"/>
+        <pin num="3" name="VIN-" type="passive"/>
+        <pin num="4" name="VO-" type="passive"/>
+        <pin num="5" name="S-" type="passive"/>
+        <pin num="6" name="T/C1" type="passive"/>
+        <pin num="7" name="S+" type="passive"/>
+        <pin num="8" name="VO+" type="passive"/>
+        <pin num="9" name="C2" type="passive"/>
+        <pin num="10" name="SGND" type="passive"/>
+        <pin num="11" name="SDA" type="passive"/>
+        <pin num="12" name="ALERT" type="passive"/>
+        <pin num="13" name="SCL" type="passive"/>
+        <pin num="14" name="ADDR1" type="passive"/>
+        <pin num="15" name="ADDR0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U11">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U11</field>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A0" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="SCL" type="passive"/>
+        <pin num="6" name="VS" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VBUS" type="passive"/>
+        <pin num="9" name="IN-" type="passive"/>
+        <pin num="10" name="IN+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U12">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U12</field>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A0" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="SCL" type="passive"/>
+        <pin num="6" name="VS" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VBUS" type="passive"/>
+        <pin num="9" name="IN-" type="passive"/>
+        <pin num="10" name="IN+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U13">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U13</field>
+        <field name="Footprint">HYDRA4:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A0" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="SCL" type="passive"/>
+        <pin num="6" name="VS" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VBUS" type="passive"/>
+        <pin num="9" name="IN-" type="passive"/>
+        <pin num="10" name="IN+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U200">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U200</field>
+        <field name="Footprint">HYDRA4:OmniOn_QSDW050A0B41_HZ_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN+" type="passive"/>
+        <pin num="2" name="ON/OFF" type="passive"/>
+        <pin num="3" name="VIN-" type="passive"/>
+        <pin num="4" name="VO-" type="passive"/>
+        <pin num="5" name="S-" type="passive"/>
+        <pin num="6" name="T/C1" type="passive"/>
+        <pin num="7" name="S+" type="passive"/>
+        <pin num="8" name="VO+" type="passive"/>
+        <pin num="9" name="C2" type="passive"/>
+        <pin num="10" name="SGND" type="passive"/>
+        <pin num="11" name="SDA" type="passive"/>
+        <pin num="12" name="ALERT" type="passive"/>
+        <pin num="13" name="SCL" type="passive"/>
+        <pin num="14" name="ADDR1" type="passive"/>
+        <pin num="15" name="ADDR0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U3</field>
+        <field name="Footprint">HYDRA4:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HYDRA4" part="Part_U300">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U300</field>
+        <field name="Footprint">HYDRA4:OmniOn_QSDW050A0B41_HZ_study</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN+" type="passive"/>
+        <pin num="2" name="ON/OFF" type="passive"/>
+        <pin num="3" name="VIN-" type="passive"/>
+        <pin num="4" name="VO-" type="passive"/>
+        <pin num="5" name="S-" type="passive"/>
+        <pin num="6" name="T/C1" type="passive"/>
+        <pin num="7" name="S+" type="passive"/>
+        <pin num="8" name="VO+" type="passive"/>
+        <pin num="9" name="C2" type="passive"/>
+        <pin num="10" name="SGND" type="passive"/>
+        <pin num="11" name="SDA" type="passive"/>
+        <pin num="12" name="ALERT" type="passive"/>
+        <pin num="13" name="SCL" type="passive"/>
+        <pin num="14" name="ADDR1" type="passive"/>
+        <pin num="15" name="ADDR0" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="HYDRA4">
+      <uri>${KIPRJMOD}/HYDRA4.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3_PB" class="Default">
+      <node ref="C32" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C600" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C601" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C602" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C603" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="VS_6" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="VS_6" pintype="passive"/>
+      <node ref="U12" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U12" pin="6" pinfunction="VS_6" pintype="passive"/>
+      <node ref="U13" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U13" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U13" pin="6" pinfunction="VS_6" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="OUT_5" pintype="passive"/>
+    </net>
+    <net code="2" name="5V_SYS" class="Default">
+      <node ref="C31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C41" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F2" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F3" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="J9" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R51" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="EN_3" pintype="passive"/>
+    </net>
+    <net code="3" name="12V_A" class="Default">
+      <node ref="F11" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F12" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="R100" pin="4" pinfunction="I-_4" pintype="passive"/>
+      <node ref="R103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U11" pin="8" pinfunction="VBUS_8" pintype="passive"/>
+    </net>
+    <net code="4" name="12V_AUX" class="Default">
+      <node ref="C40" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F4" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F5" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F6" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="J8" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R52" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="12V_A_RAW" class="Default">
+      <node ref="C101" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="R100" pin="1" pinfunction="I+_1" pintype="passive"/>
+      <node ref="U100" pin="7" pinfunction="S+_7" pintype="passive"/>
+      <node ref="U100" pin="8" pinfunction="VO+_8" pintype="passive"/>
+    </net>
+    <net code="6" name="12V_B" class="Default">
+      <node ref="F13" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F14" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="R200" pin="4" pinfunction="I-_4" pintype="passive"/>
+      <node ref="R203" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U12" pin="8" pinfunction="VBUS_8" pintype="passive"/>
+    </net>
+    <net code="7" name="12V_B_RAW" class="Default">
+      <node ref="C201" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="R200" pin="1" pinfunction="I+_1" pintype="passive"/>
+      <node ref="U200" pin="7" pinfunction="S+_7" pintype="passive"/>
+      <node ref="U200" pin="8" pinfunction="VO+_8" pintype="passive"/>
+    </net>
+    <net code="8" name="12V_C" class="Default">
+      <node ref="F15" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F16" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="R300" pin="4" pinfunction="I-_4" pintype="passive"/>
+      <node ref="R303" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U13" pin="8" pinfunction="VBUS_8" pintype="passive"/>
+    </net>
+    <net code="9" name="12V_C_RAW" class="Default">
+      <node ref="C301" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="R300" pin="1" pinfunction="I+_1" pintype="passive"/>
+      <node ref="U300" pin="7" pinfunction="S+_7" pintype="passive"/>
+      <node ref="U300" pin="8" pinfunction="VO+_8" pintype="passive"/>
+    </net>
+    <net code="10" name="48V_A" class="Default">
+      <node ref="C100" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F100" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="U100" pin="1" pinfunction="VIN+_1" pintype="passive"/>
+    </net>
+    <net code="11" name="48V_AUX" class="Default">
+      <node ref="F8" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="12" name="48V_B" class="Default">
+      <node ref="C200" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F200" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="U200" pin="1" pinfunction="VIN+_1" pintype="passive"/>
+    </net>
+    <net code="13" name="48V_C" class="Default">
+      <node ref="C300" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F300" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="U300" pin="1" pinfunction="VIN+_1" pintype="passive"/>
+    </net>
+    <net code="14" name="48V_F" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="D_2" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="48V_LOG" class="Default">
+      <node ref="F9" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="16" name="48V_POST" class="Default">
+      <node ref="Q2" pin="2" pinfunction="D_2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="I+_1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="C_24" pintype="passive"/>
+    </net>
+    <net code="17" name="48V_PROT" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F100" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F200" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F300" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F8" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="F9" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="R1" pin="4" pinfunction="I-_4" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="8" pinfunction="VBUS_8" pintype="passive"/>
+    </net>
+    <net code="18" name="48V_RAW" class="Default">
+      <node ref="F1" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="19" name="ADR0_A" class="Default">
+      <node ref="R102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U100" pin="15" pinfunction="ADDR0_15" pintype="passive"/>
+    </net>
+    <net code="20" name="ADR0_B" class="Default">
+      <node ref="R202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U200" pin="15" pinfunction="ADDR0_15" pintype="passive"/>
+    </net>
+    <net code="21" name="ADR0_C" class="Default">
+      <node ref="R302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U300" pin="15" pinfunction="ADDR0_15" pintype="passive"/>
+    </net>
+    <net code="22" name="ADR1_A" class="Default">
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U100" pin="14" pinfunction="ADDR1_14" pintype="passive"/>
+    </net>
+    <net code="23" name="ADR1_B" class="Default">
+      <node ref="R201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U200" pin="14" pinfunction="ADDR1_14" pintype="passive"/>
+    </net>
+    <net code="24" name="ADR1_C" class="Default">
+      <node ref="R301" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U300" pin="14" pinfunction="ADDR1_14" pintype="passive"/>
+    </net>
+    <net code="25" name="COMMON" class="Default">
+      <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="OUT_15" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="A_2" pintype="passive"/>
+    </net>
+    <net code="26" name="CS_P" class="Default">
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="CS+_20" pintype="passive"/>
+    </net>
+    <net code="27" name="DG" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="DGATE_1" pintype="passive"/>
+    </net>
+    <net code="28" name="EN_A_N" class="Default">
+      <node ref="J10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U100" pin="2" pinfunction="ON/OFF_2" pintype="passive"/>
+    </net>
+    <net code="29" name="EN_B_N" class="Default">
+      <node ref="J10" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="U200" pin="2" pinfunction="ON/OFF_2" pintype="passive"/>
+    </net>
+    <net code="30" name="EN_C_N" class="Default">
+      <node ref="J10" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="U300" pin="2" pinfunction="ON/OFF_2" pintype="passive"/>
+    </net>
+    <net code="31" name="FAULT" class="Default">
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="FLT_12" pintype="passive"/>
+    </net>
+    <net code="32" name="GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C100" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C101" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C200" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C201" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C300" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C301" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C32" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C40" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C41" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C600" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C601" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C602" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C603" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D103" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D203" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D303" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D51" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D52" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J10" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J10" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J11" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J13" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J14" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J15" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J16" pin="1" pinfunction="NEG_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J9" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="OVCLAMP_16" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U10" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="U100" pin="10" pinfunction="SGND_10" pintype="passive"/>
+      <node ref="U100" pin="3" pinfunction="VIN-_3" pintype="passive"/>
+      <node ref="U100" pin="4" pinfunction="VO-_4" pintype="passive"/>
+      <node ref="U100" pin="5" pinfunction="S-_5" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U11" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="U12" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U12" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="U13" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="U200" pin="10" pinfunction="SGND_10" pintype="passive"/>
+      <node ref="U200" pin="3" pinfunction="VIN-_3" pintype="passive"/>
+      <node ref="U200" pin="4" pinfunction="VO-_4" pintype="passive"/>
+      <node ref="U200" pin="5" pinfunction="S-_5" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U300" pin="10" pinfunction="SGND_10" pintype="passive"/>
+      <node ref="U300" pin="3" pinfunction="VIN-_3" pintype="passive"/>
+      <node ref="U300" pin="4" pinfunction="VO-_4" pintype="passive"/>
+      <node ref="U300" pin="5" pinfunction="S-_5" pintype="passive"/>
+    </net>
+    <net code="33" name="GRIP_12V" class="Default">
+      <node ref="F4" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="34" name="HG" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="HGATE_14" pintype="passive"/>
+    </net>
+    <net code="35" name="ILIM" class="Default">
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="ILIM_11" pintype="passive"/>
+    </net>
+    <net code="36" name="INA_ALERT" class="Default">
+      <node ref="J7" pin="3" pinfunction="ALERT_3" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="ALERT_3" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="ALERT_3" pintype="passive"/>
+      <node ref="U12" pin="3" pinfunction="ALERT_3" pintype="passive"/>
+      <node ref="U13" pin="3" pinfunction="ALERT_3" pintype="passive"/>
+    </net>
+    <net code="37" name="ISCP" class="Default">
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="ISCP_18" pintype="passive"/>
+    </net>
+    <net code="38" name="KN1" class="Default">
+      <node ref="R1" pin="3" pinfunction="K-_3" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="CS-_19" pintype="passive"/>
+      <node ref="U10" pin="9" pinfunction="IN-_9" pintype="passive"/>
+    </net>
+    <net code="39" name="KN100" class="Default">
+      <node ref="R100" pin="3" pinfunction="K-_3" pintype="passive"/>
+      <node ref="U11" pin="9" pinfunction="IN-_9" pintype="passive"/>
+    </net>
+    <net code="40" name="KN200" class="Default">
+      <node ref="R200" pin="3" pinfunction="K-_3" pintype="passive"/>
+      <node ref="U12" pin="9" pinfunction="IN-_9" pintype="passive"/>
+    </net>
+    <net code="41" name="KN300" class="Default">
+      <node ref="R300" pin="3" pinfunction="K-_3" pintype="passive"/>
+      <node ref="U13" pin="9" pinfunction="IN-_9" pintype="passive"/>
+    </net>
+    <net code="42" name="KP1" class="Default">
+      <node ref="R1" pin="2" pinfunction="K+_2" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="10" pinfunction="IN+_10" pintype="passive"/>
+    </net>
+    <net code="43" name="KP100" class="Default">
+      <node ref="R100" pin="2" pinfunction="K+_2" pintype="passive"/>
+      <node ref="U11" pin="10" pinfunction="IN+_10" pintype="passive"/>
+    </net>
+    <net code="44" name="KP200" class="Default">
+      <node ref="R200" pin="2" pinfunction="K+_2" pintype="passive"/>
+      <node ref="U12" pin="10" pinfunction="IN+_10" pintype="passive"/>
+    </net>
+    <net code="45" name="KP300" class="Default">
+      <node ref="R300" pin="2" pinfunction="K+_2" pintype="passive"/>
+      <node ref="U13" pin="10" pinfunction="IN+_10" pintype="passive"/>
+    </net>
+    <net code="46" name="LED51" class="Default">
+      <node ref="D51" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R51" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="47" name="LED52" class="Default">
+      <node ref="D52" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R52" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="48" name="LED103" class="Default">
+      <node ref="D103" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R103" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="49" name="LED203" class="Default">
+      <node ref="D203" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R203" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="50" name="LED303" class="Default">
+      <node ref="D303" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R303" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="51" name="LED_12V" class="Default">
+      <node ref="F6" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="52" name="M1_12V" class="Default">
+      <node ref="F11" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="53" name="M2_12V" class="Default">
+      <node ref="F12" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="54" name="M3_12V" class="Default">
+      <node ref="F13" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="55" name="M4_12V" class="Default">
+      <node ref="F14" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J14" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="56" name="M5_12V" class="Default">
+      <node ref="F15" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J15" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="57" name="M6_12V" class="Default">
+      <node ref="F16" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J16" pin="2" pinfunction="POS_2" pintype="passive"/>
+    </net>
+    <net code="58" name="OV" class="Default">
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="OV_5" pintype="passive"/>
+    </net>
+    <net code="59" name="PB_5V" class="Default">
+      <node ref="F2" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="60" name="PB_SCL" class="Default">
+      <node ref="J7" pin="2" pinfunction="SCL_2" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="SCL_5" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="SCL_5" pintype="passive"/>
+      <node ref="U12" pin="5" pinfunction="SCL_5" pintype="passive"/>
+      <node ref="U13" pin="5" pinfunction="SCL_5" pintype="passive"/>
+    </net>
+    <net code="61" name="PB_SDA" class="Default">
+      <node ref="J7" pin="1" pinfunction="SDA_1" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="U12" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="U13" pin="4" pinfunction="SDA_4" pintype="passive"/>
+    </net>
+    <net code="62" name="PI_5V" class="Default">
+      <node ref="F3" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="63" name="PUMP" class="Default">
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="CAP_23" pintype="passive"/>
+    </net>
+    <net code="64" name="ROT_12V" class="Default">
+      <node ref="F5" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="65" name="SLEW" class="Default">
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R10" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="66" name="TIMER" class="Default">
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="TMR_9" pintype="passive"/>
+    </net>
+    <net code="67" name="UV" class="Default">
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="UVLO_4" pintype="passive"/>
+    </net>
+    <net code="68" name="VCC_IC" class="Default">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="VS_22" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="EN_6" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="MODE_7" pintype="passive"/>
+    </net>
+    <net code="69" name="unconnected-(U1-EP-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="EP_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-IMON-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="IMON_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-NC-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-NC-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="NC_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-NC-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="NC_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-SW-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="SW_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U3-NC-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U100-ALERT-Pad12)" class="Default">
+      <node ref="U100" pin="12" pinfunction="ALERT_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U100-C2-Pad9)" class="Default">
+      <node ref="U100" pin="9" pinfunction="C2_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U100-SCL-Pad13)" class="Default">
+      <node ref="U100" pin="13" pinfunction="SCL_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U100-SDA-Pad11)" class="Default">
+      <node ref="U100" pin="11" pinfunction="SDA_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U100-T/C1-Pad6)" class="Default">
+      <node ref="U100" pin="6" pinfunction="T/C1_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U200-ALERT-Pad12)" class="Default">
+      <node ref="U200" pin="12" pinfunction="ALERT_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U200-C2-Pad9)" class="Default">
+      <node ref="U200" pin="9" pinfunction="C2_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U200-SCL-Pad13)" class="Default">
+      <node ref="U200" pin="13" pinfunction="SCL_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U200-SDA-Pad11)" class="Default">
+      <node ref="U200" pin="11" pinfunction="SDA_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U200-T/C1-Pad6)" class="Default">
+      <node ref="U200" pin="6" pinfunction="T/C1_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U300-ALERT-Pad12)" class="Default">
+      <node ref="U300" pin="12" pinfunction="ALERT_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U300-C2-Pad9)" class="Default">
+      <node ref="U300" pin="9" pinfunction="C2_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U300-SCL-Pad13)" class="Default">
+      <node ref="U300" pin="13" pinfunction="SCL_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U300-SDA-Pad11)" class="Default">
+      <node ref="U300" pin="11" pinfunction="SDA_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U300-T/C1-Pad6)" class="Default">
+      <node ref="U300" pin="6" pinfunction="T/C1_6" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

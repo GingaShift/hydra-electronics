@@ -1,0 +1,103 @@
+﻿Repère;Valeur proposée;Empreinte;Affectation;Broches dans l’ordre;X local mm;Y local mm;Angle °
+J1;XT90PW-M;HYDRA4:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal;Entrée et protection;1 = GND | 2 = 48V_RAW;16;69.45;90
+F1;1025HC30-R;HYDRA4:Eaton_1025HC_study;Entrée et protection;1 = 48V_RAW | 2 = 48V_F;27.2;55;0
+D1;TVS bidir TBD;HYDRA4:D_SMC;Entrée et protection;1 = 48V_F | 2 = GND;28;46.6;180
+C1;100n 100V;HYDRA4:C_1206_3216Metric;Entrée et protection;1 = 48V_F | 2 = GND;19;47.5;0
+Q1;N-MOS 100V SOA?;HYDRA4:TO-220-3_Vertical;Entrée et protection;1 = HG | 2 = 48V_F | 3 = COMMON;36.6;51;0
+Q2;N-MOS 100V SOA?;HYDRA4:TO-220-3_Vertical;Entrée et protection;1 = DG | 2 = 48V_POST | 3 = COMMON;52.7;51;180
+R1;1m / Kelvin;HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm;Entrée et protection;1 = 48V_POST | 2 = KP1 | 3 = KN1 | 4 = 48V_PROT;60.5;51;0
+U10;INA228 40h;HYDRA4:MSOP-10_3x3mm_P0.5mm;Entrée et protection;1 = GND | 2 = GND | 3 = INA_ALERT | 4 = PB_SDA | 5 = PB_SCL | 6 = 3V3_PB | 7 = GND | 8 = 48V_PROT | 9 = KN1 | 10 = KP1;59;61;0
+C600;100n;HYDRA4:C_0603_1608Metric;Entrée et protection;1 = 3V3_PB | 2 = GND;63.5;61;90
+C2;100n 100V;HYDRA4:C_1206_3216Metric;Entrée et protection;1 = 48V_PROT | 2 = GND;61;45;90
+U1;LM74930-Q1;HYDRA4:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm;Entrée et protection;1 = DG | 2 = COMMON | 3 = NC | 4 = UV | 5 = OV | 6 = VCC_IC | 7 = VCC_IC | 8 = NC | 9 = TIMER | 10 = NC | 11 = ILIM | 12 = FAULT | 13 = GND | 14 = HG | 15 = COMMON | 16 = GND | 17 = NC | 18 = ISCP | 19 = KN1 | 20 = CS_P | 21 = NC | 22 = VCC_IC | 23 = PUMP | 24 = 48V_POST | 25 = NC;43;65;0
+R2;10k;HYDRA4:R_1206_3216Metric;Entrée et protection;1 = 48V_F | 2 = VCC_IC;34;59;0
+R3;100k;HYDRA4:R_1206_3216Metric;Entrée et protection;1 = 48V_F | 2 = UV;50;59;0
+R4;1k50;HYDRA4:R_0603_1608Metric;Entrée et protection;1 = UV | 2 = GND;49;62;0
+R5;100k;HYDRA4:R_1206_3216Metric;Entrée et protection;1 = 48V_F | 2 = OV;50;65;0
+R6;1k02;HYDRA4:R_0603_1608Metric;Entrée et protection;1 = OV | 2 = GND;49;68;0
+R7;27k4;HYDRA4:R_0603_1608Metric;Entrée et protection;1 = ILIM | 2 = GND;42;71;90
+R8;49R9;HYDRA4:R_0603_1608Metric;Entrée et protection;1 = KP1 | 2 = CS_P;40;59;0
+R9;1k;HYDRA4:R_0603_1608Metric;Entrée et protection;1 = KP1 | 2 = ISCP;39.5;61;0
+R10;1k;HYDRA4:R_0603_1608Metric;Entrée et protection;1 = HG | 2 = SLEW;38;66;90
+D2;Zener 60V TBD;HYDRA4:D_SOD-123;Entrée et protection;1 = VCC_IC | 2 = GND;34;63;180
+C3;1u 100V;HYDRA4:C_1206_3216Metric;Entrée et protection;1 = VCC_IC | 2 = GND;45;59;0
+C4;330n 25V;HYDRA4:C_0603_1608Metric;Entrée et protection;1 = VCC_IC | 2 = PUMP;43;61;180
+C5;10n;HYDRA4:C_0603_1608Metric;Entrée et protection;1 = TIMER | 2 = GND;46;71;0
+C6;22n 100V;HYDRA4:C_1206_3216Metric;Entrée et protection;1 = SLEW | 2 = GND;34;68;0
+TP1;FAULT;HYDRA4:TestPoint_Pad_D1.5mm;Entrée et protection;1 = FAULT;39;71;0
+TP2;48V_PROT;HYDRA4:TestPoint_Pad_D1.5mm;Entrée et protection;1 = 48V_PROT;61;55;0
+TP3;GND;HYDRA4:TestPoint_Pad_D1.5mm;Entrée et protection;1 = GND;32;72;0
+U100;QSDW050A0B41-HZ;HYDRA4:OmniOn_QSDW050A0B41_HZ_study;ESC 1–2;1 = 48V_A | 2 = EN_A_N | 3 = GND | 4 = GND | 5 = GND | 6 = NC | 7 = 12V_A_RAW | 8 = 12V_A_RAW | 9 = NC | 10 = GND | 11 = NC | 12 = NC | 13 = NC | 14 = ADR1_A | 15 = ADR0_A;65;23;180
+R100;1m / Kelvin;HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm;ESC 1–2;1 = 12V_A_RAW | 2 = KP100 | 3 = KN100 | 4 = 12V_A;29;31.5;180
+U11;INA228 41h;HYDRA4:MSOP-10_3x3mm_P0.5mm;ESC 1–2;1 = GND | 2 = 3V3_PB | 3 = INA_ALERT | 4 = PB_SDA | 5 = PB_SCL | 6 = 3V3_PB | 7 = GND | 8 = 12V_A | 9 = KN100 | 10 = KP100;28;19;0
+C601;100n;HYDRA4:C_0603_1608Metric;ESC 1–2;1 = 3V3_PB | 2 = GND;32.5;19;90
+C101;470u 25V;HYDRA4:CP_Radial_D10.0mm_P5.00mm;ESC 1–2;1 = 12V_A_RAW | 2 = GND;26.5;12;0
+J11;XT60PW-F;HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal;ESC 1–2;1 = GND | 2 = M1_12V;9;9.4;90
+F11;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 1–2;1 = 12V_A | 2 = M1_12V;19;13;90
+J12;XT60PW-F;HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal;ESC 1–2;1 = GND | 2 = M2_12V;9;30.4;90
+F12;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 1–2;1 = 12V_A | 2 = M2_12V;19;34;-90
+R101;23k7;HYDRA4:R_0603_1608Metric;ESC 1–2;1 = ADR1_A | 2 = GND;27.4;36.5;90
+R102;10k;HYDRA4:R_0603_1608Metric;ESC 1–2;1 = ADR0_A | 2 = GND;30.6;36.5;90
+C100;100u 100V TBD;HYDRA4:CP_Radial_D10.0mm_P5.00mm;ESC 1–2;1 = 48V_A | 2 = GND;100.0;23;0
+F100;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 1–2;1 = 48V_PROT | 2 = 48V_A;102.5;11;180
+C102;1u 100V;HYDRA4:C_1206_3216Metric;ESC 1–2;1 = 48V_A | 2 = GND;102.5;31;0
+R103;4k7;HYDRA4:R_1206_3216Metric;ESC 1–2;1 = 12V_A | 2 = LED103;100.5;35;0
+D103;LED;HYDRA4:LED_0805_2012Metric;ESC 1–2;1 = GND | 2 = LED103;105.1;35;180
+U200;QSDW050A0B41-HZ;HYDRA4:OmniOn_QSDW050A0B41_HZ_study;ESC 3–4;1 = 48V_B | 2 = EN_B_N | 3 = GND | 4 = GND | 5 = GND | 6 = NC | 7 = 12V_B_RAW | 8 = 12V_B_RAW | 9 = NC | 10 = GND | 11 = NC | 12 = NC | 13 = NC | 14 = ADR1_B | 15 = ADR0_B;157;22;0
+R200;1m / Kelvin;HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm;ESC 3–4;1 = 12V_B_RAW | 2 = KP200 | 3 = KN200 | 4 = 12V_B;194;13;0
+U12;INA228 44h;HYDRA4:MSOP-10_3x3mm_P0.5mm;ESC 3–4;1 = 3V3_PB | 2 = GND | 3 = INA_ALERT | 4 = PB_SDA | 5 = PB_SCL | 6 = 3V3_PB | 7 = GND | 8 = 12V_B | 9 = KN200 | 10 = KP200;193;35;0
+C602;100n;HYDRA4:C_0603_1608Metric;ESC 3–4;1 = 3V3_PB | 2 = GND;197.5;35;90
+C201;470u 25V;HYDRA4:CP_Radial_D10.0mm_P5.00mm;ESC 3–4;1 = 12V_B_RAW | 2 = GND;191.5;25;0
+J13;XT60PW-F;HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal;ESC 3–4;1 = GND | 2 = M3_12V;215;15.6;-90
+F13;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 3–4;1 = 12V_B | 2 = M3_12V;205;14;90
+J14;XT60PW-F;HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal;ESC 3–4;1 = GND | 2 = M4_12V;215;35.6;-90
+F14;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 3–4;1 = 12V_B | 2 = M4_12V;205;32;-90
+R201;23k7;HYDRA4:R_0603_1608Metric;ESC 3–4;1 = ADR1_B | 2 = GND;192.4;5;90
+R202;10k;HYDRA4:R_0603_1608Metric;ESC 3–4;1 = ADR0_B | 2 = GND;195.6;5;90
+C200;100u 100V TBD;HYDRA4:CP_Radial_D10.0mm_P5.00mm;ESC 3–4;1 = 48V_B | 2 = GND;122.5;22;180
+F200;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 3–4;1 = 48V_PROT | 2 = 48V_B;120;10;0
+C202;1u 100V;HYDRA4:C_1206_3216Metric;ESC 3–4;1 = 48V_B | 2 = GND;120;30;0
+R203;4k7;HYDRA4:R_1206_3216Metric;ESC 3–4;1 = 12V_B | 2 = LED203;118;34;0
+D203;LED;HYDRA4:LED_0805_2012Metric;ESC 3–4;1 = GND | 2 = LED203;122.6;34;180
+U300;QSDW050A0B41-HZ;HYDRA4:OmniOn_QSDW050A0B41_HZ_study;ESC 5–6;1 = 48V_C | 2 = EN_C_N | 3 = GND | 4 = GND | 5 = GND | 6 = NC | 7 = 12V_C_RAW | 8 = 12V_C_RAW | 9 = NC | 10 = GND | 11 = NC | 12 = NC | 13 = NC | 14 = ADR1_C | 15 = ADR0_C;157;64;0
+R300;1m / Kelvin;HYDRA4:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm;ESC 5–6;1 = 12V_C_RAW | 2 = KP300 | 3 = KN300 | 4 = 12V_C;194;55;0
+U13;INA228 45h;HYDRA4:MSOP-10_3x3mm_P0.5mm;ESC 5–6;1 = 3V3_PB | 2 = 3V3_PB | 3 = INA_ALERT | 4 = PB_SDA | 5 = PB_SCL | 6 = 3V3_PB | 7 = GND | 8 = 12V_C | 9 = KN300 | 10 = KP300;193;77;0
+C603;100n;HYDRA4:C_0603_1608Metric;ESC 5–6;1 = 3V3_PB | 2 = GND;197.5;77;90
+C301;470u 25V;HYDRA4:CP_Radial_D10.0mm_P5.00mm;ESC 5–6;1 = 12V_C_RAW | 2 = GND;191.5;67;0
+J15;XT60PW-F;HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal;ESC 5–6;1 = GND | 2 = M5_12V;215;57.6;-90
+F15;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 5–6;1 = 12V_C | 2 = M5_12V;205;54;90
+J16;XT60PW-F;HYDRA4:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal;ESC 5–6;1 = GND | 2 = M6_12V;215;77.6;-90
+F16;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 5–6;1 = 12V_C | 2 = M6_12V;205;72;-90
+R301;23k7;HYDRA4:R_0603_1608Metric;ESC 5–6;1 = ADR1_C | 2 = GND;192.4;47;90
+R302;10k;HYDRA4:R_0603_1608Metric;ESC 5–6;1 = ADR0_C | 2 = GND;195.6;47;90
+C300;100u 100V TBD;HYDRA4:CP_Radial_D10.0mm_P5.00mm;ESC 5–6;1 = 48V_C | 2 = GND;122.5;64;180
+F300;1025HC20-R;HYDRA4:Eaton_1025HC_study;ESC 5–6;1 = 48V_PROT | 2 = 48V_C;120;52;0
+C302;1u 100V;HYDRA4:C_1206_3216Metric;ESC 5–6;1 = 48V_C | 2 = GND;120;72;0
+R303;4k7;HYDRA4:R_1206_3216Metric;ESC 5–6;1 = 12V_C | 2 = LED303;118;76;0
+D303;LED;HYDRA4:LED_0805_2012Metric;ESC 5–6;1 = GND | 2 = LED303;122.6;76;180
+J10;ARM A B C;HYDRA4:PinHeader_2x03_P2.54mm_Vertical;Auxiliaires et interfaces;1 = EN_A_N | 2 = GND | 3 = EN_B_N | 4 = GND | 5 = EN_C_N | 6 = GND;109.9;36;0
+J8;AUX EXT;HYDRA4:Cable_4;Auxiliaires et interfaces;1 = 48V_AUX | 2 = GND | 3 = GND | 4 = 12V_AUX;74;55.8;0
+F8;7A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 48V_PROT | 2 = 48V_AUX;72;60.8;180
+C40;10u 25V;HYDRA4:C_1206_3216Metric;Auxiliaires et interfaces;1 = 12V_AUX | 2 = GND;81;60.8;0
+J9;LOG EXT;HYDRA4:Cable_4;Auxiliaires et interfaces;1 = 48V_LOG | 2 = GND | 3 = GND | 4 = 5V_SYS;74;73;0
+F9;3A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 48V_PROT | 2 = 48V_LOG;72;78;180
+C41;10u 25V;HYDRA4:C_1206_3216Metric;Auxiliaires et interfaces;1 = 5V_SYS | 2 = GND;81;78;0
+J4;Mini-Fit GRIP;HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical;Auxiliaires et interfaces;1 = GRIP_12V | 2 = GND;89;48.5;0
+F4;6A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 12V_AUX | 2 = GRIP_12V;89;60;0
+J5;Mini-Fit ROT;HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical;Auxiliaires et interfaces;1 = ROT_12V | 2 = GND;99;48.5;0
+F5;3A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 12V_AUX | 2 = ROT_12V;99;60;0
+J6;Mini-Fit LED;HYDRA4:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical;Auxiliaires et interfaces;1 = LED_12V | 2 = GND;109;48.5;0
+F6;4A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 12V_AUX | 2 = LED_12V;109;60;0
+J2;MB 5V;HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical;Auxiliaires et interfaces;1 = PB_5V | 2 = GND;90;71;0
+F2;1A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 5V_SYS | 2 = PB_5V;90;65;0
+J3;NAV 5V;HYDRA4:Molex_Micro-Fit_3.0_43650-0221_1x02_P3.00mm_Vertical;Auxiliaires et interfaces;1 = PI_5V | 2 = GND;103;71;0
+F3;7A / DC ?;HYDRA4:Fuse_Littelfuse-NANO2-451_453;Auxiliaires et interfaces;1 = 5V_SYS | 2 = PI_5V;103;65;0
+J7;MB J2;HYDRA4:Molex_Micro-Latch_53253-0470_1x04_P2.00mm_Vertical;Auxiliaires et interfaces;1 = PB_SDA | 2 = PB_SCL | 3 = INA_ALERT | 4 = GND;108;81;0
+U3;AP2112K-3.3;HYDRA4:SOT-23-5;Auxiliaires et interfaces;1 = 5V_SYS | 2 = GND | 3 = 5V_SYS | 4 = NC | 5 = 3V3_PB;59;70;0
+C31;1u;HYDRA4:C_0603_1608Metric;Auxiliaires et interfaces;1 = 5V_SYS | 2 = GND;55;71;90
+C32;1u;HYDRA4:C_0603_1608Metric;Auxiliaires et interfaces;1 = 3V3_PB | 2 = GND;62.6;71;90
+R51;1k;HYDRA4:R_1206_3216Metric;Auxiliaires et interfaces;1 = 5V_SYS | 2 = LED51;60;77;0
+D51;LED;HYDRA4:LED_0805_2012Metric;Auxiliaires et interfaces;1 = GND | 2 = LED51;64.6;77;180
+R52;4k7;HYDRA4:R_1206_3216Metric;Auxiliaires et interfaces;1 = 12V_AUX | 2 = LED52;75;65.6;0
+D52;LED;HYDRA4:LED_0805_2012Metric;Auxiliaires et interfaces;1 = GND | 2 = LED52;79.6;65.6;180
+TP4;3V3_PB;HYDRA4:TestPoint_Pad_D1.5mm;Auxiliaires et interfaces;1 = 3V3_PB;64;66;0
