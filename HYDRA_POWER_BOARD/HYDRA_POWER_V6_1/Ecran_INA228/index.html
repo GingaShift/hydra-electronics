@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Écran de contrôle INA228</title>
+<meta name="claude:search" content="Maquette animée d'un écran de contrôle pour la carte de puissance d'un robot sous-marin. Sept capteurs INA228, un pour l'entrée et un par moteur, affichent courant, tension, puissance et température en direct, avec courbes, seuils et alertes. On lance des scénarios comme plein gaz ou moteur bloqué, et on suit une mesure octet par octet jusqu'à la Main Board. Fond noir, courbes bleues. Power monitoring dashboard, I2C telemetry simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{--bg:#090a0d;--ink:#f1f2f5;--dim:#a9afbd;--line:#2a2e39;--panel:#14161d;--mask:#12206e;--data:#4c9dff;--warn:#fbb315;--crit:#ff6b62;--ok:#5bd6a4}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.4vw,44px)}h2{font-size:clamp(28px,3vw,40px)}h3{font-size:24px}
+p{margin:0;max-width:68ch}
+.wrap{max-width:1360px;margin:auto;padding-inline:max(16px,2.4vw)}
+header{padding-block:20px 14px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline}
+header p{color:var(--dim)}
+.simu{background:var(--warn);color:#090a0d;font-weight:600;border-radius:4px;padding:2px 10px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:14px}
+button{min-height:44px;padding:0 15px;border-radius:6px;border:1px solid #3a4050;background:var(--panel);color:var(--ink);font:500 16px Barlow,sans-serif;cursor:pointer}
+button:hover{background:#20242f}
+button[aria-pressed=true]{background:var(--ink);color:#090a0d;border-color:var(--ink)}
+:focus-visible{outline:3px solid #7fb2ff;outline-offset:2px}
+.ctl label{display:flex;align-items:center;gap:12px;flex:1 1 300px;font-weight:500;white-space:nowrap}
+input[type=range]{flex:1;height:44px;accent-color:var(--data);margin:0;min-width:80px}
+#msg{background:var(--mask);border-radius:6px;padding:12px 16px;font-size:18px;min-height:3.9em;max-width:none;display:flex;align-items:center}
+#flow{margin-top:14px;display:block;width:100%;height:auto}
+#flow text{font-family:Barlow,sans-serif;fill:var(--ink)}
+#flow .d{fill:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;grid-auto-flow:column;gap:12px;margin-top:14px}.ch:first-child{grid-row:span 2;grid-template-rows:auto auto auto 1fr auto}.ch:first-child canvas{height:100%;min-height:132px}.ch:first-child .big{font-size:84px}
+.ch{background:var(--panel);border-radius:8px;padding:16px;display:grid;gap:10px;align-content:start}
+.ch .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.ch small{color:var(--dim);font-size:14px;display:block;line-height:1.35}
+.st{white-space:nowrap;font-weight:600;font-size:15px;color:var(--ok)}.st.w{color:var(--warn)}.st.c{color:var(--crit)}.st.o{color:var(--dim)}
+.big{font:600 60px/1 "Barlow Condensed",sans-serif}.big span{font-size:28px;color:var(--dim);margin-left:6px}
+.vals{display:grid;grid-template-columns:repeat(3,auto);gap:4px 12px;justify-content:space-between}
+.vals b{display:block;font:600 24px/1.1 "Barlow Condensed",sans-serif;white-space:nowrap}
+canvas{width:100%;height:104px;display:block;touch-action:pan-y}
+#tip{position:fixed;pointer-events:none;background:#f1f2f5;color:#090a0d;border-radius:4px;padding:4px 9px;font-size:14px;font-weight:500;z-index:5;display:none;white-space:nowrap}
+section{padding-block:52px 0}section:last-of-type{padding-bottom:56px}
+section>.wrap>p{margin-top:10px;color:var(--dim)}
+.pick{display:flex;flex-wrap:wrap;gap:8px 28px;margin-block:20px}.pick div{display:flex;flex-wrap:wrap;gap:8px}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.chain li{background:var(--panel);border-radius:8px;padding:16px;display:grid;gap:8px;align-content:start;transition:background .25s}
+.chain li.on{background:var(--mask)}
+.chain h3{font-size:22px}.chain code{font:500 17px/1.45 ui-monospace,Consolas,monospace;color:#cfe1ff;overflow-wrap:anywhere}
+.chain p{font-size:15px;color:#c9cedb}
+.scroll{overflow-x:auto;margin-top:18px}table{width:100%;border-collapse:collapse;min-width:640px}
+td,th{text-align:left;padding:10px 16px 10px 0;border-top:1px solid var(--line)}th{color:var(--dim);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px}
+ul.l{margin:14px 0 0;padding:0;list-style:none}ul.l li{padding:10px 0;border-top:1px solid var(--line)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-template-rows:none}.ch:first-child{grid-column:1/-1;grid-row:auto}.ch:first-child canvas{height:132px}.chain{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}.ch:first-child{grid-column:auto}button{padding:0 12px}.fw{overflow-x:auto}#flow{min-width:720px}#msg{font-size:17px;min-height:6em}}
+</style></head><body>
+<header class="wrap"><h1>Contrôle puissance HYDRA</h1><span class="simu">Simulation</span><p>Maquette de l'écran du poste de pilotage, avec les sept INA228 de la V6 : un à l'entrée, un par moteur.</p></header>
+<main>
+<div class="wrap">
+<div class="ctl" id="sc" role="group" aria-label="Scénarios"></div>
+<div class="ctl"><label for="th">Poussée <input id="th" type="range" min="0" max="13" step="0.1" value="5"><output id="tho"></output></label><button id="pause" aria-pressed="false">Pause</button></div>
+<p id="msg" aria-live="polite"></p>
+<div class="fw"><svg id="flow" viewBox="0 0 1300 346" role="img" aria-label="Répartition de la puissance entre les trois branches, les six moteurs et les auxiliaires"></svg></div>
+<div class="grid" id="grid"></div>
+</div>
+<section><div class="wrap"><h2>Comment la Main Board va chercher une mesure</h2>
+<p>Les sept INA228 partagent les deux mêmes fils I²C. Chacun a son adresse, donc la Main Board les interroge l'un après l'autre. Choisis une mesure et suis-la.</p>
+<div class="pick"><div id="pi" role="group" aria-label="Capteur"></div><div id="pq" role="group" aria-label="Mesure"></div></div>
+<ol class="chain" id="chain"></ol></div></section>
+<section><div class="wrap"><h2>Toutes les mesures</h2><div class="scroll"><table><thead><tr><th>Capteur</th><th>Adresse</th><th>Courant</th><th>Tension</th><th>Puissance</th><th>Tension du shunt</th><th>Température puce</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
+<section><div class="wrap two"><div><h2>Ce que l'écran ne dit pas</h2><ul class="l">
+<li>Chaque moteur a son capteur, mais les convertisseurs A, B et C n'en ont pas. Leur courant de sortie est la somme de leurs deux moteurs.</li>
+<li>La pince, la rotation, les lampes et le 5 V n'ont pas d'INA228. Leur puissance est estimée : entrée moins les six moteurs, avec un rendement de 95,6 %.</li>
+<li>Le capteur mesure et alerte. Ce sont les fusibles et le LM74930 qui coupent.</li></ul></div>
+<div><h2>Ce qui est réel, ce qui est supposé</h2><ul class="l">
+<li><b>Vérifié sur le schéma et la datasheet :</b> adresses, shunts, registres et formules de conversion.</li>
+<li><b>Simulé :</b> toutes les valeurs affichées, les températures et la réaction des moteurs.</li>
+<li><b>Proposé, à valider :</b> les seuils d'alerte (15 A par moteur, 25 A en entrée, 43 V et 11,4 V), dix mesures par seconde et la mise en page.</li>
+<li><b>À écrire :</b> le programme de la Main Board et la liaison jusqu'à l'écran de surface.</li></ul></div></div></section>
+</main><div id="tip"></div>
+<script>
+const $=i=>document.getElementById(i),f=(x,n=1)=>x.toFixed(n).replace('.',',').replace('-','−'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const CH=[{k:'E',n:'Entrée 48 V',a:0x40,u:'U10',r:1,sub:'Toute la carte',max:40,lim:25},...[1,2,3,4,5,6].map(m=>({k:'M'+m,n:'Moteur '+m,a:0x40+m,u:'U1'+m,r:1,sub:'Branche '+'ABC'[(m-1)>>1],max:40,lim:15}))];
+const LSB=64/2**19,N=600,ETA=.956;
+const SC={
+repos:{n:'Repos',m:[0,0,0,0,0,0],t:0,s:"Les moteurs sont à l'arrêt. Il ne reste que l'électronique et les petites alimentations sur le 48 V."},
+crois:{n:'Croisière',m:[5,5,5,5,5,5],t:5,s:"Le ROV avance tranquillement. Les six moteurs consomment à peu près la même chose : c'est le signe que tout va bien."},
+vir:{n:'Virage',m:[9,8,4,4,1.5,2],s:"Le ROV tourne. Les moteurs 1 et 2 travaillent plus que les 5 et 6 : le déséquilibre est normal, il vient de la commande."},
+gaz:{n:'Plein gaz',m:[13,13,13,13,13,13],t:13,s:"Six moteurs à 13 A, la limite logicielle prévue. L'entrée arrive au bord du budget de 25 A."},
+bloc:{n:'Moteur 3 bloqué',m:[5,5,5,5,5,5],t:5,s:"Une hélice se bloque. Le courant du moteur 3 s'envole, les cinq autres ne bougent pas : on sait tout de suite quel moteur vérifier."},
+fus:{n:'Fusible FB fondu',m:[5,5,5,5,5,5],t:5,s:"Le convertisseur B n'est plus alimenté. Les moteurs 3 et 4 tombent à 0 V ensemble : la panne vient de la branche, pas d'un moteur. Les quatre autres continuent."},
+bas:{n:'48 V trop faible',m:[7,7,7,7,7,7],t:7,s:"L'alimentation de surface faiblit. Plus la tension baisse, plus le courant monte pour fournir la même puissance."},
+arm:{n:'Arrêt moteurs',m:[5,5,5,5,5,5],t:5,s:"Le signal ARM est coupé. Les six moteurs tombent à 0 V, et le 48 V reste présent pour l'électronique."}};
+let sc='crois',t0=0,T=0,paused=false,cur=[5,5,5,5,5,5],blown=false,vs=48,on=[1,1,1],R,hist=CH.map(()=>[]),msgT='',phase=0,hov=null;
+const noise=a=>(Math.random()-.5)*2*a;
+function step(dt){T+=dt;const s=SC[sc],e=T-t0,th=+$('th').value;
+ let tg=s.t===undefined?s.m.map(x=>x):s.m.map(()=>th);let txt=s.s;
+ if(sc=='bloc'){if(e>1.5&&!blown){tg[2]=40;if(e>9){blown=true}}if(blown){tg[2]=0;cur[2]=0;txt="Le fusible F13 a fondu : le moteur 3 affiche 0 V alors que le moteur 4, sur la même branche, garde ses 12 V. On sait donc que c'est le fusible. En vrai, à 40 A, la datasheet donne 60 s maximum ; ici le temps est accéléré."}}
+ const off=[sc=='arm',sc=='arm'||sc=='fus',sc=='arm'];
+ on=on.map((v,i)=>off[i]?Math.max(0,v-dt*5):Math.min(1,v+dt*2));
+ const vt=sc=='bas'?44.2:48;vs+=(vt-vs)*Math.min(1,dt*.6);
+ cur=cur.map((c,i)=>c+(tg[i]-c)*Math.min(1,dt*(sc=='bloc'&&i==2?4:1.8)));
+ const br=cur.map((c,m)=>{const k=on[m>>1],dead=blown&&m==2,raw=k<.02||dead?0:k*(c+.2),I=raw?Math.max(0,raw*(1+noise(.02))+noise(.04)):0;const V=k<.02||dead?0:k*12-I*.006+noise(.008);return{I,V:Math.max(0,V)}});
+ const aux=62+8*Math.sin(T*.35)+noise(1.2),P=br.reduce((a,b)=>a+b.I*b.V/ETA,0)+aux;
+ let V=vs;for(let i=0;i<12;i++)V=vs-.16*P/V;
+ const all=[{I:P/V+noise(.03),V:V+noise(.02)},...br];
+ R=all.map((x,i)=>{const o={I:x.I,V:x.V,P:x.I*x.V,s:x.I*CH[i].r,T:(R?R[i].T:36)};o.T+=((33+x.I*(i?.8:.7))-o.T)*Math.min(1,dt*.05);hist[i].push(o);if(hist[i].length>N)hist[i].shift();return o});
+ R.aux=Math.max(0,R[0].P-R.slice(1).reduce((a,o)=>a+o.P,0)/ETA);
+ if(txt!=msgT){msgT=txt;$('msg').textContent=txt}}
+function state(i){const o=R[i];if(i){const m=i-1,vo=R[(m^1)+1].V;if(o.V<1)return vo>6?['c','✕ Fusible fondu']:['o','○ Coupé'];if(o.I>20)return['c','✕ Surcharge'];if(o.I>15)return['w','▲ Élevé'];if(o.V<11.4)return['w','▲ 12 V bas'];return['','● Normal']}
+ if(o.V<41)return['c','✕ 48 V critique'];if(o.I>29)return['c','✕ Surcharge'];if(o.V<43)return['w','▲ 48 V bas'];if(o.I>25)return['w','▲ Budget dépassé'];return['','● Normal']}
+$('grid').innerHTML=CH.map((c,i)=>`<article class="ch"><div class="top"><div><h3>${c.n}</h3><small>${c.sub}, ${c.u}</small></div><span class="st" id="s${i}"></span></div><div class="big"><b id="i${i}"></b><span>A</span></div><div class="vals"><div><small>Tension</small><b id="v${i}"></b></div><div><small>Puissance</small><b id="p${i}"></b></div><div><small>Puce</small><b id="t${i}"></b></div></div><canvas id="c${i}" data-i="${i}" role="img" aria-label="Courant de ${c.n} sur 60 secondes"></canvas><small>Courant sur 60 s, alerte à ${c.lim} A</small></article>`).join('');
+$('sc').innerHTML=Object.entries(SC).map(([k,s])=>`<button data-s="${k}">${s.n}</button>`).join('');
+function setSc(k){sc=k;t0=T;blown=false;const s=SC[k];if(s.t!==undefined)$('th').value=s.t;$('th').disabled=s.t===undefined;lab();document.querySelectorAll('#sc button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==k))}
+function lab(){$('tho').textContent=$('th').disabled?'réglée par le virage':f(+$('th').value)+' A par moteur'}
+$('sc').onclick=e=>{const k=e.target.dataset.s;if(k){setSc(k);if(paused)$('pause').click()}};
+$('th').oninput=()=>{if(sc=='repos'||sc=='gaz')setScKeep('crois');lab()};
+function setScKeep(k){const v=$('th').value;setSc(k);$('th').value=v;lab()}
+$('pause').onclick=()=>{paused=!paused;$('pause').setAttribute('aria-pressed',paused);$('pause').textContent=paused?'Reprendre':'Pause'};
+function draw(i){const c=$('c'+i),w=c.clientWidth,h=c.clientHeight,d=Math.min(2,devicePixelRatio||1);if(c.width!=Math.round(w*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}
+ const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);const m=CH[i].max,L=26,y=v=>h-6-(h-14)*Math.min(1,v/m),x=j=>L+(w-L-4)*(j+N-hist[i].length)/(N-1);
+ g.font='13px Barlow,sans-serif';g.fillStyle='#a9afbd';g.textBaseline='middle';g.lineWidth=1;g.strokeStyle='#2a2e39';
+ for(const v of [0,m/2,m]){g.beginPath();g.moveTo(L,y(v)+.5);g.lineTo(w,y(v)+.5);g.stroke();g.fillText(v,0,y(v))}
+ g.strokeStyle='#fbb315';g.setLineDash([5,4]);g.beginPath();g.moveTo(L,y(CH[i].lim));g.lineTo(w,y(CH[i].lim));g.stroke();g.setLineDash([]);
+ g.strokeStyle='#4c9dff';g.lineWidth=2;g.lineJoin='round';g.beginPath();hist[i].forEach((o,j)=>j?g.lineTo(x(j),y(o.I)):g.moveTo(x(j),y(o.I)));g.stroke();
+ if(hov!==null){const j=Math.max(0,Math.min(hist[i].length-1,Math.round((hov)*(N-1))-(N-hist[i].length))),X=x(j),o=hist[i][j];g.strokeStyle='#f1f2f5';g.lineWidth=1;g.beginPath();g.moveTo(X,4);g.lineTo(X,h-6);g.stroke();g.fillStyle='#4c9dff';g.beginPath();g.arc(X,y(o.I),4,0,7);g.fill();return o}}
+document.querySelectorAll('canvas').forEach(c=>{const mv=e=>{const r=c.getBoundingClientRect();hov=Math.max(0,Math.min(1,(e.clientX-r.left-26)/(r.width-30)));const o=draw(+c.dataset.i);const t=$('tip');t.style.display='block';t.textContent=`Il y a ${Math.round((1-hov)*60)} s : ${f(o.I)} A, ${f(o.V)} V`;t.style.left=Math.max(6,Math.min(innerWidth-t.offsetWidth-6,e.clientX+12))+'px';t.style.top=(e.clientY-38)+'px'};c.onpointermove=mv;c.onpointerdown=mv;c.onpointerleave=()=>{hov=null;$('tip').style.display='none';paint()}});
+function flow(){const col=s=>s=='c'?'#ff6b62':s=='w'?'#fbb315':'#4c9dff',W=p=>p<1?0:Math.max(2,Math.min(26,p/22)),s0=state(0)[0],ps=W(R[0].P),Y=173;let o='';
+ const pipe=(d,p,c,v)=>{o+=`<path d="${d}" stroke="${p<1?'#3a4050':c}" stroke-opacity="${p<1?1:.28}" stroke-width="${W(p)||2}" fill="none" ${p<1?'stroke-dasharray="3 7"':''}/>`;if(p>=1)o+=`<path d="${d}" stroke="${c}" stroke-width="3" stroke-dasharray="4 20" stroke-dashoffset="${-phase*v}" stroke-linecap="round" fill="none"/>`};
+ pipe(`M130 ${Y}H350`,R[0].P,col(s0),R[0].I*2.2);
+ [0,1,2].forEach(b=>{const m=[1+2*b,2+2*b],p=R[m[0]].P+R[m[1]].P,y=42+b*96,I=R[m[0]].I+R[m[1]].I;
+  pipe(`M490 ${Y}C550 ${Y} 540 ${y} 600 ${y}`,p,'#4c9dff',Math.min(60,p/14+6));
+  m.forEach((i,k)=>{const yy=y-22+k*44,st=state(i)[0];pipe(`M740 ${y}C800 ${y} 790 ${yy} 850 ${yy}H930`,R[i].P,col(st),Math.min(60,R[i].P/8+6));
+   if(R[i].P<1&&st=='c')o+=`<text x="866" y="${yy+8}" font-size="24" font-weight="600" style="fill:#ff6b62">✕</text>`;
+   o+=`<text x="946" y="${yy+7}" font-size="20" font-weight="600">${CH[i].n}</text><text x="1190" y="${yy+7}" font-size="22" font-weight="600" text-anchor="end">${R[i].P<1?0:Math.round(R[i].P)} W</text><text class="d" x="1296" y="${yy+7}" font-size="18" text-anchor="end">${f(R[i].I)} A</text>`});
+  o+=`<rect x="600" y="${y-30}" width="140" height="60" rx="8" fill="#14161d"/><text x="670" y="${y-5}" font-size="18" font-weight="600" text-anchor="middle">Branche ${'ABC'[b]}</text><text class="d" x="670" y="${y+17}" font-size="16" text-anchor="middle">${f(I)} A</text>`});
+ pipe(`M490 ${Y}C560 ${Y} 540 326 620 326H930`,R.aux,'#4c9dff',12);
+ o+=`<text x="946" y="333" font-size="20" font-weight="600">Auxiliaires</text><text x="1190" y="333" font-size="22" font-weight="600" text-anchor="end">${Math.round(R.aux)} W</text><text class="d" x="1296" y="333" font-size="16" text-anchor="end">estimés</text>`;
+ o+=`<text x="0" y="${Y-8}" font-size="20" font-weight="600">Câble 48 V</text><text class="d" x="0" y="${Y+14}" font-size="16">${f(R[0].V)} V</text><rect x="350" y="${Y-44}" width="140" height="88" rx="8" fill="#12206e"/><text x="420" y="${Y-10}" font-size="17" font-weight="600" text-anchor="middle">Power Board</text><text x="420" y="${Y+20}" font-size="26" font-weight="600" text-anchor="middle">${Math.round(R[0].P)} W</text><text class="d" x="240" y="${Y-22-ps/2}" font-size="16" text-anchor="middle">${f(R[0].I)} A mesurés par U10</text>`;$('flow').innerHTML=o}
+let pi=1,pq='I',snap=null,stp=0;
+const Q={I:['Courant',0x07,3],V:['Tension',0x05,3],P:['Puissance',0x08,3],T:['Température',0x06,2]};
+$('pi').innerHTML=CH.map((c,i)=>`<button data-i="${i}">${c.n}</button>`).join('');$('pq').innerHTML=Object.entries(Q).map(([k,q])=>`<button data-q="${k}">${q[0]}</button>`).join('');
+$('pi').onclick=e=>{if(e.target.dataset.i){pi=+e.target.dataset.i;pickUp()}};$('pq').onclick=e=>{if(e.target.dataset.q){pq=e.target.dataset.q;pickUp()}};
+const hx=(n,l=2)=>n.toString(16).toUpperCase().padStart(l,'0');
+function pickUp(){document.querySelectorAll('#pi button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==pi));document.querySelectorAll('#pq button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.q==pq));
+ const o=R[pi],c=CH[pi],q=Q[pq];let raw,reg,calc,res;
+ if(pq=='I'){raw=Math.round(o.I/LSB);reg=raw*16;res=f(raw*LSB,2)+' A';calc=`${raw} × 122,07 µA`}
+ if(pq=='V'){raw=Math.round(o.V/195.3125e-6);reg=raw*16;res=f(raw*195.3125e-6,2)+' V';calc=`${raw} × 195,3125 µV`}
+ if(pq=='P'){raw=Math.round(o.P/(3.2*LSB));reg=raw;res=f(raw*3.2*LSB,1)+' W';calc=`${raw} × 3,2 × 122,07 µA`}
+ if(pq=='T'){raw=Math.round(o.T/.0078125);reg=raw;res=f(raw*.0078125,1)+' °C';calc=`${raw} × 7,8125 m°C`}
+ const by=hx(reg,q[2]*2).match(/../g).join(' ');
+ const first={I:[`Le courant traverse le shunt de ${f(c.r)} mΩ`,`${f(o.I,2)} A → ${f(o.s,2)} mV`,`${c.u} mesure cette toute petite tension.`],V:[`${c.u} lit la tension du rail`,`${f(o.V,2)} V`,`Sa broche VBUS est reliée ${pi?'après le fusible du moteur : 0 V veut dire fusible fondu ou branche coupée':'au 48 V protégé'}.`],P:[`${c.u} multiplie lui-même`,`${f(o.V,2)} V × ${f(o.I,2)} A`,'Le calcul est fait dans la puce.'],T:[`${c.u} prend sa propre température`,`${f(o.T)} °C`,"C'est celle de la puce, pas celle du convertisseur."]}[pq];
+ const L=[first,['La Main Board pose la question',`0x${hx(c.a)}, registre 0x${hx(q[1])}`,`Elle appelle ${c.u} par son adresse, via J7.`],["L'INA228 répond",by,`${q[2]} octets sur le fil SDA.`+(pq=='I'||pq=='V'?' Les 4 derniers bits sont vides.':'')],['La Main Board convertit',calc,'Un entier brut devient une vraie grandeur physique.'],["L'écran affiche",res,`${c.n}, ${q[0].toLowerCase()}. L'opération recommence dix fois par seconde.`]];
+ $('chain').innerHTML=L.map((l,k)=>`<li><h3>${k+1}. ${l[0]}</h3><code>${l[1]}</code><p>${l[2]}</p></li>`).join('');stp=0;hl()}
+function hl(){[...$('chain').children].forEach((l,k)=>l.classList.toggle('on',k==stp))}
+let nx=0;function paint(){R.forEach((o,i)=>{const s=state(i);$('s'+i).className='st '+s[0];$('s'+i).textContent=s[1];$('i'+i).textContent=f(Math.max(0,o.I));$('v'+i).textContent=f(o.V)+' V';$('p'+i).textContent=Math.round(o.P)+' W';$('t'+i).textContent=Math.round(o.T)+' °C';draw(i)});
+ $('tb').innerHTML=CH.map((c,i)=>{const o=R[i];return`<tr><td>${c.n} (${c.u})</td><td>0x${hx(c.a)}</td><td>${f(o.I,2)} A</td><td>${f(o.V,2)} V</td><td>${f(o.P,0)} W</td><td>${f(o.s,2)} mV</td><td>${f(o.T)} °C</td></tr>`}).join('')}
+setSc('crois');for(let i=0;i<N;i++)step(.1);t0=T;pickUp();paint();flow();
+let last=performance.now(),acc=0,tick=0,ch=0;function loop(n){const dt=Math.min(.25,(n-last)/1000);last=n;if(!paused){acc+=dt;if(!calm)phase+=dt;let k=0;while(acc>=.1&&k<4){step(.1);acc-=.1;tick++;k++}if(k){if(!calm||tick%5==0)paint()}if(!calm||k)flow();ch+=dt;if(ch>1.3){ch=0;stp++;if(stp>5)pickUp();else hl()}}requestAnimationFrame(loop)}requestAnimationFrame(loop);
+addEventListener('resize',paint);
+</script></body></html>
