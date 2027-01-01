@@ -1,0 +1,5 @@
+regime,Convertisseurs moteurs,TRACO,ESC (hypothèse),"Raspberry Pi, Main Board, caméras","MOSFET, fusibles, shunts, cuivre"
+Désarmé (moteurs coupés),4.2,4.2,0.0,8,0.5
+"À vide (moteurs armés, arrêtés)",22.2,4.2,0.0,8,0.5
+Usage normal,25.2,7.3,14.4,10,3.0
+Maximum (22 A),36.1,22.5,28.2,20,12.1

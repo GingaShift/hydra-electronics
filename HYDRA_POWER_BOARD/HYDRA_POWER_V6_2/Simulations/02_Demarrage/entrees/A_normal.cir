@@ -1,0 +1,42 @@
+* demarrage Power Board V6.1 : cable + Q1 (demarrage doux) + Q2 + condensateurs
+* CSD19536KTT - modele HYDRA construit depuis la datasheet TI SLPS540C (mai 2025)
+* Ce n'est PAS le modele officiel de TI. Valeurs typiques, sans dispersion de fabrication.
+* Ajuste avec ngspice 42 (VDMOS). Domaine verifie : 2 a 190 A, VGS 4,5 a 14 V, 25 et 125 C.
+.model CSD19536KTT_HYDRA VDMOS(tnom=25 vto=3.363 kp=1015.0 theta=0.03153 ksubthres=0.2151 rs=0.0006527 rd=0.001105 tcvth=0.003255 mu=-1.85 texp0=2.684 cgs=9.764e-09 cgdmax=1.942e-09 cgdmin=3.644e-11 a=2.192 cjo=1.655e-08 m=0.7979 vj=3.24 rg=1.4 bv=100.0 is=9.255e-12 n=1.034 rb=0.000936)
+* Reseau thermique jonction-boitier (Foster, 0,4 K/W max) lu sur la figure 4-1
+* R1=0.01086 K/W  tau1=2.15e-05 s
+* R2=0.02181 K/W  tau2=0.000233 s
+* R3=0.05947 K/W  tau3=0.00294 s
+* R4=0.2132 K/W  tau4=0.0647 s
+* R5=0.09464 K/W  tau5=0.0786 s
+
+.model TVS D(is=1e-12 n=1 bv=67.8 ibv=1m rs=0.3)
+.model DZ D(is=1e-12 bv=11.1 ibv=10u rs=1)
+vs in0 0 pulse(0 48 10u 5u 5u 10 20)
+rc in0 in1 0.21
+lc in1 inx 5e-05
+vm inx in 0
+c1 in 0 1e-07
+rd1 in 0 100k
+* deux TVS bidirectionnelles
+d1 0 t1 TVS
+d2 in t1 TVS
+* Q1 : drain entree, source COMMON
+mq1 in g com CSD19536KTT_HYDRA temp=25
+* pilote HGATE : source de courant limitee par rapport a COMMON, maintien a zero avant ton
+b1 com g i = (time>0.001) ? 5.5e-05*(1/(1+exp((v(g,com)-11.1)/0.05))) : -v(g,com)/20
+r10 g sl 1k
+c6 sl 0 4.7e-08
+* Q2 : diode ideale, deja passante
+vg2 g2 com 11.1
+mq2 post g2 com CSD19536KTT_HYDRA temp=25
+r1 post prot 1m
+rcout prot co 0.05
+cout co 0 0.000454
+bl prot 0 i = 0
+.options temp=25 method=gear reltol=2e-3 abstol=1e-8 vntol=1e-5 gmin=1e-10
+.control
+tran 2e-05 0.08 0 2e-05
+wrdata s2_0.txt v(in) v(com) v(prot) v(g,com) i(vm)
+.endc
+.end

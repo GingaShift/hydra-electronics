@@ -1,0 +1,9 @@
+cas,rampe_ms,Imax,Pmax,E_J,Tj_max,dTj,soa_dc_pct,Vds_au_pire,I_au_pire
+A. Cas normal,43.376,0.531,24.875,0.521,62.834,2.834,24.78,47.041,0.529
+B. Rampe la plus rapide,33.136,0.966,52.696,0.847,65.472,5.472,57.276,54.811,0.961
+C. Rampe la plus lente,77.56,0.411,22.568,0.853,63.287,3.287,24.597,55.074,0.41
+"D. Rampe lente, les deux TRACO à pleine charge, délais typiques",76.9,4.422,55.717,1.274,66.686,6.686,26.264,12.659,4.401
+"E. Rampe lente, les deux TRACO deux fois plus rapides",76.96,6.245,159.144,2.965,76.778,16.778,111.958,25.547,6.229
+F1. Charge anormale de 1 A pendant la rampe,43.336,1.531,69.573,1.452,67.984,7.984,68.04,45.534,1.528
+F2. Charge anormale de 2 A pendant la rampe,43.216,2.531,114.643,2.368,73.077,13.077,111.861,45.351,2.527
+F3. Charge anormale de 3 A pendant la rampe,43.096,3.531,159.258,3.269,78.109,18.109,155.004,45.201,3.521

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulations Power Board HYDRA</title>
+<style>
+:root{--fond:#0a1120;--carte:#121c30;--trait:#26354f;--texte:#e9eff8;--doux:#a3b3cb;--bleu:#5aa9ff;--orange:#ff9d5c;--vert:#4fd1a1;--rouge:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1560px;margin:auto;padding:22px 26px 60px}
+h1{font-size:28px;margin:0}h2{font-size:24px;margin:0 0 4px}h3{font-size:17px;margin:0 0 6px;font-weight:600}
+p{margin:4px 0 14px;max-width:120ch;color:var(--doux)}p b,li b{color:var(--texte)}
+nav{display:flex;gap:10px;margin:16px 0 22px;flex-wrap:wrap}
+button{font:inherit;color:var(--texte);background:var(--carte);border:1px solid var(--trait);border-radius:8px;padding:8px 15px;cursor:pointer}
+button:hover{border-color:var(--bleu)}button:focus-visible,input:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+button[aria-pressed=true],button[aria-selected=true]{background:#1f4e86;border-color:var(--bleu)}
+.grille{display:grid;gap:16px}.trois{grid-template-columns:repeat(3,minmax(0,1fr))}.deux{grid-template-columns:repeat(2,minmax(0,1fr))}
+.carte{background:var(--carte);border:1px solid var(--trait);border-radius:12px;padding:16px 18px}
+.cas{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.valeurs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.valeurs div{background:#0d1628;border-radius:9px;padding:9px 14px}.valeurs span{display:block;color:var(--doux);font-size:15px}.valeurs strong{font-size:27px;font-variant-numeric:tabular-nums;font-weight:600}
+.lecture{display:flex;gap:14px;align-items:center}.lecture input{flex:1;accent-color:var(--bleu)}#tps{min-width:80px;text-align:right;font-variant-numeric:tabular-nums}
+.verdict{border-left:4px solid var(--vert);padding:8px 16px;margin:16px 0;background:#10231f;border-radius:0 9px 9px 0;font-size:18px}.verdict.non{border-color:var(--rouge);background:#2a1519}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--doux);font-size:14px;font-family:inherit}.axe{stroke:var(--trait)}
+.leg{display:flex;gap:22px;flex-wrap:wrap;color:var(--doux);margin:12px 0}.leg i{display:inline-block;width:26px;height:0;border-top:3px solid;vertical-align:middle;margin-right:8px}.leg i.pt{width:10px;height:10px;border:2px solid #fff;border-radius:50%}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 12px 6px 0;border-bottom:1px solid var(--trait)}th{color:var(--doux);font-weight:500}
+details{margin-top:16px}summary{cursor:pointer;color:var(--bleu)}
+header{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:14px}header nav{margin:0}
+.scene{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;align-items:stretch}.scene .deux{gap:14px}
+@media(max-width:1150px){.scene{grid-template-columns:1fr}}
+@media(max-height:760px) and (min-width:1151px){.scene svg text{font-size:18px}body{font-size:15px}main{padding-top:10px;max-width:none}h1{font-size:21px}h2{font-size:19px;display:inline;margin-right:14px}section>p{display:inline}button{padding:5px 11px}body>main nav button{padding:5px 5px;font-size:12px}body>main nav{gap:4px}body>main nav{gap:6px}.cas{margin:10px 0}.verdict{margin:10px 0;padding:5px 14px;font-size:16px}.carte{padding:10px 14px}.valeurs{margin:6px 0;gap:8px}.valeurs div{padding:5px 11px}.valeurs strong{font-size:22px}.valeurs span{font-size:13px}#e1 .trois svg,#e3 .trois svg,#e4 .trois svg,#e5 .trois svg,#e6 .trois svg{max-height:235px}#e9 canvas{width:84%!important;margin:auto}}
+@media(max-width:900px){.trois,.deux{grid-template-columns:1fr}.valeurs{grid-template-columns:1fr 1fr}}
+.barre{display:grid;grid-template-columns:210px 1fr 74px;gap:12px;align-items:center;margin:9px 0}.barre .piste{display:flex;height:34px;border-radius:6px;overflow:hidden;background:#0d1628}.barre i{display:block;height:100%;transition:width .9s ease-out;border-right:2px solid var(--carte)}.barre b{font-size:20px}.leg{display:flex;flex-wrap:wrap;gap:6px 20px;margin:10px 0 0}.leg span::before{content:"";display:inline-block;width:13px;height:13px;border-radius:3px;background:var(--k);margin-right:7px;vertical-align:-1px}@media(max-width:700px){.barre{grid-template-columns:1fr 60px}.barre>span{grid-column:1/3}}</style></head><body><main>
+<header><h1>Simulations de la Power Board</h1><p>Faites sur la V6.1. Les corrections trouvées sont appliquées dans la V6.2.</p>
+<nav role="tablist"><button role="tab" data-t="e1" aria-selected="false">1. MOSFET</button><button role="tab" data-t="e2" aria-selected="true">2. Démarrage</button><button role="tab" data-t="e3" aria-selected="false">3. Commande</button><button role="tab" data-t="e4" aria-selected="false">4. Court-circuit</button><button role="tab" data-t="e5" aria-selected="false">5. Inversion</button><button role="tab" data-t="e6" aria-selected="false">6. Moteurs</button><button role="tab" data-t="e7" aria-selected="false">7. Cuivre</button><button role="tab" data-t="e8" aria-selected="false">8. Chaleur</button><button role="tab" data-t="e9" aria-selected="false">9. Températures</button><button role="tab" data-t="e10" aria-selected="false">10. Composants</button><button role="tab" data-t="e11" aria-selected="false">11. Plaque</button><button role="tab" data-t="e12" aria-selected="false">12. Dans l’eau</button><button role="tab" data-t="e13" aria-selected="false">13. Hors de l’eau</button><button role="tab" data-t="e14" aria-selected="false">14. Chocs</button><button role="tab" data-t="e15" aria-selected="false">15. Pannes</button><button role="tab" data-t="e16" aria-selected="false">16. Limites</button><button role="tab" data-t="e17" aria-selected="false">17. Bilan</button></nav></header>
+
+<section id="e1" hidden>
+<h2>Le MOSFET simulé se comporte-t-il comme le vrai ?</h2>
+<p>Q1 et Q2 sont deux CSD19536KTT. Avant de simuler la carte, je compare leur modèle aux courbes mesurées par TI.</p>
+<div class="leg"><span><i class="pt"></i>Datasheet de TI</span><span><i style="border-color:var(--bleu)"></i>Notre modèle</span><span><i style="border-color:var(--orange);border-top-style:dashed"></i>Modèle officiel de TI</span></div>
+<div class="grille trois"><div class="carte"><h3>Ouverture : courant selon la tension de grille</h3><div id="g1"></div></div><div class="carte"><h3>Résistance une fois ouvert</h3><div id="g2"></div></div><div class="carte"><h3>Charge à fournir à la grille</h3><div id="g3"></div></div></div>
+<div class="verdict"><b>Notre modèle est retenu.</b> Il colle à la datasheet, et il fonctionne aussi quand la source du MOSFET monte à 48 V, comme sur notre carte. Le modèle officiel de TI ne représente pas correctement ce cas.</div>
+<table id="t1"></table>
+</section>
+
+<section id="e2">
+<h2>Q1 supporte-t-il le démarrage ?</h2>
+<p>Au branchement, les gros condensateurs sont vides. Q1 s'ouvre lentement pour les remplir en douceur, et il chauffe pendant ce temps.</p>
+<div class="cas" id="cas"></div>
+<div class="scene">
+<div class="carte">
+<svg viewBox="0 0 1200 190" id="sch" role="img" aria-label="Le courant part du câble 48 V, traverse Q1 et remplit les condensateurs"></svg>
+<div class="valeurs"><div><span>Tension de la carte</span><strong id="v1"></strong></div><div><span>Courant dans Q1</span><strong id="v2"></strong></div><div><span>Chaleur dans Q1</span><strong id="v3"></strong></div><div><span>Limite de Q1 utilisée</span><strong id="v4"></strong></div></div>
+<div class="lecture"><button id="lec">Pause</button><input type="range" id="cur" min="0" max="1000" value="0" aria-label="Temps"><span id="tps"></span></div>
+</div>
+<div class="grille deux"><div class="carte"><h3>Courant dans Q1</h3><div id="h2"></div></div><div class="carte"><h3>Q1 face à sa limite</h3><div id="h3"></div></div></div>
+</div>
+<div class="verdict" id="ver"></div>
+<details><summary>Courbe de tension et tableau de tous les cas</summary><div class="carte" style="max-width:640px;margin:12px 0"><h3>Tension de la carte</h3><div id="h1"></div></div><table id="t2"></table></details>
+</section>
+
+<section id="e3" hidden>
+<h2>Q1 et Q2 s'ouvrent-ils et se ferment-ils franchement ?</h2>
+<p>Un MOSFET à moitié ouvert surchauffe. Ici, on coupe Q1 pendant qu'il transporte 25 A.</p>
+<div class="grille trois" style="margin-top:12px"><div class="carte"><h3>Q1 se ferme en 0,8 µs grâce à R10</h3><div id="k1"></div></div><div class="carte"><h3>Le câble crée un pic, les TVS le limitent</h3><div id="k2"></div></div><div class="carte"><h3>Chaleur dans chaque MOSFET à 25 A</h3><div id="k3"></div></div></div>
+<div class="verdict"><b>C’est bon.</b> Q1 reste bien fermé au branchement, s’ouvre à fond (10 V au moins sur la grille) et se ferme vite. Le pic atteint 74 V, ou 83 V avec une seule TVS, pour une limite de 100 V.</div>
+</section>
+
+<section id="e4" hidden>
+<h2>La carte coupe-t-elle avant de casser ?</h2>
+<p>On provoque un court-circuit franc en sortie, alors que le câble transporte déjà 25 A.</p>
+<div class="grille trois" style="margin-top:12px"><div class="carte"><h3>La grille de Q1 monte trop haut</h3><div id="n1"></div></div><div class="carte"><h3>La carte coupe en 6 µs environ</h3><div id="n2"></div></div><div class="carte"><h3>Allumer la carte avec un défaut déjà présent</h3><div id="n3"></div></div></div>
+<div class="verdict non"><b>Une correction à faire.</b> La carte coupe à temps, mais la grille de Q1 atteint 24 V pour 15 V permis. Une petite diode Zener de 12 V la ramène à 13 V.</div>
+</section>
+
+<section id="e5" hidden>
+<h2>Que se passe-t-il si le 48 V arrive à l’envers, ou trop haut ?</h2>
+<p>Q2 bloque le courant inversé. On vérifie si la puce supporte les pics créés par le câble.</p>
+<div class="grille trois" style="margin-top:12px"><div class="carte"><h3>48 V branché à l’envers</h3><div id="o1"></div></div><div class="carte"><h3>Le câble se met en court-circuit</h3><div id="o2"></div></div><div class="carte"><h3>L’alimentation monte à 65 V</h3><div id="o3"></div></div></div>
+<div class="verdict non"><b>Deux corrections à faire.</b> La carte reste à 0 V à l’envers, mais la puce voit −68,6 V pour −65 V permis, et R2 brûlerait (2,2 W pour 0,25 W). Un amortisseur et une diode règlent les deux.</div>
+</section>
+
+<section id="e6" hidden>
+<h2>L’alimentation reste-t-elle stable avec les moteurs ?</h2>
+<p>Les six moteurs partent ensemble à 11 A. Résultat indicatif : le modèle du convertisseur est simplifié.</p>
+<div class="grille trois" style="margin-top:12px"><div class="carte"><h3>Un départ progressif évite le creux</h3><div id="r1"></div></div><div class="carte"><h3>Courant maximal, six moteurs ensemble</h3><div id="r2"></div></div><div class="carte"><h3>Arrêt brusque : le 12 V peut monter</h3><div id="r3"></div></div></div>
+<div class="verdict"><b>C’est stable, si le logiciel limite les moteurs.</b> Proposition : 22 A au total, départ en 100 ms ou plus. Hors de l’eau, jamais d’arrêt brusque : 33 mJ rendus suffisent pour couper le convertisseur.</div>
+</section>
+
+<section id="e7" hidden>
+<h2>Où passe le courant dans le cuivre ?</h2>
+<p>Densité de courant et sens de circulation, chaque réseau à son maximum. La vitesse des points est indicative.</p>
+<div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap"><div class="cas" id="cou7" style="margin:10px 0"></div><div style="flex:0 1 420px;display:flex;gap:10px;align-items:center;color:var(--doux);white-space:nowrap"><span>0</span><div id="ech7" style="flex:1;height:12px;border-radius:6px"></div><span>100 A/mm²</span></div></div>
+<div class="grille deux"><div class="carte"><h3 id="nom7"></h3><canvas id="c7" width="1120" height="430" style="width:100%;display:block;border-radius:6px"></canvas></div><div class="carte"><h3>Tension perdue, selon le calcul</h3><div id="ch7"></div></div></div>
+<div class="verdict"><b>Le cuivre est bien dimensionné.</b> À 25 A, le 48 V perd environ 49 mV avant les branches, et le via le plus chargé porte 1,9 A. Les trois calculs mènent à la même conclusion.</div>
+</section>
+<section id="e8" hidden>
+<h2>D’où vient la chaleur dans le caisson ?</h2>
+<p>Watts dégagés par chaque groupe d’équipements. Les pertes des ESC sont une hypothèse.</p>
+<div class="carte" style="margin-top:12px"><div id="pertes"></div><div class="leg" id="leg8"></div></div>
+<div class="verdict"><b>Environ 60 W en usage normal, 119 W au maximum.</b> Couper les moteurs quand ils ne servent pas économise 18 W, car les convertisseurs chauffent même sans courant.</div>
+</section>
+<section id="e9" hidden>
+<h2>Où sont les points chauds de la carte ?</h2>
+<p>Dessus de la carte à l’équilibre, avec l’air et la plaque supposés à 40 °C. Même échelle de couleurs partout.</p>
+<div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap"><div class="cas" id="reg9" style="margin:10px 0"></div><div style="flex:0 1 420px;display:flex;gap:10px;align-items:center;color:var(--doux);white-space:nowrap"><span>40 °C</span><div id="ech9" style="flex:1;height:12px;border-radius:6px"></div><span>215 °C</span></div></div>
+<div class="grille deux"><div class="carte"><h3>Sans plaque froide : <span id="mx0"></span></h3><canvas id="c90" width="896" height="344" style="width:100%;display:block;border-radius:6px"></canvas></div><div class="carte"><h3>Convertisseurs sur une plaque froide : <span id="mx1"></span></h3><canvas id="c91" width="896" height="344" style="width:100%;display:block;border-radius:6px"></canvas></div></div>
+<div class="verdict non"><b>La plaque froide est obligatoire.</b> Sans elle, la carte dépasse 210 °C au maximum. Avec elle, il reste un point chaud à 100 °C sur l’entrée 48 V (F1, Q1, Q2) : un pad thermique sous Q1 et Q2 les ramènerait vers 56 °C, premier essai à confirmer à l’étape 11.</div>
+</section>
+
+<section id="e10" hidden>
+<h2>Quel composant approche de sa limite ?</h2>
+<p>Coupe à travers la carte, eau à 30 °C. Hauteur agrandie.</p>
+<div class="cas" id="cas10" style="margin:10px 0"></div>
+<div class="carte"><canvas id="c10" width="1440" height="400" style="width:100%;display:block;border-radius:6px"></canvas></div>
+<div class="verdict"><b>Q1, Q2 et les shunts gardent au moins 70 °C de marge.</b> À 22 A en continu, les LED témoins dépassent leur limite de 5 °C au plus, et le régulateur 3,3 V est juste à la sienne.</div>
+</section>
+<section id="e11" hidden>
+<h2>Quelle plaque froide faut-il ?</h2>
+<p>À l’équilibre, tous les équipements sur la plaque. Bouchons et air supposés à 40 °C.</p>
+<div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap"><div class="cas" id="cas11" style="margin:10px 0"></div><div style="flex:0 1 300px;display:flex;gap:10px;align-items:center;color:var(--doux);white-space:nowrap"><span>40 °C</span><div id="ech11" style="flex:1;height:12px;border-radius:6px"></div><span>170 °C</span></div></div>
+<div class="grille deux"><div class="carte"><h3>Plaque : <span id="tp11"></span></h3><canvas id="c110" width="900" height="240" style="width:100%;display:block;border-radius:6px"></canvas><p id="txt11" style="margin:12px 0 0;font-size:17px;line-height:1.45"></p></div><div class="carte"><h3>Dessus de la carte : <span id="tc11"></span></h3><canvas id="c111" width="896" height="344" style="width:100%;display:block;border-radius:6px"></canvas></div></div>
+<div class="verdict"><b>Plaque d’aluminium de 8 mm, serrée sur les deux bouchons, avec un pad sous Q1, Q2 et F1.</b> Les convertisseurs restent à 83 °C au maximum, pour 100 °C permis. La place dans le tube est à vérifier en CAO.</div>
+</section>
+
+<section id="e12" hidden>
+<h2>La chaleur sort-elle vers l’eau ?</h2>
+<p>Caisson coupé dans la longueur, à l’équilibre. Chaque point lumineux représente 1 W qui part vers l’eau.</p>
+<div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap"><div class="cas" id="cas12" style="margin:10px 0"></div><div class="cas" id="eau12" style="margin:10px 0"><button data-e="20">Eau à 20 °C</button><button data-e="30">Eau à 30 °C</button></div><div style="flex:0 1 260px;display:flex;gap:10px;align-items:center;color:var(--doux);white-space:nowrap"><span>20 °C</span><div id="ech12" style="flex:1;height:12px;border-radius:6px"></div><span>170 °C</span></div></div>
+<div class="carte"><canvas id="c12" width="1440" height="350" style="width:100%;display:block;border-radius:6px"></canvas><p id="txt12" style="margin:10px 0 0;font-size:17px;line-height:1.45"></p></div>
+<div class="verdict"><b>La chaleur sort par les deux bouchons, pas par le tube.</b> Les ESC et les TRACO doivent être fixés sur la plaque : laissés dans l’air, ils le portent à 109 °C au maximum.</div>
+</section>
+<section id="e13" hidden>
+<h2>Combien de temps avant de trop chauffer ?</h2>
+<p>Eau et air extérieur à 30 °C. Le temps est accéléré.</p>
+<div class="cas" id="cas13" style="margin:10px 0"></div>
+<div class="carte"><canvas id="c13" width="1440" height="370" style="width:100%;display:block;border-radius:6px"></canvas></div>
+<div class="verdict" id="v13"></div>
+</section>
+<section id="e14" hidden>
+<h2>Q1 chauffe-t-il trop pendant un choc ?</h2>
+<p>Température au cœur de la puce, boîtier à 60 °C au départ. Le maximum permis est de 175 °C.</p>
+<div class="grille trois" style="margin-top:12px"><div class="carte"><h3>Mise sous tension</h3><div id="s1"></div></div><div class="carte"><h3>Échauffement selon l’événement</h3><div id="s2"></div></div><div class="carte"><h3>Effet du condensateur C6</h3><div id="s3"></div></div></div>
+<div class="verdict non"><b>Un seul de ces cas surchauffe la puce : allumer la carte avec un défaut partiel déjà présent.</b> La puce monte à 186 °C, ou 206 °C au pire. Passer C6 de 47 à 22 nF la ramène à 155 et 172 °C, sans supprimer le risque.</div>
+</section>
+<section id="e15" hidden>
+<h2>Quelle panne est la plus dangereuse ?</h2>
+<p>Température de la carte à 22 A, à l'équilibre, eau à 30 °C sauf indication.</p>
+<div class="cas" id="cas15" style="margin:10px 0"></div>
+<div class="carte"><canvas id="c15" width="1440" height="400" style="width:100%;display:block;border-radius:6px"></canvas></div>
+<div class="verdict"><b>Deux pannes à éviter absolument : une plaque mal fixée et un moteur bloqué.</b> Le moteur bloqué dépasse la limite en 12 secondes sur une carte chaude : le logiciel doit le couper.</div>
+</section>
+<section id="e16" hidden>
+<h2>Combien de courant selon la température de l'eau ?</h2>
+<p>Bouge le curseur pour changer l'eau, et choisis une situation pour voir ce que lisent les sept INA228.</p>
+<div class="cas" id="cas16" style="margin:10px 0"></div>
+<label style="display:flex;gap:12px;align-items:center;margin:0 0 8px">Température de l'eau <input id="eau16" type="range" min="5" max="45" step="1" value="20" style="flex:0 1 360px"></label>
+<div class="carte"><canvas id="c16" width="1440" height="370" style="width:100%;display:block;border-radius:6px"></canvas></div>
+<div class="verdict"><b>22 A jusqu'à 24 °C, puis 0,25 A de moins par degré.</b> Alerte à 100 °C, arrêt des moteurs à 110 °C.</div>
+</section>
+<section id="e17" hidden>
+<h2>La carte est-elle prête ?</h2>
+<p>À gauche, les pires cas électriques, avant et après les corrections. À droite, la chaleur avec les tolérances, eau à 30 °C.</p>
+<div class="cas" id="cas17" style="margin:10px 0"><button data-r="0">V6.1</button><button data-r="1">Avec les corrections</button><button data-r="-1">Défilement</button></div>
+<div class="carte"><canvas id="c17" width="1440" height="390" style="width:100%;display:block;border-radius:6px"></canvas></div>
+<div class="verdict"><b>V6.1 : ne pas commander. Version corrigée : oui, pour un prototype.</b> Pas encore dans le ROV. Rester à 18 A au maximum avant les mesures au banc.</div>
+</section>
+
+
+
+</main>
+<script>
+const D=__DATA__;
+const $=i=>document.getElementById(i),fr=(x,n=1)=>x.toFixed(n).replace('.',',');
+// petit traceur : series {x,y,c,d,w,pts}
+function trace(el,s,o){const W=460,H=300,m={g:52,d:14,h:12,b:46},lx=o.lx,ly=o.ly,f=(v,a,b,l)=>l?(Math.log(v)-Math.log(a))/(Math.log(b)-Math.log(a)):(v-a)/(b-a);
+const X=v=>m.g+f(v,o.x[0],o.x[1],lx)*(W-m.g-m.d),Y=v=>H-m.b-f(v,o.y[0],o.y[1],ly)*(H-m.h-m.b);const id='c'+Math.random().toString(36).slice(2);
+let h=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.nom}"><clipPath id="${id}"><rect x="${m.g}" y="${m.h}" width="${W-m.g-m.d}" height="${H-m.h-m.b}"/></clipPath>`;
+for(const v of o.gx)h+=`<line class="axe" x1="${X(v)}" x2="${X(v)}" y1="${m.h}" y2="${H-m.b}" opacity=".45"/><text x="${X(v)}" y="${H-m.b+19}" text-anchor="middle">${String(v).replace('.',',')}</text>`;
+for(const v of o.gy)h+=`<line class="axe" x1="${m.g}" x2="${W-m.d}" y1="${Y(v)}" y2="${Y(v)}" opacity=".7"/><text x="${m.g-8}" y="${Y(v)+5}" text-anchor="end">${String(v).replace('.',',')}</text>`;
+h+=`<text x="${(m.g+W-m.d)/2}" y="${H-7}" text-anchor="middle">${o.lab}</text><g clip-path="url(#${id})">`;
+for(const q of s){if(q.pts)q.x.forEach((v,i)=>h+=`<circle cx="${X(v)}" cy="${Y(q.y[i])}" r="4" fill="var(--carte)" stroke="#fff" stroke-width="1.8"/>`);
+else h+=`<path d="${q.x.map((v,i)=>(i?'L':'M')+X(v).toFixed(1)+' '+Y(Math.max(q.y[i],ly?1e-3:-1e9)).toFixed(1)).join('')}" fill="none" stroke="${q.c}" stroke-width="${q.w||2.6}" ${q.d?`stroke-dasharray="${q.d}"`:''} ${q.o?`opacity="${q.o}"`:''}/>`}
+h+='</g>';for(const n of o.notes||[])h+=`<text x="${X(n[0])}" y="${Y(n[1])}" style="fill:${n[3]||'var(--texte)'}">${n[2]}</text>`;
+h+='<g class="mob"></g></svg>';$(el).innerHTML=h;const g=$(el).querySelector('.mob');return(x,y)=>{const dedans=x>=o.x[0]&&(!ly||y>=o.y[0]);g.innerHTML=dedans?`<circle cx="${X(x)}" cy="${Y(y)}" r="8" fill="var(--orange)" stroke="#0a1120" stroke-width="2.5"/>`:''}}
+const B='var(--bleu)',O='var(--orange)',E=D.e1;
+const trio=(d,m,t)=>[{...t,c:O,d:'7 5'},{...m,c:B},{...d,pts:1}];
+trace('g1',[...trio(E.tr25.d,E.tr25.m,E.tr25.t),...trio(E.tr125.d,E.tr125.m,E.tr125.t)],{x:[2.4,4.4],y:[0,200],gx:[2.5,3,3.5,4],gy:[0,50,100,150,200],lab:'Tension de grille (V)',nom:'Courant selon la tension de grille',notes:[[2.75,105,'125 °C'],[4.08,60,'25 °C']]});
+trace('g2',[...trio(E.r25.d,E.r25.m,E.r25.t),...trio(E.r125.d,E.r125.m,E.r125.t)],{x:[4.4,14],y:[0,6],gx:[6,8,10,12,14],gy:[0,1,2,3,4,5,6],lab:'Tension de grille (V), résistance en mΩ',nom:'Résistance passante',notes:[[11.8,4.1,'125 °C'],[11.8,1.35,'25 °C']]});
+trace('g3',trio(E.q.d,E.q.m,E.q.t),{x:[0,125],y:[0,10.5],gx:[0,25,50,75,100,125],gy:[0,2,4,6,8,10],lab:'Charge (nC), tension de grille en V',nom:'Charge de grille'});
+const K=D.e3,m1=trace('k1',[{...K.sans,c:O,d:'7 5'},{...K.avec,c:B}],{x:[-1,8],y:[0,28],gx:[0,2,4,6,8],gy:[0,5,10,15,20,25],lab:'Temps après l’ordre de coupure (µs), courant en A',nom:'Courant dans Q1 pendant la coupure',notes:[[1.2,7,'avec R10','var(--bleu)'],[4.6,17,'sans R10','var(--orange)']]}),
+m2=trace('k2',[{x:[-5,120],y:[100,100],c:'var(--rouge)',w:3},{...K.v1,c:'var(--vert)',d:'9 4 2 4'},{...K.v2,c:B}],{x:[-5,120],y:[30,110],gx:[0,20,40,60,80,100,120],gy:[40,60,80,100],lab:'Temps (µs), tension d’entrée en V',nom:'Pic de tension à la coupure',notes:[[62,103,'limite de Q1','var(--rouge)'],[45,86,'une seule TVS','var(--vert)'],[12,62,'les deux TVS','var(--bleu)']]});
+trace('k3',[{...K.pm,c:O,d:'7 5'},{...K.pt,c:B}],{x:[20,130],y:[0,3.2],gx:[25,60,100,125],gy:[0,1,2,3],lab:'Température de la puce (°C), chaleur en W',nom:'Pertes par MOSFET',notes:[[62,2.12,'maximum','var(--orange)'],[78,1.35,'typique','var(--bleu)']]});
+const N=D.e4,q1=trace('n1',[{x:[-2,11],y:[15,15],c:'var(--rouge)',w:3},{...N.g1,c:O,d:'7 5'},{...N.g2,c:B}],{x:[-2,11],y:[0,28],gx:[0,2,4,6,8,10],gy:[0,5,10,15,20,25],lab:'Temps après le court-circuit (µs), tension en V',nom:'Tension de grille de Q1',notes:[[6.6,15.8,'limite de la puce','var(--rouge)'],[6,21,'V6.1','var(--orange)'],[-1.6,8.6,'avec Zener','var(--bleu)']]}),
+q2=trace('n2',[{...N.i2,c:O,d:'7 5'},{...N.i1,c:B}],{x:[-2,11],y:[0,145],gx:[0,2,4,6,8,10],gy:[0,50,100],lab:'Temps après le court-circuit (µs), courant en A',nom:'Courant dans Q1',notes:[[6.4,110,'câble très court','var(--orange)'],[6.4,24,'câble de 50 m','var(--bleu)']]});
+trace('n3',[{x:[.0015,17],y:[100,100],c:'var(--rouge)',w:3},{...N.s2,c:O,d:'7 5'},{...N.s1,c:B}],{lx:1,x:[.0015,17],y:[0,440],gx:[.01,.1,1,10],gy:[0,100,200,300,400],lab:'Résistance du défaut (Ω), part de la limite de Q1 (%)',nom:'Démarrage sur un défaut',notes:[[.0018,112,'limite de Q1','var(--rouge)'],[.012,215,'rampe lente','var(--orange)'],[.12,60,'typique','var(--bleu)']]});
+const Q=D.e5,u1=trace('o1',[{x:[-5,150],y:[-65,-65],c:'var(--rouge)',w:3},{...Q.a1,c:O,d:'7 5'},{...Q.a2,c:B}],{x:[-5,150],y:[-80,5],gx:[0,50,100,150],gy:[-80,-60,-40,-20,0],lab:'Temps (µs), tension sur la puce en V',nom:'Tension sur la broche A, 48 V à l’envers',notes:[[60,-75,'limite de la puce','var(--rouge)'],[45,-20,'V6.1 : −68,6 V','var(--orange)'],[45,-30,'corrigée : −52,0 V','var(--bleu)']]});
+trace('o2',[{x:[.08,65],y:[85,85],c:'var(--rouge)',w:3},{...Q.c1,c:O,d:'7 5'},{...Q.c2,c:B}],{lx:1,x:[.08,65],y:[30,115],gx:[.1,1,10,50],gy:[40,60,80,100],lab:'Câble jusqu’au défaut (µH), tension C − A en V',nom:'Court-circuit du câble',notes:[[.1,77,'limite de la puce','var(--rouge)'],[4,105,'V6.1','var(--orange)'],[1.6,62,'corrigée','var(--bleu)']]});
+const u3=trace('o3',[{x:[-.1,2],y:[70,70],c:'var(--rouge)',w:3},{...Q.s1,c:O,d:'7 5'},{...Q.s2,c:B}],{x:[-.1,2],y:[40,80],gx:[0,.5,1,1.5,2],gy:[40,50,60,70,80],lab:'Temps (ms), tension en V',nom:'Surtension de l’alimentation',notes:[[1.05,72,'limite de la puce','var(--rouge)'],[1.1,60.5,'entrée','var(--orange)'],[.55,46,'carte','var(--bleu)']]});
+const Z=D.e6,w1=trace('r1',[{x:[-1,7],y:[37.2,37.2],c:'var(--rouge)',w:3},{...Z.d,c:O,d:'7 5'},{...Z.r,c:B}],{x:[-1,7],y:[36,49],gx:[0,2,4,6],gy:[36,40,44,48],lab:'Temps (ms), tension d’entrée en V',nom:'Tension d’entrée au départ des moteurs',notes:[[2.4,37.6,'coupure basse','var(--rouge)'],[1.1,40.3,'départ instantané','var(--orange)'],[2.6,46.6,'départ en 10 ms','var(--bleu)']]});
+trace('r2',[{...Z.t,c:O,d:'7 5'},{...Z.b,c:'var(--rouge)'}],{x:[40,235],y:[9,17],gx:[50,100,150,200],gy:[10,12,14,16],lab:'Auxiliaires (W), courant par moteur en A',nom:'Courant maximal par moteur',notes:[[95,15.8,'coupure, seuil typique','var(--orange)'],[50,11.5,'coupure, seuil le plus bas','var(--rouge)']]});
+trace('r3',[{x:[0,500],y:[14.5,14.5],c:'var(--rouge)',w:3},{x:[0,500],y:[25,25],c:'var(--rouge)',w:3},{...Z.v,c:B}],{x:[0,500],y:[11,35],gx:[0,100,200,300,400],gy:[15,20,25,30],lab:'Énergie rendue (mJ), tension en V',nom:'Montée du 12 V',notes:[[150,12.4,'arrêt possible du convertisseur','var(--rouge)'],[250,23,'limite du condensateur','var(--rouge)']]});
+const T9=D.e9,P9=[[0,0,4],[40,11,84],[101,21,110],[159,42,99],[212,72,66],[245,125,21],[250,193,39],[252,255,164]],coul=t=>{const u=Math.min(.9999,Math.max(0,(t-40)/175))*7,i=Math.floor(u),f=u-i;return P9[i].map((a,j)=>a+(P9[i+1][j]-a)*f)};
+$('ech9').style.background='linear-gradient(90deg,'+P9.map(c=>`rgb(${c})`)+')';
+const mini=document.createElement('canvas');mini.width=112;mini.height=43;const N9=[['U100',65,23],['U200',157,22],['U300',157,64],['F1',25,57],['Q1',40,48],['Q2',57,50],['R1',70,58]];
+let r9=0,v9=[T9.m[0].map(Number),T9.m[4].map(Number)],fixe9=-1,t9=0;
+$('reg9').innerHTML=T9.r.map((n,i)=>`<button data-r="${i}">${n}</button>`).join('')+'<button data-r="-1">Défilement</button>';
+$('reg9').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined){fixe9=+b;if(fixe9>=0)r9=fixe9}};
+function carte9(z){if(fixe9<0)r9=Math.floor((z%16000)/4000);if(z-t9<40)return;t9=z;$('reg9').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe9<0?-1:9):r9)));
+for(const q of [0,1]){const but=T9.m[q*4+r9],v=v9[q],g=mini.getContext('2d'),im=g.createImageData(112,43);let mx=0;for(let i=0;i<v.length;i++){v[i]+=(but[i]-v[i])*.09;if(v[i]>mx)mx=v[i];const c=coul(v[i]);im.data[4*i]=c[0];im.data[4*i+1]=c[1];im.data[4*i+2]=c[2];im.data[4*i+3]=255}
+g.putImageData(im,0,0);const c=$('c9'+q),k=c.getContext('2d');k.imageSmoothingEnabled=true;k.drawImage(mini,0,0,896,344);k.font='600 20px "Segoe UI",sans-serif';k.textAlign='center';k.textBaseline='middle';for(const [n,x,y] of N9){const l=coul(v[Math.floor(y/2)*112+Math.floor(x/2)]);k.fillStyle=l[0]+l[1]+l[2]>380?'#111':'#fff';k.fillText(n,x*4,y*4)}
+$('mx'+q).textContent='jusqu’à '+T9.x[q*4+r9]+' °C'}}
+const T7=D.e7,oct=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),J7=oct(T7.j),A7=oct(T7.a),N7=['Dessus (70 µm)','Interne 1, masse (35 µm)','Interne 2, 48 V (35 µm)','Dessous (70 µm)'];
+$('ech7').style.background=$('ech9').style.background;const cj=j=>coul(40+Math.min(100,j)*1.75),W7=224,H7=86,fond7=N7.map((_,l)=>{const c=document.createElement('canvas');c.width=W7;c.height=H7;const g=c.getContext('2d'),im=g.createImageData(W7,H7);for(let i=0;i<W7*H7;i++){const v=J7[l*W7*H7+i]/2,q=v>0?cj(v):[13,22,40];im.data.set([q[0],q[1],q[2],255],4*i)}g.putImageData(im,0,0);return c});
+const dep7=N7.map((_,l)=>{const a=[];for(let i=0;i<W7*H7;i++)if(J7[l*W7*H7+i]>6)a.push(i);return a}),P7=Array.from({length:520},()=>({v:0}));let l7=-1,fixe7=-1,t7=0;
+$('cou7').innerHTML=N7.map((n,i)=>`<button data-r="${i}">${n.split(' (')[0]}</button>`).join('')+'<button data-r="-1">Défilement</button>';$('cou7').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined)fixe7=+b};
+$('ch7').innerHTML='<div class="leg" style="margin:0 0 8px"><span style="--k:#4d9bf0">KiPI</span><span style="--k:#8fa0b8">Premier calcul</span><span style="--k:#f0a04d">padne</span></div>'+T7.c.map(([n,...v])=>`<div style="display:grid;grid-template-columns:7.5em 1fr;gap:8px;align-items:center;margin:9px 0"><span>${n}</span><div>${v.map((x,i)=>`<div style="display:flex;align-items:center;gap:8px"><div style="height:9px;margin:2px 0;border-radius:4px;width:${(x*2.1).toFixed(1)}%;background:${['#4d9bf0','#8fa0b8','#f0a04d'][i]}"></div><span style="font-size:14px;line-height:1">${fr(x)} mV</span></div>`).join('')}</div></div>`).join('');
+function cuivre7(z){const l=fixe7<0?Math.floor((z%20000)/5000):fixe7;if(l!=l7){l7=l;P7.forEach(p=>p.v=0);$('nom7').textContent=N7[l]}$('cou7').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe7<0?-1:9):l)));
+const dt=Math.min(50,z-t7)/1000;t7=z;const k=$('c7').getContext('2d');k.imageSmoothingEnabled=true;k.globalAlpha=1;k.drawImage(fond7[l],0,0,1120,430);k.fillStyle='#fff';const o=l*W7*H7;
+for(const p of P7){let i=Math.floor(p.y)*W7+Math.floor(p.x);if(!(p.v>0)||p.x<0||p.y<0||p.x>=W7||p.y>=H7||J7[o+i]<3){i=dep7[l][Math.floor(Math.random()*dep7[l].length)];p.x=i%W7+Math.random();p.y=Math.floor(i/W7)+Math.random();p.v=.5+Math.random()*1.6}
+const a=A7[o+i]/256*2*Math.PI,s=5+2.2*Math.sqrt(J7[o+i]/2);p.x+=Math.cos(a)*s*dt;p.y+=Math.sin(a)*s*dt;p.v-=dt;k.globalAlpha=Math.min(.9,p.v*2);k.fillRect(p.x*5-1.6,p.y*5-1.6,3.2,3.2)}
+k.globalAlpha=1;k.font='600 22px "Segoe UI",sans-serif';k.textAlign='center';k.textBaseline='middle';for(const [n,x,y] of T7.n){k.lineWidth=4;k.strokeStyle='#0d1628';k.strokeText(n,x*5,y*5);k.fillText(n,x*5,y*5)}}
+const T11=D.e11,c11=t=>coul(40+(t-40)*175/130),mk11=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c},M11=[mk11(150,40),mk11(112,43)];let r11=0,fixe11=-1,t11=0,v11=[T11[0].p.map(Number),T11[0].c.map(Number)];
+$('ech11').style.background=$('ech9').style.background;$('cas11').innerHTML=T11.map((q,i)=>`<button data-r="${i}">${q.n}</button>`).join('')+'<button data-r="-1">Défilement</button>';$('cas11').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined){fixe11=+b;if(fixe11>=0)r11=fixe11}};
+function plaque11(z){if(fixe11<0)r11=Math.floor((z%25000)/5000);if(z-t11<40)return;t11=z;const q=T11[r11];$('cas11').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe11<0?-1:9):r11)));
+[q.p,q.c].forEach((but,j)=>{const v=v11[j],m=M11[j],g=m.getContext('2d'),im=g.createImageData(m.width,m.height);for(let i=0;i<v.length;i++){v[i]+=(but[i]-v[i])*.09;const c=c11(v[i]);im.data.set([c[0],c[1],c[2],255],4*i)}g.putImageData(im,0,0);const c=$('c11'+j),k=c.getContext('2d');k.imageSmoothingEnabled=true;k.drawImage(m,0,0,c.width,c.height)});
+const e=(k,n,x,y,t)=>{const l=c11(t);k.fillStyle=l[0]+l[1]+l[2]>380?'#111':'#fff';k.fillText(n,x,y)},k=$('c110').getContext('2d');k.font='600 20px "Segoe UI",sans-serif';k.textAlign='center';k.textBaseline='middle';
+for(const [n,x,y] of [['U100',65,23],['U200',157,22],['U300',157,64]]){const X=(x+38)*3,Y=(y-3)*3;k.strokeStyle='#ffffff88';k.lineWidth=1.5;k.strokeRect(X-88,Y-55,176,110);e(k,n,X,Y,v11[0][Math.floor((y-3)/2)*150+Math.floor((x+38)/2)])}
+k.fillStyle='#4fd1a1';k.fillRect(0,0,9,240);if(q.b==2)k.fillRect(891,0,9,240);
+const h=$('c111').getContext('2d');h.font=k.font;h.textAlign='center';h.textBaseline='middle';for(const [n,x,y] of N9)e(h,n,x*4,y*4,v11[1][Math.floor(y/2)*112+Math.floor(x/2)]);if(q.pad){h.setLineDash([9,6]);h.strokeStyle='#fff';h.lineWidth=2;h.strokeRect(80,164,172,88);h.setLineDash([])}
+$('tp11').textContent='jusqu’à '+q.mp+' °C';$('tc11').textContent='jusqu’à '+q.mc+' °C';$('txt11').innerHTML=`Convertisseurs : <b style="color:${q.s>100?'var(--rouge)':'#4fd1a1'}">${q.s} °C</b> pour 100 permis. Q1 : <b>${q.q} °C</b>.<br><span style="color:var(--doux)">Traits verts : bouchons reliés.${q.pad?' Pointillés : pad sous la carte.':' Aucun pad sous la carte.'}</span>`}
+const T12=D.e12,c12=t=>coul(40+(Math.min(170,Math.max(20,t))-20)*175/150);let r12=0,fixe12=-1,eau12=30,v12=null,t12=0;const P12=[...Array(119)].map((_,i)=>({u:Math.random(),x:Math.random(),i,s:Math.random()<.5,w:Math.random()}));
+$('ech12').style.background=$('ech9').style.background;$('cas12').innerHTML=T12.map((q,i)=>`<button data-r="${i}">${q.n}</button>`).join('')+'<button data-r="-1">Défilement</button>';$('cas12').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined){fixe12=+b;if(fixe12>=0)r12=fixe12}};$('eau12').onclick=e=>{if(e.target.dataset.e)eau12=+e.target.dataset.e};
+function caisson12(z){if(fixe12<0)r12=Math.floor((z%28000)/7000);const dt=Math.min(60,z-t12);t12=z;const q=T12[r12],E=eau12,but=[...q.p,...q.c,q.g,q.d,q.a].map(v=>v+E);v12=v12?v12.map((v,i)=>v+(but[i]-v)*.07):but;
+$('cas12').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe12<0?-1:9):r12)));$('eau12').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.e==E));
+const k=$('c12').getContext('2d'),np=q.p.length,nc=q.c.length,g=v12[np+nc],d=v12[np+nc+1],air=v12[np+nc+2],col=t=>{const c=c12(t);return `rgb(${c[0]|0},${c[1]|0},${c[2]|0})`},enc=t=>{const c=c12(t);return c[0]+c[1]+c[2]>380?'#111':'#fff'};
+const X=x=>180+(x+38)*3.6,G=180,R=1260,H=40,B=310;k.fillStyle='#0b2a4a';k.fillRect(0,0,1440,350);k.fillStyle=col(air);k.fillRect(G,H,R-G,B-H);k.fillStyle='#9fc5e8';k.fillRect(G,H-10,R-G,10);k.fillRect(G,B,R-G,10);
+k.fillStyle=col(g);k.fillRect(G-36,H-14,36,B-H+28);k.fillStyle=col(d);k.fillRect(R,H-14,36,B-H+28);
+const a=q.l&1?G:G+16,b=q.l&2?R:R-16,py=120,pas=(b-a)/np;for(let i=0;i<np;i++){k.fillStyle=col(v12[i]);k.fillRect(a+i*pas,py,pas+1,28)}
+const mc=(X(239)-X(0))/nc;k.fillStyle='#1b2a44';for(const x of [65,157]){k.fillRect(X(x)-105,148,210,46)}for(let i=0;i<nc;i++){k.fillStyle=col(v12[np+i]);k.fillRect(X(0)+i*mc,194,mc+1,12)}
+k.fillStyle='#1b2a44';const ey=q.libre?56:72;k.fillRect(X(20),ey,300,48);k.fillRect(X(130),ey,300,48);
+k.font='600 19px "Segoe UI",sans-serif';k.textAlign='center';k.textBaseline='middle';k.fillStyle='#fff';k.fillText('TRACO et calculateurs',X(20)+150,ey+24);k.fillText('ESC des six moteurs',X(130)+150,ey+24);k.fillText('Convertisseur A',X(65),171);k.fillText('Convertisseurs B et C',X(157),171);
+k.fillStyle=enc(v12[2]);k.fillText('Plaque '+Math.round(Math.max(...v12.slice(0,np)))+' °C',X(98)+20,py+14);k.fillStyle=enc(air);k.fillText('Power Board : jusqu’à '+Math.round(q.m+E)+' °C',X(110),226);k.fillText('Air '+Math.round(air)+' °C',X(110),274);
+k.fillStyle='#fff';k.fillText('Bouchon',70,34);k.fillText(Math.round(g)+' °C',70,60);k.fillText('Bouchon',1370,34);k.fillText(Math.round(d)+' °C',1370,60);k.fillText('Eau '+E+' °C',70,326);
+const nb=Math.round(q.wb),nt=Math.round(q.wt);for(const p of P12){if(p.i>=nb+nt)continue;p.u+=dt/3800;if(p.u>1){p.u=0;p.x=Math.random();p.s=Math.random()<.5;p.w=Math.random()}let x,y;const u=p.u;
+if(p.i<nb){const x0=a+p.x*(b-a),gauche=q.l==3?x0<(G+R)/2:true,x1=gauche?G-18:R+18;if(u<.6){x=x0+(x1-x0)*u/.6;y=py+5+p.w*18}else{const s=(u-.6)/.4;x=x1+(gauche?-1:1)*s*110;y=py+5+p.w*18+(p.w-.5)*s*330}}else{x=G+20+p.x*(R-G-40);y=p.s?H+16-u*52:B-16+u*52}
+k.globalAlpha=Math.min(1,u*6,(1-u)*5);k.fillStyle='#fff';k.beginPath();k.arc(x,y,3.2,0,7);k.fill();k.strokeStyle='#0008';k.lineWidth=1;k.stroke()}k.globalAlpha=1;
+const s=Math.round(q.s+E),t=Math.round(q.a+E),r=v=>`<b style="color:var(--rouge)">${v} °C</b>`,o=v=>`<b style="color:#4fd1a1">${v} °C</b>`;$('txt12').innerHTML=`Convertisseurs : ${s>100?r(s):o(s)} pour 100 permis. Air : ${t>75?r(t):o(t)} (TRACO 12 V : 75 permis). Q1 : <b>${Math.round(q.q+E)} °C</b>. <span style="color:var(--doux)">${nb} W sortent par les bouchons, ${nt} W par le tube.</span>`}
+const T13=D.e13;let r13=0,fixe13=-1,d13=null;$('cas13').innerHTML=T13.map((q,i)=>`<button data-r="${i}">${q.n}</button>`).join('')+'<button data-r="-1">Défilement</button>';$('cas13').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined){fixe13=+b;if(fixe13>=0)r13=fixe13;d13=null}};
+$('v13').innerHTML='<b>Une mission de 15 minutes ne pose pas de problème. Un ROV oublié hors de l’eau, si.</b> Désarmé, il peut rester allumé à l’ombre. Moteurs en marche, il atteint la limite en 13 minutes à 22 A et en 37 minutes en usage normal.';
+function temps13(z){if(d13===null)d13=z;let u=(z-d13)/8000;if(u>1.3){d13=z;u=0;if(fixe13<0)r13=(r13+1)%T13.length}u=Math.min(1,u);const q=T13[r13],n=q.x.length-1,i=Math.round(u*n),tm=q.x[n],k=$('c13').getContext('2d');
+$('cas13').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe13<0?-1:9):r13)));
+k.fillStyle='#0d1628';k.fillRect(0,0,1440,370);const X=t=>60+t/tm*860,Y=v=>320-(Math.min(v,150)-20)/130*285;k.font='16px "Segoe UI",sans-serif';k.textBaseline='middle';
+for(const [a,b,m,l] of q.ph){k.fillStyle=m=='eau'?'#0b3a63':'#1a2233';k.fillRect(X(a),35,X(b)-X(a)-1,285);k.fillStyle='#a3b3cb';k.textAlign='center';if(X(b)-X(a)>150)k.fillText(l,(X(a)+X(b))/2,18);else k.fillText('Air',(X(a)+X(b))/2,18)}
+k.textAlign='right';for(const v of [25,50,75,100,125]){k.strokeStyle=v==100?'#ff6b6b':'#26354f';k.lineWidth=v==100?2.5:1;k.setLineDash(v==100?[8,6]:[]);k.beginPath();k.moveTo(60,Y(v));k.lineTo(920,Y(v));k.stroke();k.setLineDash([]);k.fillStyle=v==100?'#ff6b6b':'#a3b3cb';k.fillText(v+' °C',54,Y(v))}
+k.textAlign='center';k.fillStyle='#a3b3cb';for(let j=0;j<=4;j++){const v=tm*j/4;k.fillText(v>=60?(Math.round(v/60*10)/10+' h').replace('.',','):Math.round(v)+' min',X(v),340)}
+for(const [y,c] of [[q.b,'#5aa9ff'],[q.a,'#4fd1a1'],[q.s,'#ff9d5c']]){k.strokeStyle=c;k.lineWidth=3.5;k.beginPath();for(let j=0;j<=i;j++)j?k.lineTo(X(q.x[j]),Y(y[j])):k.moveTo(X(q.x[j]),Y(y[j]));k.stroke();k.fillStyle=c;k.beginPath();k.arc(X(q.x[i]),Y(y[i]),6,0,7);k.fill()}
+const p=q.ph.find(p=>q.x[i]<=p[1])||q.ph[q.ph.length-1],eau=p[2]=='eau';k.fillStyle=eau?'#0b3a63':'#1a2233';k.fillRect(950,0,490,370);if(eau){k.fillStyle='#ffffff30';for(let j=0;j<16;j++){const a=(z/40+j*53)%370;k.beginPath();k.arc(970+j*29+Math.sin(z/500+j)*5,370-a,3+j%3,0,7);k.fill()}}else{k.fillStyle='#2c3850';k.fillRect(950,150,490,6)}
+const co=t=>{const c=c12(t);return `rgb(${c[0]|0},${c[1]|0},${c[2]|0})`};k.fillStyle='#9fc5e8';k.fillRect(1010,46,370,88);k.fillStyle=co(q.a[i]);k.fillRect(1010,52,370,76);k.fillStyle=co(q.s[i]);k.fillRect(1010,78,370,22);k.fillStyle=co(q.b[i]);k.fillRect(990,40,22,100);k.fillRect(1378,40,22,100);
+k.textAlign='left';k.fillStyle='#e9eff8';k.font='600 22px "Segoe UI",sans-serif';k.fillText((eau?'Dans l’eau':'Hors de l’eau')+', '+(q.x[i]>=60?Math.floor(q.x[i]/60)+' h '+String(Math.round(q.x[i]%60)).padStart(2,'0'):Math.round(q.x[i])+' min'),990,184);
+[['Convertisseurs',q.s[i],'#ff9d5c',100],['Air du caisson',q.a[i],'#4fd1a1',75],['Bouchons',q.b[i],'#5aa9ff',999]].forEach(([l,v,c,m],j)=>{const y=232+j*46;k.fillStyle=c;k.fillRect(990,y-9,20,18);k.fillStyle='#e9eff8';k.font='20px "Segoe UI",sans-serif';k.fillText(l,1024,y);k.font='600 28px "Segoe UI",sans-serif';k.fillStyle=v>m?'#ff6b6b':'#e9eff8';k.fillText(Math.round(v)+' °C',1200,y);k.font='16px "Segoe UI",sans-serif';k.fillStyle='#a3b3cb';if(m<999)k.fillText(m+' permis',1300,y)})}
+const T10=D.e10;let r10=0,fixe10=-1,b10=0;$('cas10').innerHTML=T10.z.map((q,i)=>`<button data-r="${i}">${q.n}</button>`).join('')+'<button data-r="-1">Défilement</button>';$('cas10').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined){fixe10=+b;if(fixe10>=0)r10=fixe10}};
+function zoom10(z){if(fixe10<0)r10=Math.floor((z%32000)/8000);const mx=(z%8000)>3500,k=$('c10').getContext('2d'),q=T10.z[r10],g=mx?q.m:q.o;b10+=((mx?1:0)-b10)*.12;if(Math.abs((mx?1:0)-b10)<.01)b10=mx?1:0;
+$('cas10').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe10<0?-1:9):r10)));
+k.fillStyle='#0d1628';k.fillRect(0,0,1440,400);const nx=g[0].length,X=u=>40+(u-q.u[0])/(q.u[1]-q.u[0])*640,Y=h=>345-h*42,p=640/nx;let M=0;
+for(let a=0;a<g.length;a++)for(let i=0;i<nx;i++){const v=g[a][i];if(v===null)continue;if(a>11&&v>M)M=v;const c=c12(v);k.fillStyle=`rgb(${c[0]|0},${c[1]|0},${c[2]|0})`;k.fillRect(40+i*p,Y(q.z[a+1]),p+.6,Y(q.z[a])-Y(q.z[a+1])+.6)}
+const ht=q.z[q.z.length-1];k.fillStyle='#ffffffb0';const n=mx?26:8;for(let j=0;j<n;j++){const s=((z/2600+j*.618)%1),d=j%2?1:-1,l=(j*37%100)/100,x0=(l-.5)*4;let x,h;if(s<.4){h=ht*.75-(ht*.75-1)*s/.4;x=x0}else{h=1-.3*Math.sin(s*9);x=x0+d*(s-.4)/.6*(12-Math.abs(x0))}k.globalAlpha=s<.9?1:(1-s)*10;k.beginPath();k.arc(X(x),Y(h),3,0,7);k.fill()}k.globalAlpha=1;
+k.textBaseline='middle';k.textAlign='left';k.fillStyle='#e9eff8';k.font='600 24px "Segoe UI",sans-serif';k.fillText(`${Math.round(M)} °C au cœur`,40,30);k.font='18px "Segoe UI",sans-serif';k.fillStyle='#a3b3cb';k.fillText((mx?'Maximum, 22 A : ':'Usage normal : ')+String(q.w[mx?1:0]).replace('.',',')+' W dans le composant',40,60);k.fillText(q.t,40,378);k.fillStyle='#ffffffc0';k.fillText('carte',48,Y(.8));
+k.font='17px "Segoe UI",sans-serif';const x0=1000,G=t=>x0+(t-40)/140*330;T10.t.forEach(([c,a,m,l],i)=>{const y=40+i*24.5,v=a+(m-a)*b10;k.textAlign='right';k.fillStyle='#e9eff8';k.fillText(c,x0-14,y);k.fillStyle='#1d2a42';k.fillRect(x0,y-7,330,14);k.fillStyle=v>l?'#ff6b6b':l-v<5?'#ffb454':'#4fd1a1';k.fillRect(x0,y-7,G(v)-x0,14);k.fillStyle='#fff';k.fillRect(G(l)-1.5,y-10,3,20);k.textAlign='left';k.fillStyle=v>l?'#ff6b6b':'#a3b3cb';k.fillText(Math.round(v)+' °C',1350,y)});
+k.textAlign='left';k.fillStyle='#a3b3cb';k.fillText((mx?'Maximum, 22 A':'Usage normal')+' ; trait blanc = limite',x0,384)}
+const T15=D.e15,m15=document.createElement('canvas');m15.width=112;m15.height=43;let r15=0,fixe15=-1,v15=T15[0].c.map(Number),w15=[...T15[0].v],t15=0;$('cas15').innerHTML=T15.map((q,i)=>`<button data-r="${i}">${q.n}</button>`).join('')+'<button data-r="-1">Défilement</button>';$('cas15').onclick=e=>{const b=e.target.dataset.r;if(b!==undefined){fixe15=+b;if(fixe15>=0)r15=fixe15}};
+function panne15(z){if(fixe15<0)r15=Math.floor((z%(T15.length*5000))/5000);if(z-t15<40)return;t15=z;const q=T15[r15],k=$('c15').getContext('2d'),g=m15.getContext('2d'),im=g.createImageData(112,43);$('cas15').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r==(b.dataset.r<0?(fixe15<0?-1:9):r15)));
+for(let i=0;i<v15.length;i++){v15[i]+=(q.c[i]-v15[i])*.14;const c=c12(v15[i]);im.data[4*i]=c[0];im.data[4*i+1]=c[1];im.data[4*i+2]=c[2];im.data[4*i+3]=255}g.putImageData(im,0,0);w15=w15.map((v,i)=>Math.abs(q.v[i]-v)<.1?q.v[i]:v+(q.v[i]-v)*.14);
+k.fillStyle='#0d1628';k.fillRect(0,0,1440,400);k.imageSmoothingEnabled=true;const L=860,H=330,X=x=>30+x/224*L,Y=y=>50+y/86*H;k.drawImage(m15,30,50,L,H);k.textBaseline='middle';k.textAlign='left';k.fillStyle='#e9eff8';k.font='600 21px "Segoe UI",sans-serif';k.fillText(q.t,30,25);
+k.font='600 17px "Segoe UI",sans-serif';k.textAlign='center';for(const [n,x,y] of [['U100',65,23],['U200',157,22],['U300',157,64],['Q1',40,46],['Q2',56,57],['F16',205,72]]){k.lineWidth=4;k.strokeStyle='#0b1220c0';k.strokeText(n,X(x),Y(y));k.fillStyle='#fff';k.fillText(n,X(x),Y(y))}
+[['Convertisseur le plus chaud',w15[0],100],['Fusible le plus chaud',w15[1],125],['Q1',w15[2],175]].forEach(([l,v,m],j)=>{const y=70+j*92,G=t=>940+(t-20)/170*440;k.textAlign='left';k.fillStyle='#a3b3cb';k.font='19px "Segoe UI",sans-serif';k.fillText(l,940,y);k.textAlign='right';k.fillStyle=v>m?'#ff6b6b':'#e9eff8';k.font='600 28px "Segoe UI",sans-serif';k.fillText(Math.round(v)+' °C',1380,y);k.fillStyle='#1d2a42';k.fillRect(940,y+22,440,16);k.fillStyle=v>m?'#ff6b6b':m-v<10?'#ffb454':'#4fd1a1';k.fillRect(940,y+22,G(v)-940,16);k.fillStyle='#fff';k.fillRect(G(m)-1.5,y+18,3,24)});
+k.textAlign='left';k.font='600 22px "Segoe UI",sans-serif';k.fillStyle=q.m<0?'#ff6b6b':q.m<10?'#ffb454':'#4fd1a1';k.fillText(q.m<0?'Limite dépassée de '+Math.round(-q.m)+' °C':'Encore '+Math.round(q.m)+' °C de marge',940,350);k.font='16px "Segoe UI",sans-serif';k.fillStyle='#a3b3cb';k.fillText('Trait blanc = limite',940,380)}
+const T16=D.e16;let eau16=20,man16=false,x16=20,r16=1,fixe16=false,v16=T16.c[1].slice(1),t16=0;$('cas16').innerHTML=T16.c.map((q,i)=>`<button data-r="${i}">${q[0]}</button>`).join('')+'<button data-r="-1">Défilement</button>';
+$('cas16').onclick=e=>{const b=e.target.dataset.r;if(b===undefined)return;if(b<0){fixe16=man16=false}else{fixe16=true;r16=+b}};$('eau16').oninput=e=>{man16=true;eau16=+e.target.value};
+function limite16(z){if(z-t16<40)return;t16=z;if(!man16){eau16=25+20*Math.sin(z/4200);$('eau16').value=Math.round(eau16)}if(!fixe16)r16=Math.floor(z/4500)%T16.c.length;x16+=(eau16-x16)*.2;if(Math.abs(eau16-x16)<.02)x16=eau16;$('cas16').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r<0?!fixe16:+b.dataset.r==r16));
+const k=$('c16').getContext('2d'),F='"Segoe UI",sans-serif',X=t=>70+(t-5)/40*570,Y=i=>320-(i-14)/15*270,R=t=>Math.min(22,22-.25*(t-24));k.fillStyle='#0d1628';k.fillRect(0,0,1440,370);k.textBaseline='middle';
+k.fillStyle='#16382f';k.beginPath();k.moveTo(X(5),Y(14));k.lineTo(X(5),Y(22));k.lineTo(X(24),Y(22));k.lineTo(X(45),Y(R(45)));k.lineTo(X(45),Y(14));k.fill();k.font='15px '+F;k.fillStyle='#a3b3cb';k.textAlign='right';for(const i of [14,18,22,26])k.fillText(i+' A',60,Y(i));k.textAlign='center';for(let t=5;t<=45;t+=10)k.fillText(t+' °C',X(t),340);
+for(const [d,c] of [[T16.m,'#5aa9ff'],[T16.n,'#ffb454']]){k.strokeStyle=c;k.lineWidth=2.5;k.setLineDash(c=='#5aa9ff'?[8,6]:[]);k.beginPath();d.forEach((v,i)=>k[i?'lineTo':'moveTo'](X(5+i),Y(Math.min(v,28))));k.stroke()}k.setLineDash([]);
+k.strokeStyle='#4fd1a1';k.lineWidth=4;k.beginPath();k.moveTo(X(5),Y(22));k.lineTo(X(24),Y(22));k.lineTo(X(45),Y(R(45)));k.stroke();k.textAlign='left';[['Limite, pince et lumières au maximum','#5aa9ff'],['Limite, moteurs seuls','#ffb454'],['Règle proposée','#4fd1a1']].forEach(([l,c],i)=>{k.fillStyle=c;k.fillRect(370,34+i*24,22,4);k.fillStyle='#e9eff8';k.fillText(l,400,36+i*24)});
+const i=R(x16);k.fillStyle='#fff';k.beginPath();k.arc(X(x16),Y(i),8,0,7);k.fill();k.fillStyle='#e9eff8';k.font='600 30px '+F;k.fillText(i.toFixed(1).replace('.',',')+' A permis',100,262);k.font='18px '+F;k.fillStyle='#a3b3cb';k.fillText('dans une eau à '+Math.round(x16)+' °C',100,292);
+const q=T16.c[r16].slice(1);v16=v16.map((v,j)=>Math.abs(q[j]-v)<.1?q[j]:v+(q[j]-v)*.15);const G=t=>320-(t-20)/140*250;k.fillStyle='#4a3a1a80';k.fillRect(790,G(110),600,G(100)-G(110));k.fillStyle='#4a1d2580';k.fillRect(790,G(160),600,G(110)-G(160));k.font='15px '+F;k.textAlign='right';k.fillStyle='#ffb454';k.fillText('100 °C',780,G(100));k.fillStyle='#ff6b6b';k.fillText('110 °C',780,G(110));
+v16.forEach((v,j)=>{const x=806+j*84;k.fillStyle=v>=110?'#ff6b6b':v>=100?'#ffb454':'#4fd1a1';k.fillRect(x,G(v),60,320-G(v));k.textAlign='center';k.font='600 18px '+F;k.fillStyle='#fff';k.fillText(Math.round(v)+'°',x+30,G(v)-13);k.font='14px '+F;k.fillStyle='#a3b3cb';k.fillText(j?'Moteur '+j:'Entrée',x+30,340)});
+const p=Math.max(...q);k.textAlign='left';k.font='600 21px '+F;k.fillStyle=p>=110?'#ff6b6b':p>=100?'#ffb454':'#4fd1a1';k.fillText(T16.c[r16][0]+' : '+(p>=110?'arrêt des moteurs':p>=100?'alerte, on réduit':'rien à signaler'),790,28)}
+const T17=D.e17;let r17=0,fixe17=false,x17=0,t17=0;$('cas17').onclick=e=>{const b=e.target.dataset.r;if(b===undefined)return;fixe17=b>=0;if(fixe17)r17=+b};
+function bilan17(z){if(z-t17<40)return;t17=z;if(!fixe17)r17=Math.floor(z/4000)%2;x17+=(r17-x17)*.12;if(Math.abs(r17-x17)<.003)x17=r17;$('cas17').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r<0?!fixe17:+b.dataset.r==r17));
+const k=$('c17').getContext('2d'),F='"Segoe UI",sans-serif',N=(v,u)=>(u=='V'&&v<30?v.toFixed(1).replace('.',','):Math.round(v))+' '+u;k.fillStyle='#0d1628';k.fillRect(0,0,1440,390);k.textBaseline='middle';
+k.textAlign='left';k.font='600 20px '+F;k.fillStyle='#e9eff8';k.fillText(r17?'Avec toutes les corrections ensemble':'V6.1 actuelle',30,26);
+T17.e.forEach((q,i)=>{const y=62+i*55,v=q[1]+(q[2]-q[1])*x17,p=v/q[3],h=p>1;k.textAlign='left';k.font='16px '+F;k.fillStyle='#a3b3cb';k.fillText(q[0],30,y);k.textAlign='right';k.font='600 18px '+F;k.fillStyle=h?'#ff6b6b':'#4fd1a1';k.fillText(N(v,q[4])+' / '+N(q[3],q[4]),690,y);k.fillStyle='#1d2a42';k.fillRect(30,y+14,660,14);k.fillStyle=h?'#ff6b6b':'#4fd1a1';k.fillRect(30,y+14,Math.min(660,p*347),14);k.fillStyle='#fff';k.fillRect(376,y+10,3,22)});
+k.textAlign='left';k.font='600 20px '+F;k.fillStyle='#e9eff8';k.fillText('Condensateur 12 V le plus chaud',770,26);const X=t=>770+(t-40)/115*640;
+T17.t.forEach((q,i)=>{const y=74+i*92,o=q[2]>106;k.textAlign='left';k.font='600 18px '+F;k.fillStyle='#e9eff8';k.fillText(q[0],770,y);k.fillStyle='#1d2a42';k.fillRect(770,y+16,640,22);k.fillStyle='#5b6b85';k.fillRect(X(q[1]),y+24,X(q[3])-X(q[1]),6);k.fillStyle=o?'#ff6b6b':q[2]>100?'#ffb454':'#4fd1a1';k.fillRect(770,y+16,X(q[1])-770,22);k.globalAlpha=.55;k.fillRect(X(q[1]),y+16,X(q[2])-X(q[1]),22);k.globalAlpha=1;k.fillStyle='#5aa9ff';k.fillRect(X(q[4])-2,y+12,5,30);k.textAlign='right';k.font='16px '+F;k.fillStyle='#a3b3cb';k.fillText(Math.round(q[1])+' °C, '+Math.round(q[2])+' avec tolérances, '+Math.round(q[3])+' au pire',1410,y)});
+k.fillStyle='#fff';for(let i=0;i<3;i++)k.fillRect(X(105)-1.5,86+i*92,3,30);k.textAlign='center';k.font='15px '+F;k.fillText('Limite 105 °C',X(105),306);k.textAlign='left';k.fillStyle='#5aa9ff';k.fillRect(770,328,5,22);k.fillStyle='#a3b3cb';k.fillText('Calcul avec un petit ventilateur dans le caisson (idée à étudier)',786,340)}
+const T14=D.e14,x1=trace('s1',[{x:[0,80],y:[175,175],c:'var(--rouge)',w:3},{...T14.l,c:O,d:'7 5'},{...T14.f,c:'var(--violet,#b48be0)'},{...T14.n,c:B}],{x:[0,80],y:[50,220],gx:[0,20,40,60,80],gy:[50,100,150,200],lab:'Temps (ms), température de la puce en °C',nom:'Température de la puce de Q1',notes:[[42,180,'limite, 175 °C','var(--rouge)'],[27,152,'défaut 0,3 Ω, pire cas','var(--orange)'],[36,72,'démarrage normal','var(--bleu)']]});
+$('s2').innerHTML=T14.b.map(([n,v])=>`<div style="display:grid;grid-template-columns:10.5em 1fr 4.2em;gap:8px;align-items:center;margin:6px 0"><span>${n}</span><div style="background:#0d1628;border-radius:5px;height:15px"><div style="height:15px;border-radius:5px;width:${Math.max(1,v/1.5).toFixed(0)}%;background:${v>50?O:B}"></div></div><b>${v<1?'< 1':fr(v,0)} °C</b></div>`).join('');
+trace('s3',[{x:[12,50],y:[175,175],c:'var(--rouge)',w:3},{...T14.cl,c:O,d:'7 5'},{...T14.ct,c:'var(--violet,#b48be0)'}],{x:[12,50],y:[130,215],gx:[15,22,33,47],gy:[140,160,180,200],lab:'C6 (nF), pic en °C',nom:'Pic de température selon C6',notes:[[43.5,168,'limite','var(--rouge)'],[17,185,'pire cas','var(--orange)'],[30,155,'typique']]});
+const H8=D.e8,K8=['#4d9bf0','#5fc08a','#f0a04d','#b48be0','#8fa0b8'],N8=['Désarmé','Armé, moteurs arrêtés','Usage normal','Maximum (22 A)'];
+$('pertes').innerHTML=H8.v.map((r,i)=>`<div class="barre"><span>${N8[i]}</span><div class="piste">${r.map((w,j)=>`<i data-w="${(w/1.25).toFixed(1)}" style="background:${K8[j]};width:0" title="${H8.noms[j]} : ${fr(w)} W"></i>`).join('')}</div><b>${fr(r.reduce((a,b)=>a+b,0),0)} W</b></div>`).join('');
+$('leg8').innerHTML=H8.noms.map((n,j)=>`<span style="--k:${K8[j]}">${n}</span>`).join('');
+let ph=-1;const barres=z=>{const v=Math.floor((z%9000)/600)==0?0:1;if(v!=ph){ph=v;$('pertes').querySelectorAll('i').forEach(e=>e.style.width=v?e.dataset.w+'%':'0')}};
+$('t1').innerHTML='<tr><th>À 25 °C</th><th>Datasheet</th><th>Notre modèle</th><th>Modèle de TI</th></tr>'+E.table.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+
+let cas='A_normal',k=0,joue=true,p1,p2,p3;const soa=D.soa;
+const lim=v=>{const a=soa.v,b=soa.dc;v=Math.max(v,1);let i=a.findIndex(z=>z>=v);if(i<1)return b[i<0?b.length-1:0];const u=Math.log(v/a[i-1])/Math.log(a[i]/a[i-1]);return Math.exp(Math.log(b[i-1])*(1-u)+Math.log(b[i])*u)};
+$('cas').innerHTML=D.cas.map(c=>`<button data-c="${c.id}">${c.nom}</button>`).join('');
+$('t2').innerHTML='<tr><th>Cas</th><th>Durée de la rampe</th><th>Courant maximal</th><th>Chaleur maximale dans Q1</th><th>Limite continue utilisée</th><th>Température de la puce</th></tr>'+D.cas.map(c=>`<tr><td>${c.nom}</td><td>${fr(c.r.rampe_ms,0)} ms</td><td>${fr(c.r.Imax,2)} A</td><td>${fr(c.r.Pmax,0)} W</td><td>${fr(c.r.soa_dc_pct,0)} %</td><td>${fr(c.r.Tj_max,0)} °C</td></tr>`).join('');
+$('sch').innerHTML=`<defs><linearGradient id="ea" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f6fc4"/><stop offset="1" stop-color="#6cc0ff"/></linearGradient></defs>
+<path d="M150 75H505M655 75H960" stroke="#3a4d6e" stroke-width="10"/><g id="flux"></g>
+<rect x="20" y="35" width="130" height="80" rx="10" fill="#1a2740" stroke="#40557a"/><text x="85" y="71" text-anchor="middle" style="fill:#fff;font-size:21px">48 V</text><text x="85" y="95" text-anchor="middle">câble 50 m</text>
+<rect x="505" y="27" width="150" height="96" rx="10" id="q1" fill="#1a2740" stroke="#4fd1a1" stroke-width="4"/><text x="580" y="68" text-anchor="middle" style="fill:#fff;font-size:21px">Q1</text><text x="580" y="95" text-anchor="middle" id="q1t"></text>
+<rect x="780" y="18" width="96" height="130" rx="9" fill="#0d1628" stroke="#40557a" stroke-width="3"/><rect x="784" y="22" width="88" height="0" rx="5" id="eau" fill="url(#ea)"/><text x="828" y="172" text-anchor="middle">condensateurs</text>
+<rect x="960" y="35" width="200" height="80" rx="10" fill="#1a2740" stroke="#40557a"/><text x="1060" y="70" text-anchor="middle" style="fill:#fff;font-size:18px">Convertisseurs</text><text x="1060" y="95" text-anchor="middle" id="conv"></text>`;
+function choisir(c){cas=c;k=0;document.querySelectorAll('#cas button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==c));const d=D.ondes[c],i=D.cas.find(z=>z.id==c),t=d.temps_ms.map(v=>v-1),T=Math.ceil(t.at(-1)/20)*20,gx=[];for(let v=0;v<=T;v+=20)gx.push(v);
+const I=i.r.Imax>1.2?[0,2,4,6]:[0,.25,.5,.75,1];
+p1=trace('h1',[{x:t,y:d.tension_carte_V,c:B}],{x:[-2,T],y:[0,62],gx,gy:[0,20,40,60],lab:'Temps (ms), tension en V',nom:'Tension de la carte'});
+p2=trace('h2',[{x:t,y:d.courant_A,c:B}],{x:[-2,T],y:[0,I.at(-1)*1.1],gx,gy:I,lab:'Temps (ms), courant en A',nom:'Courant dans Q1'});
+const g=d.tension_Q1_VDS_V.map((v,j)=>[v,d.courant_A[j]]).filter(v=>v[0]>1&&v[1]>.02);
+p3=trace('h3',[{x:soa.v,y:soa.dc,c:'var(--rouge)',w:3},{x:g.map(v=>v[0]),y:g.map(v=>v[1]),c:B}],{lx:1,ly:1,x:[3,100],y:[.1,200],gx:[5,10,20,50,100],gy:[.1,1,10,100],lab:'Tension aux bornes de Q1 (V), courant en A',nom:'Q1 et sa zone de sécurité',notes:[[16,45,'limite continue','var(--rouge)']]});
+$('ver').className='verdict'+(i.r.soa_dc_pct>100?' non':'');$('ver').innerHTML=i.txt;dessine()}
+let phase=0;
+function dessine(){const d=D.ondes[cas],n=d.temps_ms.length,j=Math.min(n-1,Math.floor(k)),v=d.tension_carte_V[j],a=Math.max(0,d.courant_A[j]),vd=d.tension_Q1_VDS_V[j],w=Math.max(0,d.puissance_Q1_W[j]),u=vd>1?100*a/lim(vd):0,t=d.temps_ms[j]-1;
+$('v1').textContent=fr(Math.max(0,v),0)+' V';$('v2').textContent=fr(a,2)+' A';$('v3').textContent=fr(w,0)+' W';$('v4').textContent=fr(u,0)+' %';$('v4').style.color=u>100?'var(--rouge)':u>70?'var(--orange)':'';
+$('tps').textContent=fr(t,0)+' ms';$('cur').value=1000*j/(n-1);const e=122*Math.min(1,Math.max(0,v)/56);$('eau').setAttribute('height',e);$('eau').setAttribute('y',144-e);
+$('q1').setAttribute('stroke',u>100?'#ff6b6b':u>70?'#ff9d5c':'#4fd1a1');$('q1t').textContent=vd<1&&v>5?'passant':a>.02?'s’ouvre':'bloqué';$('conv').textContent=v>35?'48 V présents':'en attente';
+phase=(phase+.6+a*1.4)%36;let f='';if(a>.03)for(let x=150+phase;x<960;x+=36)if((x<505||x>655)&&(x<780))f+=`<circle cx="${x}" cy="75" r="5" fill="#8fd0ff"/>`;$('flux').innerHTML=f;p1(t,v);p2(t,a);p3(vd,a)}
+let der=0;function boucle(z){if(!$('e17').hidden)bilan17(z);if(!$('e16').hidden)limite16(z);if(!$('e15').hidden)panne15(z);if(!$('e10').hidden)zoom10(z);if(!$('e13').hidden)temps13(z);else d13=null;if(!$('e12').hidden)caisson12(z);if(!$('e11').hidden)plaque11(z);if(!$('e7').hidden)cuivre7(z);if(!$('e9').hidden)carte9(z);if(!$('e14').hidden){const u=Math.min(1,(z%8000)/7000),i=Math.floor(u*(T14.f.x.length-1));x1(T14.f.x[i],T14.f.y[i])}if(!$('e8').hidden)barres(z);if(!$('e6').hidden){const u=Math.min(1,(z%8000)/7000),i=Math.floor(u*259);w1(Z.r.x[i],Z.r.y[i])}if(!$('e5').hidden){const u=Math.min(1,(z%8000)/7000),i=Math.floor(u*259);u1(Q.a2.x[i],Q.a2.y[i]);u3(Q.s2.x[i],Q.s2.y[i])}if(!$('e4').hidden){const u=Math.min(1,(z%8000)/7000),i=Math.floor(u*259);q1(N.g1.x[i],N.g1.y[i]);q2(N.i1.x[i],N.i1.y[i])}if(!$('e3').hidden){const u=Math.min(1,(z%7000)/6000),i=Math.floor(u*239);m1(K.avec.x[i],K.avec.y[i]);m2(K.v2.x[i],K.v2.y[i])}if(joue&&!$('e2').hidden){const dt=Math.min(60,z-der),n=D.ondes[cas].temps_ms.length;k+=dt*n/9000;if(k>n+50)k=0;dessine()}der=z;requestAnimationFrame(boucle)}
+$('cas').onclick=e=>e.target.dataset.c&&choisir(e.target.dataset.c);$('lec').onclick=()=>{joue=!joue;$('lec').textContent=joue?'Pause':'Lecture'};
+$('cur').oninput=e=>{joue=false;$('lec').textContent='Lecture';k=e.target.value/1000*(D.ondes[cas].temps_ms.length-1);dessine()};
+const onglet=t=>{document.querySelectorAll('nav button').forEach(z=>{z.setAttribute('aria-selected',z.dataset.t==t);$(z.dataset.t).hidden=z.dataset.t!=t});history.replaceState(null,'','#'+t)};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>onglet(b.dataset.t));if($(location.hash.slice(1)))onglet(location.hash.slice(1));
+// la page se recharge seule quand de nouveaux résultats arrivent dans le dossier
+const V='__VERSION__';setInterval(()=>{const e=document.createElement('script');e.src='outils/version.js?'+Date.now();e.onload=()=>{e.remove();const n=window.VERSION_SIMULATIONS;if(n&&n.v!=V){location.hash=n.onglet;location.reload()}};e.onerror=()=>e.remove();document.head.append(e)},5000);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){joue=false;$('lec').textContent='Lecture'}
+choisir(cas);requestAnimationFrame(boucle);
+</script></body></html>

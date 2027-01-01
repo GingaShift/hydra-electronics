@@ -1,0 +1,10 @@
+seuil,I_entree_A,auxiliaires_W,total_12V_A,par_moteur_A
+seuil minimal,24.6,60,79.1,13.2
+seuil minimal,24.6,120,74.3,12.4
+seuil minimal,24.6,214,66.8,11.1
+seuil typique,29.9,60,94.5,15.8
+seuil typique,29.9,120,89.7,15.0
+seuil typique,29.9,214,82.2,13.7
+budget 25 A,25.0,60,80.3,13.4
+budget 25 A,25.0,120,75.5,12.6
+budget 25 A,25.0,214,68.0,11.3

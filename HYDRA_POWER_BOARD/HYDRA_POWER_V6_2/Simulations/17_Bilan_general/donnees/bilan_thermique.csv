@@ -1,0 +1,13 @@
+﻿point,element,limite_C,nominal,tolerances_probables,tout_defavorable,nominal_ventilateur,defavorable_ventilateur
+"20,5 A",semelle,100,76.6,85.8,101.6,71.1,92.7
+"20,5 A",fusible,125,108.6,123.6,153.0,85.7,116.4
+"20,5 A",condensateur_12V,105,104.0,118.1,146.0,82.3,111.4
+"20,5 A",INA228,110,98.4,111.3,138.0,79.2,107.1
+18 A,semelle,100,72.4,80.5,94.8,67.4,86.8
+18 A,fusible,125,96.7,109.5,134.7,77.3,103.6
+18 A,condensateur_12V,105,93.3,105.2,129.4,74.8,99.9
+18 A,INA228,110,89.2,100.1,123.5,72.7,97.0
+usage normal,semelle,100,58.5,63.5,72.5,55.3,67.5
+usage normal,fusible,125,63.8,70.3,83.6,54.0,67.5
+usage normal,condensateur_12V,105,63.5,70.2,82.6,56.9,71.2
+usage normal,INA228,110,62.8,69.1,81.7,55.5,69.2

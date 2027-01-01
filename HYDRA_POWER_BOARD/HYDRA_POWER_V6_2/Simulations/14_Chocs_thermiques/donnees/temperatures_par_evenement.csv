@@ -1,0 +1,12 @@
+evenement,energie_J,puissance_max_W,echauffement_puce_C,puce_boitier_60C,puce_boitier_100C,boitier_max_C
+court_circuit_cable_50m,0.0,101.04,0.04,60.04,100.04,60.0
+surintensite_40A,0.03,233.47,0.46,60.46,100.46,60.05
+demarrage_normal,0.52,24.87,2.83,62.83,102.83,60.92
+demarrage_rapide_56V,0.85,52.7,5.47,65.47,105.47,61.49
+demarrage_2A_de_trop,2.37,114.64,13.07,73.07,113.07,64.17
+demarrage_defaut_2mohm,0.19,818.05,22.15,82.15,122.15,60.33
+demarrage_defaut_1ohm,10.8,483.99,74.3,134.3,174.3,79.02
+demarrage_defaut_0.3ohm_C6_22nF,3.76,1107.72,94.85,154.85,194.85,66.62
+demarrage_defaut_0.3ohm_rampe_lente_C6_22nF,5.83,1108.72,112.4,172.4,212.4,70.28
+demarrage_defaut_0.3ohm,7.99,1109.4,126.16,186.16,226.16,74.07
+demarrage_defaut_0.3ohm_rampe_lente,12.01,1105.34,145.56,205.56,245.56,81.15

@@ -1,0 +1,11 @@
+cas,broche_A_min_V,limite_A_V,C_moins_A_max_V,limite_C_moins_A_V,entree_max_V,VS_final_V,puissance_R2_W
+inversion_48V_V61,-68.6,-65,68.6,85,0.0,-0.74,2.23
+inversion_48V_corrigee,-52.0,-65,52.0,85,0.0,-0.0,0.0
+inversion_56V_V61,-68.7,-65,68.7,85,0.0,-0.75,3.05
+inversion_56V_corrigee,-60.7,-65,60.7,85,0.0,-0.0,0.0
+inversion_48V_condensateurs_charges_V61,-52.8,-65,100.7,85,2.3,-0.74,2.23
+inversion_48V_condensateurs_charges_corrigee,-52.0,-65,100.0,85,2.1,48.0,0.0
+inversion_banc_1uH_V61,-69.5,-65,69.5,85,0.0,-0.74,2.23
+inversion_banc_1uH_corrigee,-66.2,-65,66.2,85,0.0,-0.0,0.0
+branchement_normal_48V_V61,-4.3,-65,4.3,85,69.1,41.43,0.04
+branchement_normal_48V_corrige,0.0,-65,0.0,85,52.4,40.76,0.0

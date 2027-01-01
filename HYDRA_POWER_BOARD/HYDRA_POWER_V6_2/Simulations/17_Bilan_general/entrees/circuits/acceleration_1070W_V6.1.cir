@@ -1,0 +1,75 @@
+* etape 17 acceleration_1070W V6.1
+* CSD19536KTT - modele HYDRA construit depuis la datasheet TI SLPS540C (mai 2025)
+* Ce n'est PAS le modele officiel de TI. Valeurs typiques, sans dispersion de fabrication.
+* Ajuste avec ngspice 42 (VDMOS). Domaine verifie : 2 a 190 A, VGS 4,5 a 14 V, 25 et 125 C.
+.model CSD19536KTT_HYDRA VDMOS(tnom=25 vto=3.363 kp=1015.0 theta=0.03153 ksubthres=0.2151 rs=0.0006527 rd=0.001105 tcvth=0.003255 mu=-1.85 texp0=2.684 cgs=9.764e-09 cgdmax=1.942e-09 cgdmin=3.644e-11 a=2.192 cjo=1.655e-08 m=0.7979 vj=3.24 rg=1.4 bv=100.0 is=9.255e-12 n=1.034 rb=0.000936)
+* Reseau thermique jonction-boitier (Foster, 0,4 K/W max) lu sur la figure 4-1
+* R1=0.01086 K/W  tau1=2.15e-05 s
+* R2=0.02181 K/W  tau2=0.000233 s
+* R3=0.05947 K/W  tau3=0.00294 s
+* R4=0.2132 K/W  tau4=0.0647 s
+* R5=0.09464 K/W  tau5=0.0786 s
+
+.model TVS D(is=1e-12 n=1 bv=67.8 ibv=1m cjo=1n rs=0.105)
+.model DZ D(is=1e-12 bv=62 ibv=2m rs=5)
+vs in0 0 dc 48
+rc in0 in1 0.21
+lc in1 inx 5e-05 ic=4.5
+rpl in1 inx 100
+vm inx in 0
+c1 in 0 100n ic=47
+d1 0 t1 TVS
+d2 in t1 TVS
+* alimentation VS de la puce : R2, C3, D2
+r2 in vsp 1k
+c3 vsp 0 1u ic=47
+dz 0 vsp DZ
+vq in ind 0
+mq1 ind g com CSD19536KTT_HYDRA temp=60
+* Q2 commandee en diode ideale (2,3 mohm dans le bon sens)
+bq2 com post i = 217*(v(com,post)+sqrt(v(com,post)*v(com,post)+1e-6))
+ccom com 0 1n ic=47
+vsh post ps 0
+r1 ps prot 1m
+c2 prot 0 100n ic=47
+* condensateurs des trois branches
+rcb prot cb 0.05
+cb cb 0 0.000454 ic=47
+* charges a puissance constante : moteurs (seuil d arret Voff), TRACO
+bam 0 am i = (v(prot)<31.0) ? ((v(am)>0)? -1e-9/1u:0) : 0
+cam am 0 1n ic=1
+bax 0 ax i = (v(prot)<15.6) ? ((v(ax)>0)? -1e-9/1u:0) : 0
+cax ax 0 1n ic=1
+bl prot 0 i = (v(am)>0.5 ? ((1070-214)*min(max((time-1e-3)/1e-3,0),1))/max(v(prot),10) : 0)+(v(ax)>0.5 ? (214)/max(v(prot),10) : 0)
+* court-circuit
+bsh prot 0 i = 0*v(prot)/0.002*0.5*(1+tanh((time-1)/2e-7))
+* LM74930 : court-circuit (delai), surintensite (minuterie), sous-tension (hysteresis)
+bd 0 d i = (i(vsh)>((v(prot)<3)?20:42)) ? ((v(d)<1)?1e-9/5.5e-06:0) : ((v(d)>0)?-1e-9/0.2u:0)
+cd d 0 1n ic=0
+bt 0 tm i = (i(vsh)>29.9 && v(l)<0.5 && v(prot)>3) ? 8.5e-05 : ((v(tm)>0)?-5m*v(tm):0)
+ct tm 0 3.3e-07 ic=0
+bll 0 l i = (v(d)>0.98 || v(tm)>1.2) ? ((v(l)<1)?1e-9/50n:0) : 0
+cl l 0 1n ic=0
+buf 0 uf i = (v(in)<37.2) ? ((v(uf)<1)?1e-9/5e-06:0) : ((v(uf)>0)?-1e-9/0.2u:0)
+cuf uf 0 1n ic=0
+bur 0 ur i = (v(in)>40.6) ? ((v(ur)<1)?1e-9/8.5u:0) : ((v(ur)>0)?-1e-9/0.2u:0)
+cur ur 0 1n ic=0
+buu 0 uu i = (v(uf)>0.98) ? ((v(uu)>0)?-1e-9/50n:0) : ((v(ur)>0.98)?((v(uu)<1)?1e-9/50n:0):0)
+cu uu 0 1n ic=1
+bov 0 of i = (v(in)>59.4) ? ((v(of)<1)?1e-9/5.5u:0) : ((v(of)>0)?-1e-9/0.2u:0)
+cof of 0 1n ic=0
+bor 0 or i = (v(in)<54.4) ? ((v(or)<1)?1e-9/9u:0) : ((v(or)>0)?-1e-9/0.2u:0)
+cor or 0 1n ic=0
+boo 0 oo i = (v(of)>0.98) ? ((v(oo)>0)?-1e-9/50n:0) : ((v(or)>0.98)?((v(oo)<1)?1e-9/50n:0):0)
+coo oo 0 1n ic=1
+bg com g i = (v(uu)>0.5 && v(oo)>0.5 && v(l)<0.5 && time>0) ? 5.5e-05*(1/(1+exp((v(g,com)-11.1)/0.05))) : -0.128*tanh(v(g,com)/0.3)
+r10 g sl 1000
+c6 sl 0 4.7e-08 ic=58.1
+cgg g 0 10p ic=58.1
+bpre com g i = (time<4e-4) ? (11.1-v(g,com))/50 : 0
+.options method=gear reltol=2e-3 abstol=1e-8 vntol=1e-5 gmin=1e-10 itl4=100
+.control
+tran 5e-06 0.02 0 5e-06 uic
+wrdata acceleration_1070W_V6.1.txt v(in) v(com) v(prot) v(g,com) i(vm) i(vq) v(vsp) v(l) v(uu) v(tm) v(am) v(ax)
+.endc
+.end
