@@ -1,0 +1,28 @@
+2oz ext/1oz int 48V_RAW    dV=   1.8mV P= 0.05W Jmax=  5.3A/mm@F.Cu(21,56) J99= 2.6 via max=0.4A(25,54), 0.4A(22,53), 0.4A(24,53) n>1.0A=0/18 0s
+2oz ext/1oz int 48V_F      dV=   3.8mV P= 0.10W Jmax=  6.1A/mm@F.Cu(33,53) J99= 3.4 via max=0.8A(35,56), 0.7A(35,55), 0.7A(36,56) n>1.0A=0/49 0s
+2oz ext/1oz int COMMON     dV=  13.3mV P= 0.33W Jmax=  8.8A/mm@F.Cu(50,48) J99= 4.8 via max=1.8A(52,44), 1.8A(52,46), 1.8A(52,47) n>1.0A=12/42 0s
+2oz ext/1oz int 48V_POST   dV=   3.0mV P= 0.07W Jmax=  8.9A/mm@F.Cu(63,51) J99= 4.8 via max=0.5A(65,47), 0.5A(64,47), 0.3A(56,50) n>1.0A=0/32 0s
+2oz ext/1oz int 48V_PROT   dV=  32.0mV P= 0.70W Jmax=  9.1A/mm@F.Cu(71,50) J99= 1.8 via max=2.2A(72,52), 1.6A(72,51), 1.4A(73,52) n>1.0A=6/121 0s
+2oz ext/1oz int 48V_A      dV=   3.4mV P= 0.03W Jmax=  2.2A/mm@F.Cu(91,30) J99= 1.0 via max=0.2A(97,13), 0.2A(98,13), 0.2A(97,31) n>1.0A=0/83 0s
+2oz ext/1oz int 48V_B      dV=   1.7mV P= 0.02W Jmax=  2.2A/mm@F.Cu(130,14) J99= 1.0 via max=0.1A(123,11), 0.1A(123,10), 0.1A(124,12) n>1.0A=0/79 0s
+2oz ext/1oz int 12V_A      dV=  10.5mV P= 0.35W Jmax= 12.2A/mm@F.Cu(37,30) J99= 7.4 via max=0.9A(31,27), 0.8A(34,26), 0.8A(34,25) n>1.0A=0/16 0s
+2oz ext/1oz int 12V_B      dV=  13.0mV P= 0.36W Jmax=  9.3A/mm@F.Cu(189,11) J99= 5.1 via max=0.9A(193,33), 0.8A(189,32), 0.7A(189,33) n>1.0A=0/78 0s
+2oz ext/1oz int 12V_C      dV=  13.0mV P= 0.36W Jmax=  9.2A/mm@F.Cu(189,53) J99= 5.1 via max=0.9A(193,75), 0.8A(189,74), 0.7A(189,75) n>1.0A=0/52 0s
+2oz ext/1oz int M1_FUS     dV=   6.1mV P= 0.10W Jmax= 10.1A/mm@F.Cu(24,23) J99= 4.4 via max=1.7A(28,26), 0.9A(24,24), 0.8A(24,26) n>1.0A=1/70 0s
+2oz ext/1oz int M1_12V     dV=   5.4mV P= 0.09W Jmax=  3.9A/mm@F.Cu(17,10) J99= 2.4 via max=0.6A(20,6), 0.6A(19,6), 0.5A(18,6) n>1.0A=0/21 0s
+2oz ext/1oz int M2_FUS     dV=   3.7mV P= 0.06W Jmax=  6.5A/mm@F.Cu(24,32) J99= 3.5 via max=0.8A(28,32), 0.6A(28,29), 0.6A(26,29) n>1.0A=0/28 0s
+2oz ext/1oz int M2_12V     dV=   3.4mV P= 0.06W Jmax=  3.7A/mm@F.Cu(17,37) J99= 2.2 via max=0.6A(20,41), 0.6A(18,41), 0.5A(20,36) n>1.0A=0/21 0s
+2oz ext/1oz int M3_FUS     dV=   3.6mV P= 0.06W Jmax=  5.2A/mm@F.Cu(198,14) J99= 2.3 via max=0.5A(194,13), 0.5A(196,12), 0.5A(199,13) n>1.0A=0/56 0s
+2oz ext/1oz int M3_12V     dV=   3.6mV P= 0.06W Jmax=  3.5A/mm@F.Cu(206,8) J99= 2.3 via max=0.6A(203,6), 0.6A(204,6), 0.5A(206,6) n>1.0A=0/20 0s
+2oz ext/1oz int M4_FUS     dV=   5.3mV P= 0.09W Jmax=  6.9A/mm@F.Cu(198,32) J99= 3.7 via max=1.0A(195,32), 0.9A(199,33), 0.7A(199,32) n>1.0A=0/55 0s
+2oz ext/1oz int M4_12V     dV=   5.4mV P= 0.09W Jmax=  4.2A/mm@F.Cu(206,35) J99= 2.4 via max=0.7A(203,33), 0.6A(204,33), 0.5A(206,33) n>1.0A=0/19 0s
+2oz ext/1oz int M5_FUS     dV=   3.5mV P= 0.06W Jmax=  5.3A/mm@F.Cu(198,56) J99= 2.4 via max=0.5A(194,55), 0.5A(205,56), 0.5A(199,55) n>1.0A=0/56 0s
+2oz ext/1oz int M5_12V     dV=   4.4mV P= 0.08W Jmax=  4.6A/mm@F.Cu(206,51) J99= 2.6 via max=0.0A(197,51) n>1.0A=0/1 0s
+2oz ext/1oz int M6_FUS     dV=   5.8mV P= 0.10W Jmax=  6.9A/mm@F.Cu(198,74) J99= 3.8 via max=1.0A(195,74), 0.9A(199,75), 0.7A(199,74) n>1.0A=0/53 0s
+2oz ext/1oz int M6_12V     dV=   4.5mV P= 0.08W Jmax=  3.9A/mm@F.Cu(206,75) J99= 2.3 via max=0.4A(204,79), 0.4A(203,79), 0.4A(206,79) n>1.0A=0/23 0s
+2oz ext/1oz int GRIP_12V   dV=   8.4mV P= 0.05W Jmax=  2.2A/mm@B.Cu(84,58) J99= 1.8 via max=1.1A(84,59), 1.1A(88,62), 1.0A(84,60) n>1.0A=4/6 0s
+2oz ext/1oz int ROT_12V    dV=  17.2mV P= 0.05W Jmax=  4.2A/mm@F.Cu(108,62) J99= 3.2 via max= n>1.0A=0/0 0s
+2oz ext/1oz int 12V_AUX    dV=  11.7mV P= 0.12W Jmax=  8.5A/mm@F.Cu(89,58) J99= 5.3 via max= n>1.0A=0/0 0s
+2oz ext/1oz int 5V_SYS     dV=   8.2mV P= 0.04W Jmax=  5.9A/mm@F.Cu(91,63) J99= 2.0 via max= n>1.0A=0/0 0s
+2oz ext/1oz int PI_5V      dV=   7.3mV P= 0.03W Jmax=  5.5A/mm@F.Cu(102,73) J99= 4.4 via max= n>1.0A=0/0 0s
+2oz ext/1oz int GND        dV=  23.7mV P= 1.75W Jmax=  7.0A/mm@B.Cu(178,70) J99= 1.2 via max=1.6A(198,44), 1.6A(185,33), 1.4A(198,42) n>1.0A=11/968 6s

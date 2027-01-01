@@ -2,7 +2,7 @@
 
 Évolution de la V6 : deux LED témoins et quinze points de test en plus. La V4, la V5 et la V6 n'ont pas été modifiées. Ouvrir `HYDRA_POWER_V6_1/HYDRA_POWER_V6_1.kicad_pro` dans KiCad 10.
 
-**Statut : GO pour commander les composants et un premier prototype. Pas encore GO pour l'installer dans le ROV** : il faut d'abord passer le protocole ci-dessous. Ne pas commander les PCB V5 et V6.
+**Statut (1er janvier 2027) : REMPLACÉE PAR LA V6.2, ne pas commander ce PCB.** Les simulations ont trouvé des corrections, appliquées dans `../HYDRA_POWER_V6_2/` : voir `Simulations/CORRECTIONS_A_FAIRE.md` et `Simulations/17_Bilan_general/README.md`. Pas de montage dans le ROV avant les essais au banc. Ne pas commander les PCB V5 et V6.
 
 ## Ce qui change par rapport à la V6
 
@@ -91,12 +91,12 @@ La mécanique ne bouge pas : même contour, mêmes trous, mêmes connecteurs que
 - Comparaison pastille par pastille avec la V6 : toutes les connexions existantes sont identiques. Le brochage des INA228 et les liaisons Kelvin, relus sur la V6, restent donc valables.
 - Simulation résistive du cuivre à 60 °C, 25 A en entrée et 17 A par moteur sur le 12 V : pire via 2,4 A (GND), 1,9 A sur le 48 V. Voir `Verifications/`.
 
-**Non fait :** aucun essai physique, aucune simulation thermique, aucune simulation transitoire du LM74930.
+**Non fait :** aucun essai physique. Les simulations thermiques et transitoires ont été faites ensuite : voir `Simulations/`.
 
 ## À confirmer par l'équipe
 
 1. Main Board : programmer PC6 en sortie ARM (basse au démarrage) et PC7 en entrée FAULT. JP1 force l'autorisation pour les essais seulement.
-2. Logiciel : limiter chaque moteur à environ 13 A et le total à 25 A côté 48 V. Couper la propulsion (ARM) si un moteur dépasse 20 A : à 40 A, le fusible de 20 A peut mettre jusqu'à 60 s à fondre, et le shunt de ce moteur dissipe alors 1,6 W pour 1 W admissible en continu.
+2. Logiciel : limiter chaque moteur à environ 13 A et le total à 18 A côté 48 V avant les mesures thermiques, 22 A au maximum ensuite (étapes 06, 16 et 17). Couper la propulsion (ARM) si un moteur dépasse 20 A : à 40 A, le fusible de 20 A peut mettre jusqu'à 60 s à fondre, et le shunt de ce moteur dissipe alors 1,6 W pour 1 W admissible en continu.
 3. Méca : servos 12 V, place des deux modules TRACO (98 × 65 × 21 mm et 103 × 57 × 26 mm), plaque froide sous 100 °C.
 4. Bus I²C : sept capteurs sur les mêmes fils, résistances de tirage côté Main Board. Vérifier les fronts à l'oscilloscope avec le câble réel.
 5. Achats : le stock distributeur du QSDW050A0B41-HZ est faible. Le commander en premier.
@@ -113,7 +113,7 @@ Arrêter à la première valeur hors plage.
 |---|---|---|
 | 1 | Hors tension, inspection, ohmmètre | Pas de court-circuit entre GND (TP3) et TP2, TP5 à TP9, TP4 |
 | 2 | F100, F200, F300, F8, F9 non montés. Alimentation 48 V limitée à 0,2 A | TP14 suit l'entrée, TP2 monte progressivement vers 48 V et D53 s'allume. Tension grille-source de Q1 et Q2 supérieure à 8 V |
-| 3 | Même montage, faire varier l'entrée | Coupure sous environ 40,6 V et au-dessus d'environ 59,4 V |
+| 3 | Même montage, faire varier l'entrée | Coupure sous environ 37,2 V (plage 36,1 à 38,8), remise en route au-dessus d'environ 40,6 V (plage 39,6 à 42,6), coupure au-dessus d'environ 59,4 V |
 | 4 | Entrée inversée, 0,1 A max | TP2 reste à 0 V |
 | 5 | Ajouter F9 puis F8 et les modules TRACO | 5 V sur TP9, 12 V AUX sur TP8, puis 3,3 V sur TP4. D51, D52 et D54 allumées. Les sept INA228 répondent de 0x40 à 0x46 |
 | 6 | Ajouter F100, un cavalier sur J10, ARM bas puis haut | 12 V A absent puis présent sur TP5, D103 allumée. Débrancher J17 coupe la branche. Répéter pour B (TP6) et C (TP7) |

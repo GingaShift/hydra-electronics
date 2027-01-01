@@ -1,0 +1,12 @@
+cas,courant_max_Q1_A,tension_entree_max_V,COMMON_max_V,carte_max_V,VS_max_V,VGS_max_V,temps_VGS_sup_15V_us,SOA_pct,Tj_max_C
+court_circuit_cable_V61,36.39,75.3,42.69,42.61,45.2,24.17,4.66,7.46,60.04
+court_circuit_cable_zener,36.39,75.07,42.69,42.61,45.21,13.17,0.0,7.27,60.04
+court_circuit_cable_V61_grille_max,36.43,75.38,42.7,42.61,45.2,27.58,6.16,3.61,60.04
+court_circuit_cable_zener_grille_max,36.36,75.17,42.7,42.61,45.21,13.8,0.0,7.19,60.04
+court_circuit_banc_1uH_V61,318.59,103.1,48.0,48.02,48.0,26.09,5.17,382.5,73.86
+court_circuit_banc_1uH_zener,257.24,103.0,48.0,48.02,48.0,13.32,0.0,236.8,65.85
+court_circuit_banc_2uH_zener,135.13,97.86,48.0,48.02,48.0,13.32,0.0,35.25,60.23
+court_circuit_banc_5uH_zener,55.32,80.53,48.0,48.02,48.0,13.32,0.0,6.18,60.14
+acceleration_1070W_V61,26.95,47.04,47.03,47.02,47.03,15.41,380.0,10.11,60.24
+acceleration_1070W_zener,26.95,47.04,47.03,47.02,47.03,11.94,0.0,10.11,60.24
+acceleration_1070W_V61_grille_max,26.95,47.04,47.03,47.02,47.03,18.81,18850.83,10.11,60.24

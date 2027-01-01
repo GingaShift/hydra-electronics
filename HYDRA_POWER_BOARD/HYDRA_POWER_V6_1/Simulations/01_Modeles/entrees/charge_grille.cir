@@ -1,0 +1,17 @@
+* qg
+.model CSD VDMOS(vto=3.36343 kp=1015.49 theta=0.031533 ksubthres=0.215069 rs=0.000652696 rd=0.00110547 tcvth=0.00325487 mu=-1.85047 texp0=2.68422 cgs=9.76402e-09 cgdmax=1.94236e-09 cgdmin=3.64419e-11 a=2.19192 cjo=1.65545e-08 m=0.79792 vj=3.2403 rg=1.4 bv=100 is=9.25516e-12 n=1.03446 rb=0.000935979 tnom=25)
+m1 d g 0 CSD
+ig 0 g dc 0.1
+s1 g 0 c 0 SWM
+vc c 0 pulse(1 0 100n 1n 1n 1 2)
+.model SWM SW(vt=0.5 vh=0.1 ron=0.01 roff=1e9)
+vd dd 0 50
+i1 dd d 100
+.model DCL D(is=1e-9 n=0.05)
+d1 d dd DCL
+.options temp=25 method=gear reltol=1e-3 abstol=1e-9 vntol=1e-5 reltol=1e-3 abstol=1e-9 vntol=1e-5
+.control
+tran 0.5n 1.5u
+wrdata qg.txt v(g) v(d)
+.endc
+.end

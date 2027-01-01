@@ -1,0 +1,15 @@
+* dc
+.model CSD VDMOS(vto=3.363 kp=1015 theta=0.03153 ksubthres=0.2151 rs=0.0006527 rd=0.001105 tcvth=0.003255 mu=-1.85 texp0=2.684 cgs=9.764e-09 cgdmax=1.942e-09 cgdmin=3.644e-11 a=2.192 cjo=1.655e-08 m=0.7979 vj=3.24 rg=1.4 bv=100 is=9.255e-12 n=1.034 rb=0.000936 tnom=25)
+m1 d g 0 CSD
+vg g 0 0
+vd d 0 5
+i2 0 d2 100
+m2 d2 g 0 CSD
+.options temp=125 reltol=1e-4 gmin=1e-14
+.control
+dc vg 2.2 4.4 0.02
+wrdata f125_a.txt -i(vd)
+dc vg 4.4 16 0.1
+wrdata f125_b.txt v(d2)/100
+.endc
+.end

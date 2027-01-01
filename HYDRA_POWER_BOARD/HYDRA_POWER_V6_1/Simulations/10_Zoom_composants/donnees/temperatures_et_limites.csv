@@ -1,0 +1,15 @@
+﻿composant,repere,ou,normal_C,maximum_C,limite_C,marge_C,source_limite
+"Q1, coupure",Q1,coeur,57.0,92.5,175,82.5,"TI CSD19536KTT, puce"
+"Q2, diode idéale",Q2,coeur,57.3,94.3,175,80.7,"TI CSD19536KTT, puce"
+Shunt d'entrée,R1,coeur,58.7,98.8,170,71.2,Vishay WSK2512
+Shunt moteur le plus chaud,R115,coeur,63.7,100.2,170,69.8,Vishay WSK2512
+Convertisseurs 12 V,"U100, U200, U300",semelle,58.5,83.1,100,16.9,"OmniOn QSDW050A0B, Tref"
+Fusible d'entrée,F1,carte,56.7,92.8,125,32.2,Eaton 1025HC
+Fusible moteur le plus chaud,F15,carte,63.7,104.5,125,20.5,Eaton 1025HC
+LM74930,U1,carte,54.6,83.4,150,66.6,"TI LM74930-Q1, puce"
+INA228 le plus chaud,U14,carte,62.8,98.2,125,26.8,TI INA228
+"Régulateur 3,3 V",U3,carte,55.0,84.7,85,0.3,"Diodes AP2112K, ambiante"
+Condensateur 12 V,C301,carte,63.5,102.1,105,2.9,Panasonic EEU-FR1E102
+Condensateur 48 V,C300,carte,60.9,89.9,105,15.1,Rubycon 100ZLJ
+Connecteur ESC,J16,carte,62.3,101.6,120,18.4,"AMASS XT60PW-F, distributeur TME"
+LED témoin la plus chaude,D53,carte,58.4,90.2,85,-5.2,"Lite-On LTST-C170KGKT, distributeur LCSC"

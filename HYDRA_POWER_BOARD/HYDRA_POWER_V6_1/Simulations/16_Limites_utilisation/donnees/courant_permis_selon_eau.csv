@@ -1,0 +1,83 @@
+﻿auxiliaires,eau_C,courant_thermique_A,limite_par,courant_propose_A,par_moteur_A,regle_logiciel_A
+auxiliaires au maximum,5,27.8,13 A par moteur (pas thermique),22.0,10.1,22.0
+auxiliaires au maximum,6,27.7,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,7,27.4,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,8,27.2,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,9,27.0,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,10,26.8,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,11,26.6,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,12,26.4,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,13,26.1,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,14,25.9,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,15,25.7,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,16,25.5,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,17,25.2,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,18,25.0,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,19,24.8,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,20,24.6,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,21,24.3,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,22,24.1,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,23,23.9,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,24,23.6,condensateur_12V,22.0,10.1,22.0
+auxiliaires au maximum,25,23.4,INA228,22.0,10.1,21.75
+auxiliaires au maximum,26,23.1,INA228,22.0,10.1,21.5
+auxiliaires au maximum,27,22.8,INA228,22.0,10.1,21.25
+auxiliaires au maximum,28,22.6,INA228,22.0,10.1,21.0
+auxiliaires au maximum,29,22.3,INA228,22.0,10.1,20.75
+auxiliaires au maximum,30,22.0,INA228,22.0,10.1,20.5
+auxiliaires au maximum,31,21.7,INA228,21.7,9.9,20.25
+auxiliaires au maximum,32,21.4,INA228,21.4,9.8,20.0
+auxiliaires au maximum,33,21.2,INA228,21.2,9.6,19.75
+auxiliaires au maximum,34,20.9,INA228,20.9,9.5,19.5
+auxiliaires au maximum,35,20.6,INA228,20.6,9.3,19.25
+auxiliaires au maximum,36,20.3,INA228,20.3,9.2,19.0
+auxiliaires au maximum,37,20.0,INA228,20.0,9.0,18.75
+auxiliaires au maximum,38,19.8,INA228,19.8,8.9,18.5
+auxiliaires au maximum,39,19.5,INA228,19.5,8.7,18.25
+auxiliaires au maximum,40,19.2,INA228,19.2,8.6,18.0
+auxiliaires au maximum,41,18.9,INA228,18.9,8.4,17.75
+auxiliaires au maximum,42,18.6,INA228,18.6,8.3,17.5
+auxiliaires au maximum,43,18.3,INA228,18.3,8.1,17.25
+auxiliaires au maximum,44,18.0,INA228,18.0,7.9,17.0
+auxiliaires au maximum,45,17.7,INA228,17.7,7.8,16.75
+auxiliaires normaux,5,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,6,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,7,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,8,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,9,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,10,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,11,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,12,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,13,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,14,24.1,13 A par moteur (pas thermique),22.0,11.9,22.0
+auxiliaires normaux,15,23.9,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,16,23.7,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,17,23.5,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,18,23.3,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,19,23.1,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,20,22.9,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,21,22.7,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,22,22.4,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,23,22.2,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,24,22.0,condensateur_12V,22.0,11.9,22.0
+auxiliaires normaux,25,21.8,condensateur_12V,21.8,11.8,21.75
+auxiliaires normaux,26,21.6,condensateur_12V,21.6,11.7,21.5
+auxiliaires normaux,27,21.4,condensateur_12V,21.4,11.6,21.25
+auxiliaires normaux,28,21.1,condensateur_12V,21.1,11.4,21.0
+auxiliaires normaux,29,20.9,condensateur_12V,20.9,11.3,20.75
+auxiliaires normaux,30,20.7,condensateur_12V,20.7,11.2,20.5
+auxiliaires normaux,31,20.5,condensateur_12V,20.5,11.1,20.25
+auxiliaires normaux,32,20.3,condensateur_12V,20.3,11.0,20.0
+auxiliaires normaux,33,20.0,condensateur_12V,20.0,10.9,19.75
+auxiliaires normaux,34,19.8,condensateur_12V,19.8,10.7,19.5
+auxiliaires normaux,35,19.6,condensateur_12V,19.6,10.6,19.25
+auxiliaires normaux,36,19.3,INA228,19.3,10.5,19.0
+auxiliaires normaux,37,19.0,INA228,19.0,10.3,18.75
+auxiliaires normaux,38,18.8,INA228,18.8,10.2,18.5
+auxiliaires normaux,39,18.5,INA228,18.5,10.0,18.25
+auxiliaires normaux,40,18.2,INA228,18.2,9.9,18.0
+auxiliaires normaux,41,18.0,INA228,18.0,9.7,17.75
+auxiliaires normaux,42,17.7,INA228,17.7,9.6,17.5
+auxiliaires normaux,43,17.4,INA228,17.4,9.4,17.25
+auxiliaires normaux,44,17.1,INA228,17.1,9.3,17.0
+auxiliaires normaux,45,16.9,INA228,16.9,9.1,16.75

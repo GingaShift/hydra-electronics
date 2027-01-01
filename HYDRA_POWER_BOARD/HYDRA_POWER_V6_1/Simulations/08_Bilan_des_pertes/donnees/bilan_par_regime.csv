@@ -1,0 +1,13 @@
+regime,courant_par_moteur_A,auxiliaires_12V_W,charge_5V_W,pertes_ESC,courant_entree_A,tension_entree_V,puissance_entree_W,chaleur_Power_Board_W,chaleur_autres_W,chaleur_caisson_W,puissance_utile_dehors_W
+Désarmé (moteurs coupés),0.0,0,8,0.02,0.35,47.9,17.0,4.8,12.2,17.0,0.0
+Désarmé (moteurs coupés),0.0,0,8,0.04,0.35,47.9,17.0,4.8,12.2,17.0,0.0
+Désarmé (moteurs coupés),0.0,0,8,0.08,0.35,47.9,17.0,4.8,12.2,17.0,0.0
+"À vide (moteurs armés, arrêtés)",0.0,0,8,0.02,0.73,47.8,35.0,22.7,12.2,35.0,0.0
+"À vide (moteurs armés, arrêtés)",0.0,0,8,0.04,0.73,47.8,35.0,22.7,12.2,35.0,0.0
+"À vide (moteurs armés, arrêtés)",0.0,0,8,0.08,0.73,47.8,35.0,22.7,12.2,35.0,0.0
+Usage normal,5.0,40,10,0.02,9.69,46.0,445.5,28.2,24.5,52.7,392.8
+Usage normal,5.0,40,10,0.04,9.69,46.0,445.5,28.2,31.7,59.9,385.6
+Usage normal,5.0,40,10,0.08,9.69,46.0,445.5,28.2,46.1,74.3,371.2
+Maximum (22 A),9.8,150,20,0.02,21.79,43.4,946.3,48.2,56.7,104.8,841.5
+Maximum (22 A),9.8,150,20,0.04,21.79,43.4,946.3,48.2,70.8,119.0,827.4
+Maximum (22 A),9.8,150,20,0.08,21.79,43.4,946.3,48.2,99.0,147.2,799.2

@@ -1,0 +1,15 @@
+* sous-tension negative sur 48V_PROT
+.model DS D(is=1e-6 n=1.05 bv=100 cjo=300p rs=0.02)
+rcb prot cb 0.05
+cb cb 0 454u ic=48
+c2 prot 0 100n ic=48
+lf prot x 1e-06 ic=0
+rf x y 0.015
+bs y 0 i = v(y)/0.002*0.5*(1+tanh((time-10u)/2e-7))
+ds 0 prot DS
+.options method=gear reltol=1e-3
+.control
+tran 5e-8 6e-4 0 5e-8 uic
+wrdata UU.txt v(prot) i(lf)
+.endc
+.end

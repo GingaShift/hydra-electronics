@@ -1,0 +1,9 @@
+ajoutés ['C7', 'C8', 'C9', 'D4', 'D5', 'D6', 'R14', 'R15'] retirés []
+changé D2 [(69.0, 67.5), (118.0, 120.5)]
+changé R2 [((('1', '48V_F', 0.0, 1.125, 1.75), ('2', 'VCC_IC', 0.0, 1.125, 1.75)), (('1', '48V_F', 0.0, 1.125, 1.75), ('2', 'VS_R2', 0.0, 1.125, 1.75)))]
+changé TP2 [(115.0, 118.4), (102.0, 102.3)]
+changé C2 [(110.0, 109.8), (99.6, 98.6), (90.0, 0.0)]
+changé C6 [('47n 100V', '22n 100V')]
+contour identique True 8
+vias {'GND': (470, 484), '48V_PROT': (93, 90), 'COMMON': (43, 42), 'HG': (3, 5)}
+pistes retirées Counter({('PCB_VIA', '48V_PROT'): 8, ('PCB_TRACK', 'VCC_IC'): 3, ('PCB_TRACK', 'SLEW'): 2, ('PCB_VIA', 'GND'): 1, ('PCB_VIA', 'COMMON'): 1, ('PCB_TRACK', 'GND'): 1}) ajoutées Counter({('PCB_VIA', 'GND'): 15, ('PCB_TRACK', 'HG'): 7, ('PCB_VIA', '48V_PROT'): 5, ('PCB_TRACK', 'VCC_IC'): 5, ('PCB_TRACK', 'SLEW'): 3, ('PCB_VIA', 'HG'): 2, ('PCB_TRACK', 'GND'): 2, ('PCB_TRACK', '48V_PROT'): 2, ('PCB_TRACK', 'TIMER'): 1, ('PCB_TRACK', 'VS_R2'): 1, ('PCB_TRACK', '48V_F'): 1})

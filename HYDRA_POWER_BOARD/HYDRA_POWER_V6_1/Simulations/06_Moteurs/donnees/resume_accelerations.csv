@@ -1,0 +1,12 @@
+cas,entree_min_V,entree_max_V,courant_cable_max_A,courant_cable_final_A,douze_V_min,douze_V_max,coupure_ms,remarque
+"une branche, 0 a 26 A en 10 us",44.3,47.0,14.4,11.9,11.07,12.0,,
+"six moteurs, 0 a 11 A chacun en 10 us",39.2,47.0,32.7,24.3,11.22,12.0,,
+"six moteurs, 0 a 11 A en 10 ms",42.8,47.0,24.5,24.3,11.97,12.0,,
+"six moteurs, 0 a 11 A en 100 ms",42.9,47.0,24.3,24.3,12.0,12.0,,
+"arret brusque, 11 A a 0",42.9,50.0,24.3,4.5,12.0,12.78,,
+"meme echelon, condensateurs a -40 % et ESR x3",38.2,47.0,32.2,24.3,11.09,12.0,,
+"meme echelon, inductance doublee",35.1,48.0,39.2,24.1,11.22,12.0,,
+"sans limite logicielle, 17 A chacun, seuil typique",33.4,47.0,54.2,0.0,10.79,12.0,5.18,entree minimale avant la coupure par surintensite
+"13 A chacun, seuil minimal 24,6 A",37.4,47.0,39.1,0.0,11.07,12.0,4.24,entree minimale avant la coupure par surintensite
+"six moteurs, 0 a 11 A en 10 ms, inductance doublee",42.7,47.0,24.7,24.3,11.97,12.0,,
+"inversion rapide, 11 A a 0 puis 20 A en 5 ms",41.5,45.5,30.8,0.0,11.85,12.76,11.79,entree minimale avant la coupure par surintensite

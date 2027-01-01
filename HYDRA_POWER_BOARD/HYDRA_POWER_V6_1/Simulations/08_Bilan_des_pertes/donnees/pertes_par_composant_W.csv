@@ -1,0 +1,20 @@
+source,emplacement,Désarmé (moteurs coupés),"À vide (moteurs armés, arrêtés)",Usage normal,Maximum (22 A)
+Convertisseurs moteurs U100 à U300 (3),Power Board,4.23,22.2,25.2,36.07
+TRACO 12 V auxiliaire (hors carte),hors carte,3.12,3.12,6.05,20.45
+TRACO 5 V (hors carte),hors carte,1.12,1.12,1.26,2.09
+"ESC (6, hors carte, hypothèse)",hors carte,0.0,0.0,14.4,28.22
+"Main Board, Raspberry Pi, Navigator, caméras",hors carte,8.0,8.0,10.0,20.0
+Shunts des moteurs (6),Power Board,0.0,0.0,0.15,0.58
+Fusibles des moteurs (6),Power Board,0.0,0.0,0.6,2.32
+"Connecteurs des moteurs (6, hypothèse)",Power Board,0.0,0.0,0.15,0.58
+Fusibles et shunts auxiliaires,Power Board,0.03,0.03,0.12,1.16
+"Puce de protection, mesures, LED",Power Board,0.5,0.5,0.5,0.5
+Fusibles des branches 48 V (3),Power Board,0.0,0.0,0.11,0.4
+Cuivre du circuit moteurs et masse,Power Board,0.0,0.0,0.34,1.32
+Cuivre des auxiliaires,Power Board,0.01,0.01,0.03,0.28
+Q1,Power Board,0.0,0.0,0.22,1.12
+Q2,Power Board,0.0,0.0,0.22,1.12
+Shunt R1,Power Board,0.0,0.0,0.09,0.47
+Fusible F1,Power Board,0.0,0.0,0.21,1.05
+Connecteur XT90 (hypothèse),Power Board,0.0,0.0,0.06,0.28
+Cuivre de l’entrée 48 V,Power Board,0.0,0.0,0.18,0.93
