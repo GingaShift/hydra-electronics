@@ -1,6 +1,9 @@
-# Simulations de la Power Board V6.1
+# Simulations de la Power Board
 
-État au 31/12/2026 : **les 17 étapes sont terminées.** Verdict : **ne pas commander la V6.1 telle quelle, appliquer d'abord les corrections.** Corrections trouvées : [CORRECTIONS_A_FAIRE.md](CORRECTIONS_A_FAIRE.md).
+État au 1er janvier 2027 : **les 17 étapes sont terminées, et les corrections trouvées sont appliquées dans la V6.2.** Liste : [CORRECTIONS_A_FAIRE.md](CORRECTIONS_A_FAIRE.md).
+
+**Ces simulations ont été faites sur la version précédente, la V6.1.** Le schéma corrigé a été simulé à l'étape 17, et le cuivre de la V6.2 recalculé (`../Verifications/`). La thermique n'a pas été relancée sur la V6.2. Pour relancer les scripts qui demandent `HYDRA_POWER_V6_1.kicad_pcb`, prendre ce fichier dans [l'historique du dépôt](https://github.com/GingaShift/hydra-electronics/tree/0f3f12323899938f0436decf9a373b547bf4f5aa/HYDRA_POWER_BOARD/HYDRA_POWER_V6_1/HYDRA_POWER_V6_1).
+
 Pour voir les résultats animés, ouvrir `index.html` dans un navigateur (aucune connexion nécessaire).
 Une simulation ne remplace pas un essai au banc. Chaque résultat indiquera ses hypothèses et ses limites.
 

@@ -1,6 +1,6 @@
 # Corrections trouvées par les simulations
 
-**Mise à jour du 1er janvier 2027 : les corrections 1, 2, 3, 4, 5 et 7 sont appliquées dans la Power Board V6.2** (`../../HYDRA_POWER_V6_2/`). Les corrections 6 et 8, optionnelles, ne le sont pas. **Ne pas commander le PCB V6.1.**
+**Mise à jour du 1er janvier 2027 : les corrections 1, 2, 3, 4, 5 et 7 sont appliquées dans la Power Board V6.2** (`../LIRE_AVANT_TOUT.md`). Les corrections 6 et 8, optionnelles, ne le sont pas.
 
 | N° | Étape | Correction | Statut |
 |---|---|---|---|

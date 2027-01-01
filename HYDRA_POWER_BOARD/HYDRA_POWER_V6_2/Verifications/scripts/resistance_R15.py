@@ -1,6 +1,6 @@
-"""Impulsions dans R15 (10 ohms). Usage : python3 resistance_R15.py sortie.csv. Lit les circuits de HYDRA_POWER_V6_1/Simulations, etapes 05 et 17."""
+"""Impulsions dans R15 (10 ohms). Usage : python3 resistance_R15.py sortie.csv. Lit les circuits de ../../Simulations, etapes 05 et 17."""
 import re,subprocess,sys,pathlib,numpy as np
-S=pathlib.Path(__file__).resolve().parents[3]/'HYDRA_POWER_V6_1/Simulations';ng=S/'17_Bilan_general/entrees/ngrun.py'
+S=pathlib.Path(__file__).resolve().parents[2]/'Simulations';ng=S/'17_Bilan_general/entrees/ngrun.py'
 import os;os.makedirs('/tmp/prr',exist_ok=True)
 L=list((S/'05_Inversion_surtensions/entrees').glob('*corrig*.cir'))+list((S/'17_Bilan_general/entrees/circuits').glob('*corrigee.cir'))
 R=[]

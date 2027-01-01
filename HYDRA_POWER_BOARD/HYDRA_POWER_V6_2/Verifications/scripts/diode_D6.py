@@ -1,6 +1,6 @@
 """Court-circuit au bout des fils de J8, avec D6 = VS-30BQ100-M3 (is, n, rs ajustes sur 3 A et 6 A a 25 C). Usage : python3 diode_D6.py sortie.csv"""
 import re,subprocess,sys,numpy as np,pathlib
-S=pathlib.Path(__file__).resolve().parents[3]/'HYDRA_POWER_V6_1/Simulations';t0=next(S.glob('05*/entrees/sortie_auxiliaire_1uH_schottky.cir')).read_text();ng=next(S.glob('17*/entrees/ngrun.py'))
+S=pathlib.Path(__file__).resolve().parents[2]/'Simulations';t0=next(S.glob('05*/entrees/sortie_auxiliaire_1uH_schottky.cir')).read_text();ng=next(S.glob('17*/entrees/ngrun.py'))
 import os;os.makedirs('/tmp/prr',exist_ok=True)
 R=[]
 for L in(3e-7,1e-6,3e-6):

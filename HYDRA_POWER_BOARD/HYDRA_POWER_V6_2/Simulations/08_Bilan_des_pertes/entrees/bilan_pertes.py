@@ -2,7 +2,7 @@
 import re, pathlib
 import numpy as np
 
-F = pathlib.Path(__file__).resolve().parents[3]/"Verifications/simulation_courant.txt"
+F = pathlib.Path(__file__).resolve().parent/"simulation_courant_V6_1.txt"
 Lo = np.arange(0, 51, 5.)
 Lw = np.array([7.4, 7.7, 8.4, 10.0, 12.2, 14.2, 16.2, 18.5, 21.2, 24.2, 27.5])   # datasheet OmniOn, figure 2, 48 V
 omni = lambda I: float(np.interp(I, Lo, Lw))

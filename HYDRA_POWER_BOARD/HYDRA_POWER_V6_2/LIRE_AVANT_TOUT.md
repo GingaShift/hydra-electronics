@@ -1,6 +1,6 @@
 # HYDRA • Power Board V6.2
 
-V6.1 corrigée après les 17 simulations. Ouvrir `HYDRA_POWER_V6_2/HYDRA_POWER_V6_2.kicad_pro` dans KiCad 10. La V6.1 et les versions précédentes n'ont pas été modifiées.
+V6.1 corrigée après les 17 simulations. Ouvrir `HYDRA_POWER_V6_2/HYDRA_POWER_V6_2.kicad_pro` dans KiCad 10. La V6.1 n'est plus dans ce dossier : elle reste dans [l'historique du dépôt](https://github.com/GingaShift/hydra-electronics/tree/0f3f12323899938f0436decf9a373b547bf4f5aa/HYDRA_POWER_BOARD/HYDRA_POWER_V6_1).
 
 **Statut (1er janvier 2027) : proposée pour un premier prototype, après relecture par une deuxième personne. Pas de montage dans le ROV avant les essais au banc.** Ne pas commander les PCB V5, V6 et V6.1.
 
@@ -107,7 +107,7 @@ La mécanique ne bouge pas : même contour, mêmes trous, mêmes connecteurs que
 4. **Câble :** 50 m en 8 AWG (hypothèse des calculs) ou 20 m en 10 AWG.
 5. **Achats :** commander le QSDW050A0B41-HZ en premier, son stock est faible.
 
-Règles complètes : `../HYDRA_POWER_V6_1/Simulations/CORRECTIONS_A_FAIRE.md`.
+Règles complètes : `Simulations/CORRECTIONS_A_FAIRE.md`.
 
 ## Fabrication
 
